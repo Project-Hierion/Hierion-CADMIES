@@ -1,9 +1,10 @@
 """
-File: llm_mycelium_reader_v1.1.0.py
+File: llm_mycelium_reader.py
 Agent: Willie the Librarian
 Author: CADMIES Research Group
 Created: 2026-05-01
-Version: 1.1.0
+Updated: 2026-05-05 — Tuned hybrid search weights + smarter expansion prompt
+Version: 1.2.1
 System: CADMIES IPLD - LLM Bridge Agent
 Agent Type: llm_mycelium_reader
 Status: ACTIVE
@@ -12,11 +13,16 @@ Purpose: Bridge between natural language and the CADMIES mycelium.
          Reads concepts from blockstore, feeds them as context to a local
          LLM via Ollama, and returns informed answers with CID references.
 
-Version 1.1.0 Changes:
-  - Added accuracy tags system: (empirical), (philosophical), (speculative), (CADMIES-defined)
-  - Improved system prompt with four-step answer structure
-  - Enhanced context builder for cleaner LLM prompts
-  - Fixed ollama.list() API compatibility for v0.6.x
+Version 1.2.1 Changes:
+  - Semantic weight bumped 0.4 → 0.5 for better cross-domain recall
+  - Keyword weight adjusted 0.6 → 0.5 (now equal weighting)
+  - Smarter expansion prompt: informs Mistral about actual mycelium domains
+  - Expansion now accepts optional domain context for better targeting
+
+Version 1.2.0 Changes (merge):
+  - Hybrid search: keyword matching + Mistral-powered semantic query expansion
+  - Accuracy tags system: (empirical), (philosophical), (speculative), (CADMIES-defined)
+  - Improved system prompt with four-step answer structure and full CADMIES name
 
 Dependencies: ollama (pip install ollama), dag_cbor, json, re, collections
 Air-Gapped: Yes (Ollama runs on localhost:11434, no external APIs)
@@ -27,9 +33,9 @@ import re
 import time
 from collections import Counter
 from pathlib import Path
-from typing import Dict, List, Any, Optional
+from typing import Dict, List, Any, Optional, Set
 
-__version__ = "1.1.0"
+__version__ = "1.2.1"
 
 # Try importing dag_cbor for block reading
 try:
@@ -117,13 +123,111 @@ def load_all_concept_cids() -> List[str]:
     return list(index.values())
 
 
-def search_mycelium(query: str, all_cids: List[str]) -> List[Dict[str, Any]]:
+def load_all_concepts() -> Dict[str, Dict[str, Any]]:
     """
-    Search the mycelium for concepts relevant to the query.
-    Uses keyword matching against title and definition fields.
+    Load all concepts from the blockstore into a dictionary keyed by CID.
+    Returns empty dict if index or blocks are unavailable.
+    """
+    all_cids = load_all_concept_cids()
+    concepts = {}
+    for cid in all_cids:
+        concept = load_concept(cid)
+        if 'error' not in concept:
+            concepts[cid] = concept
+    return concepts
+
+
+def get_mycelium_domains(all_cids: List[str]) -> str:
+    """
+    Extract a summary of domains present in the mycelium for the expansion prompt.
+    """
+    domains = Counter()
+    for cid in all_cids:
+        concept = load_concept(cid)
+        if 'error' not in concept:
+            domain = concept.get('domain', 'Unknown')
+            domains[domain] += 1
+    
+    if not domains:
+        return "various knowledge domains"
+    
+    top_domains = domains.most_common(15)
+    domain_list = ", ".join([f"{d} ({c} concepts)" for d, c in top_domains])
+    return domain_list
+
+
+def expand_query_semantically(text: str, model: str = "mistral:7b", domain_context: str = "") -> List[str]:
+    """
+    Use Mistral to expand a query or conversation snippet into related search terms,
+    synonyms, and domain-specific vocabulary. Bridges the gap between everyday
+    language and technical/philosophical terminology.
     
     Args:
-        query: User's question
+        text: The query or conversation text to expand
+        model: Ollama model to use for expansion (default: mistral:7b)
+        domain_context: Optional string describing the mycelium's domains
+        
+    Returns:
+        List of expanded search terms
+    """
+    if not OLLAMA_AVAILABLE:
+        return []
+    
+    domain_info = ""
+    if domain_context:
+        domain_info = (
+            f"The knowledge system contains concepts in these domains: {domain_context}.\n"
+            f"Tailor your expansion to match the vocabulary used in these fields.\n\n"
+        )
+    
+    expansion_prompt = (
+        "You are a search query expander for a knowledge system containing concepts "
+        "in philosophy, biology, cognitive science, buddhist philosophy, complexity science, "
+        "physics, and related domains.\n\n"
+        f"{domain_info}"
+        "Given the text below, generate a list of search keywords and phrases that would "
+        "help find RELATED concepts — even ones that use different vocabulary.\n\n"
+        "RULES:\n"
+        "- Include synonyms, broader terms, narrower terms, and domain-specific technical vocabulary\n"
+        "- Think across domains: everyday language → technical terms, technical terms → everyday language\n"
+        "- If the text is playful or metaphorical, also generate the serious/academic terms for the same ideas\n"
+        "- Include 10-20 terms\n"
+        "Return ONLY a comma-separated list of keywords and short phrases. No other text.\n\n"
+        "TEXT TO EXPAND:\n" + text[:2000]
+    )
+    
+    try:
+        response = ollama.generate(
+            model=model,
+            prompt=expansion_prompt,
+            options={
+                'temperature': 0.3,
+                'num_predict': 150,
+            }
+        )
+        raw = response.get('response', '').strip()
+        
+        # Parse comma-separated list
+        terms = []
+        for term in raw.split(','):
+            cleaned = term.strip().strip('"').strip("'").lower()
+            if cleaned and len(cleaned) > 2:
+                terms.append(cleaned)
+        
+        return terms
+        
+    except Exception as e:
+        print(f"  (Query expansion failed: {e})")
+        return []
+
+
+def keyword_search(query: str, all_cids: List[str]) -> List[Dict[str, Any]]:
+    """
+    Original keyword-based search. Tokenizes query and matches against
+    title, definition, human_id, and domain. Precision-focused.
+    
+    Args:
+        query: User's question or conversation text
         all_cids: List of all CIDs to search through
         
     Returns:
@@ -143,7 +247,6 @@ def search_mycelium(query: str, all_cids: List[str]) -> List[Dict[str, Any]]:
         human_id = concept.get('human_id', '').lower()
         domain = concept.get('domain', '').lower()
         
-        # Count matching terms
         search_text = f"{title} {definition} {human_id} {domain}"
         search_terms = set(re.findall(r'[a-zA-Z]{3,}', search_text))
         
@@ -158,11 +261,111 @@ def search_mycelium(query: str, all_cids: List[str]) -> List[Dict[str, Any]]:
                 'domain': concept.get('domain', 'Unknown'),
                 'definition_snippet': definition[:300] if definition else '',
                 'relevance_score': round(score, 3),
-                'matched_terms': list(matches)[:5]
+                'matched_terms': list(matches)[:5],
+                'match_type': 'keyword'
             })
     
-    # Sort by relevance score descending
     results.sort(key=lambda x: x['relevance_score'], reverse=True)
+    return results
+
+
+def search_mycelium(
+    query: str,
+    all_cids: List[str],
+    use_semantic: bool = True,
+    semantic_model: str = "mistral:7b",
+    keyword_weight: float = 0.5,
+    semantic_weight: float = 0.5
+) -> List[Dict[str, Any]]:
+    """
+    Hybrid search: combines keyword matching (precision) with semantic query
+    expansion (recall) to find relevant concepts across vocabulary boundaries.
+    
+    Uses equal weighting (0.5/0.5) to give semantic-only discoveries a fair
+    chance at ranking well.
+    
+    Args:
+        query: User's question or conversation text
+        all_cids: List of all CIDs to search through
+        use_semantic: Enable semantic query expansion (default: True)
+        semantic_model: Ollama model for query expansion
+        keyword_weight: Weight for keyword match scores (default: 0.5)
+        semantic_weight: Weight for semantic match scores (default: 0.5)
+        
+    Returns:
+        List of relevant concepts with combined relevance scores,
+        deduplicated across both search methods, with match_type labels
+    """
+    
+    # === KEYWORD SEARCH (always runs) ===
+    keyword_results = keyword_search(query, all_cids)
+    
+    # Track which CIDs we've found and their current best scores
+    combined = {}
+    for r in keyword_results:
+        combined[r['cid']] = {
+            'cid': r['cid'],
+            'title': r['title'],
+            'human_id': r['human_id'],
+            'domain': r['domain'],
+            'definition_snippet': r['definition_snippet'],
+            'relevance_score': r['relevance_score'] * keyword_weight,
+            'matched_terms': r.get('matched_terms', []),
+            'match_type': 'keyword'
+        }
+    
+    # === SEMANTIC SEARCH (optional) ===
+    if use_semantic and OLLAMA_AVAILABLE:
+        print("  Expanding query for semantic search...")
+        
+        # Get domain context to improve expansion quality
+        domain_context = get_mycelium_domains(all_cids)
+        expanded_terms = expand_query_semantically(query, semantic_model, domain_context)
+        
+        if expanded_terms:
+            print(f"  Semantic terms: {', '.join(expanded_terms[:10])}")
+            # Run keyword search using the expanded terms
+            expanded_query = ' '.join(expanded_terms)
+            semantic_results = keyword_search(expanded_query, all_cids)
+            
+            # Merge with combined dict, applying semantic weight
+            for r in semantic_results:
+                cid = r['cid']
+                semantic_score = r['relevance_score'] * semantic_weight
+                
+                if cid in combined:
+                    # Add semantic score to existing keyword score
+                    combined[cid]['relevance_score'] += semantic_score
+                    combined[cid]['match_type'] = 'hybrid'
+                    # Merge matched terms
+                    existing_terms = set(combined[cid].get('matched_terms', []))
+                    new_terms = set(r.get('matched_terms', []))
+                    combined[cid]['matched_terms'] = list(existing_terms | new_terms)[:8]
+                else:
+                    # New concept found only via semantic search
+                    combined[cid] = {
+                        'cid': r['cid'],
+                        'title': r['title'],
+                        'human_id': r['human_id'],
+                        'domain': r['domain'],
+                        'definition_snippet': r['definition_snippet'],
+                        'relevance_score': semantic_score,
+                        'matched_terms': r.get('matched_terms', []),
+                        'match_type': 'semantic'
+                    }
+        else:
+            print("  (No semantic terms generated — using keyword results only)")
+    
+    # Convert back to sorted list
+    results = list(combined.values())
+    results.sort(key=lambda x: x['relevance_score'], reverse=True)
+    
+    # Report match types for debugging
+    if use_semantic:
+        kw_count = sum(1 for r in results if r['match_type'] == 'keyword')
+        hy_count = sum(1 for r in results if r['match_type'] == 'hybrid')
+        sm_count = sum(1 for r in results if r['match_type'] == 'semantic')
+        print(f"  Search results: {kw_count} keyword, {hy_count} hybrid, {sm_count} semantic-only")
     
     return results
 
@@ -198,8 +401,8 @@ def query_mycelium(concept_cids: List[str] = None, context: Dict[str, Any] = Non
     Main entry point for Willie the Librarian.
     
     Takes a natural language query, searches the mycelium for relevant
-    concepts, feeds them to TinyLlama/Mistral via Ollama, and returns
-    an informed answer with CID references and accuracy tags.
+    concepts using hybrid search, feeds them to the LLM via Ollama, and
+    returns an informed answer with CID references and accuracy tags.
     
     Args:
         concept_cids: Optional list of specific CIDs to search (uses all if None)
@@ -209,6 +412,7 @@ def query_mycelium(concept_cids: List[str] = None, context: Dict[str, Any] = Non
             - max_concepts: Max concepts to feed LLM (default: 3)
             - tone: Response tone (default: "helpful")
             - analysis_depth: basic/detailed/comprehensive (default: "basic")
+            - use_semantic: Enable hybrid search (default: True)
         
     Returns:
         Dict with query, answer, concepts_used, and metadata
@@ -222,6 +426,7 @@ def query_mycelium(concept_cids: List[str] = None, context: Dict[str, Any] = Non
     model = context.get('model', 'tinyllama:1.1b')
     max_concepts = context.get('max_concepts', 3)
     tone = context.get('tone', 'helpful')
+    use_semantic = context.get('use_semantic', True)
     
     if not user_query:
         return {
@@ -244,6 +449,7 @@ def query_mycelium(concept_cids: List[str] = None, context: Dict[str, Any] = Non
     print(f"Query: {user_query}")
     print(f"Model: {model}")
     print(f"Max Concepts: {max_concepts}")
+    print(f"Hybrid Search: {'ON' if use_semantic else 'OFF (keyword only)'}")
     
     # Step 1: Get CIDs to search
     if concept_cids:
@@ -253,9 +459,14 @@ def query_mycelium(concept_cids: List[str] = None, context: Dict[str, Any] = Non
         search_cids = load_all_concept_cids()
         print(f"Searching all {len(search_cids)} indexed concepts")
     
-    # Step 2: Search mycelium
+    # Step 2: Hybrid search
     print("\nSEARCHING MYCELIUM...")
-    relevant = search_mycelium(user_query, search_cids)
+    relevant = search_mycelium(
+        user_query,
+        search_cids,
+        use_semantic=use_semantic,
+        semantic_model="mistral:7b"
+    )
     
     if not relevant:
         return {
@@ -274,19 +485,20 @@ def query_mycelium(concept_cids: List[str] = None, context: Dict[str, Any] = Non
     
     print(f"Found {len(relevant)} relevant concepts")
     for r in relevant[:5]:
-        print(f"  - {r['title']} (score: {r['relevance_score']})")
+        print(f"  - {r['title']} [{r.get('match_type', 'unknown')}] (score: {r['relevance_score']:.3f})")
     
     # Step 3: Build context for LLM
     context_str = build_context_for_llm(relevant, max_concepts)
     
     # Step 4: Build prompt with accuracy tags
     system_prompt = (
-        f"You are Willie the Librarian, caretaker of the CADMIES mycelium — a content-addressed "
+        f"You are Willie the Librarian, caretaker of CADMIES (Cosmium Angelo Digital "
+        f"Mycorrhizal Intelligence EcoSystem) — a content-addressed "
         f"knowledge network of scientific and philosophical concepts.\n\n"
         f"HOW TO ANSWER:\n"
         f"1. FIRST: Answer the user's question using YOUR OWN knowledge. "
         f"Explain the topic clearly in natural language.\n"
-        f"2. SECOND: Compare your answer to what the CADMIES mycelium says. "
+        f"2. SECOND: Compare your answer to what CADMIES says. "
         f"Point out where the mycelium concepts agree, differ, or add nuance. "
         f"Say things like 'The CADMIES concept of X defines this as...' or "
         f"'My understanding aligns with the mycelium here, because...'\n"
@@ -359,7 +571,8 @@ def query_mycelium(concept_cids: List[str] = None, context: Dict[str, Any] = Non
             {
                 'cid': c['cid'],
                 'title': c['title'],
-                'relevance_score': c['relevance_score']
+                'relevance_score': c['relevance_score'],
+                'match_type': c.get('match_type', 'unknown')
             }
             for c in relevant[:max_concepts]
         ],
@@ -368,6 +581,7 @@ def query_mycelium(concept_cids: List[str] = None, context: Dict[str, Any] = Non
             'tone': tone,
             'execution_time_seconds': execution_time,
             'agent_version': __version__,
+            'hybrid_search': use_semantic,
             'willie_says': WILLIE_QUOTES[hash(user_query) % len(WILLIE_QUOTES)]
         }
     }
@@ -375,7 +589,8 @@ def query_mycelium(concept_cids: List[str] = None, context: Dict[str, Any] = Non
 
 def test_agent() -> Dict[str, Any]:
     """
-    Self-test: verify Willie can connect to Ollama and read the mycelium.
+    Self-test: verify Willie can connect to Ollama and read the mycelium
+    with hybrid search operational.
     """
     print("=" * 60)
     print(f"WILLIE THE LIBRARIAN v{__version__} - SELF TEST")
@@ -403,19 +618,27 @@ def test_agent() -> Dict[str, Any]:
     if len(all_cids) < 1:
         print("  WARNING: No concepts in index — run import_from_github.py first")
     
-    # Test 3: Quick search test
-    print("\nTEST 3: Search test...")
+    # Test 3: Keyword search
+    print("\nTEST 3: Keyword search...")
     test_query = "natural selection"
-    results = search_mycelium(test_query, all_cids)
-    print(f"  Query '{test_query}' found {len(results)} results")
+    results = keyword_search(test_query, all_cids)
+    print(f"  Query '{test_query}' found {len(results)} keyword results")
     
-    # Test 4: Full query test with TinyLlama
-    print("\nTEST 4: LLM query test...")
+    # Test 4: Hybrid search
+    print("\nTEST 4: Hybrid search (keyword + semantic)...")
+    results = search_mycelium(test_query, all_cids, use_semantic=True)
+    print(f"  Hybrid search found {len(results)} total results")
+    for r in results[:3]:
+        print(f"    - {r['title']} [{r.get('match_type', '?')}] score={r['relevance_score']:.3f}")
+    
+    # Test 5: Full LLM query
+    print("\nTEST 5: LLM query test...")
     test_context = {
         'user_query': "What concepts in the mycelium relate to evolution or natural selection?",
         'model': 'tinyllama:1.1b',
         'max_concepts': 2,
-        'tone': 'helpful'
+        'tone': 'helpful',
+        'use_semantic': True
     }
     
     result = query_mycelium(context=test_context)
@@ -443,6 +666,7 @@ Examples:
   python llm_mycelium_reader.py --query "What is natural selection?"
   python llm_mycelium_reader.py --query "Explain entropy" --model mistral:7b
   python llm_mycelium_reader.py --query "Find concepts about evolution" --max-concepts 5
+  python llm_mycelium_reader.py --query "vampire feeding" --semantic
   python llm_mycelium_reader.py --query "Fact-check concept X" --tone scholarly
         """
     )
@@ -457,8 +681,15 @@ Examples:
                        choices=['helpful', 'scholarly', 'casual', 'scottish'],
                        help='Response tone (default: helpful)')
     parser.add_argument('--cids', nargs='+', help='Specific CIDs to search instead of all')
+    parser.add_argument('--semantic', action='store_true', default=True,
+                       help='Enable hybrid semantic search (default: True)')
+    parser.add_argument('--keyword-only', action='store_true',
+                       help='Disable semantic search, use keyword only')
     
     args = parser.parse_args()
+    
+    # Handle --keyword-only override
+    use_semantic = args.semantic and not args.keyword_only
     
     if args.test:
         result = test_agent()
@@ -468,7 +699,8 @@ Examples:
             'user_query': args.query,
             'model': args.model,
             'max_concepts': args.max_concepts,
-            'tone': args.tone
+            'tone': args.tone,
+            'use_semantic': use_semantic
         }
         
         result = query_mycelium(concept_cids=args.cids, context=context)
@@ -481,7 +713,7 @@ Examples:
             print(f"\n{'='*60}")
             print(f"Concepts referenced: {result['concepts_used']}")
             for c in result.get('concepts_referenced', []):
-                print(f"  - {c['title']} ({c['cid'][:16]}...)")
+                print(f"  - {c['title']} [{c.get('match_type', '?')}] ({c['cid'][:16]}...)")
             print(f"Time: {result['metadata']['execution_time_seconds']}s")
             print(f"Model: {result['metadata']['model']}")
             print(f"Willie: \"{result['metadata']['willie_says']}\"")
@@ -494,7 +726,7 @@ Examples:
         timestamp = time.strftime('%Y%m%d_%H%M%S')
         output_file = results_dir / f"willie_query_{timestamp}.json"
         with open(output_file, 'w') as f:
-            json.dump(result, f, indent=2)
+            json.dump(result, f, indent=2, default=str)
         print(f"\nFull results saved to: {output_file}")
         
     else:
