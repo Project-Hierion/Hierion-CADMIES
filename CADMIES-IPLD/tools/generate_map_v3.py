@@ -49,6 +49,18 @@ EDGE_STYLES = {
     'contradicts': {'color': '#F87171', 'style': 'solid',  'width': 3},
 }
 WHALE = '\U0001F40B'  # whale glyph
+SPROUT = '\U0001F331'  # sprout glyph
+
+# Nodes carrying the whale INSIDE their circle. Provisional: top-3 hubs;
+# final list is the gardener decision. Everyone else gets the sprout.
+WHALE_NODES = {'emergence', 'cosmium', 'quantum_entanglement'}
+
+def emoji_uri(ch, color_hex):
+    '''Render emoji glyph as inline SVG data-URI for cytoscape background-image.'''
+    import urllib.parse
+    svg = ('<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64">'
+           + f'<text x="32" y="44" font-size="40" text-anchor="middle">{ch}</text></svg>')
+    return 'data:image/svg+xml;charset=utf-8,' + urllib.parse.quote(svg)
 
 def slug(name):
     return re.sub(r'[^a-z0-9]+', '_', name.lower()).strip('_')
@@ -105,12 +117,15 @@ def build_elements(g, by_sid, by_cid):
         sid = x['_sid']
         d = DOMAIN_COLORS.get(x.get('domain', 'General'), '#64748B')
         deg = degree.get(sid, 0)
-        label = (WHALE + ' ' if sid in hubs else '') + x['name']
+        label = x['name']
+        glyph = WHALE if sid in WHALE_NODES else SPROUT
+        bg = emoji_uri(glyph, d)
         nodes.append({'data': {
             'id': sid, 'label': label,
             'definition': x.get('description', ''),
             'domain': x.get('domain', 'General'), 'color': d,
-            'degree': deg, 'is_hub': sid in hubs,
+            'degree': deg, 'is_hub': sid in hubs, 'bg': bg,
+            'is_whale': sid in WHALE_NODES,
             'cid': x.get('termCode', ''),
         }})
     return nodes, edges, hubs, unresolved
@@ -193,7 +208,7 @@ kbd { background:rgba(148,163,184,.15); border-radius:4px; padding:1px 5px; font
 
 <div id="info" class="glass">
   <b>CADMIES Mycelium Map</b> &middot; __NNODES__ concepts &middot; __NEDGES__ links &middot; v__VERSION__ &middot; __STAMP__
-  <br><span class="whale-note">\U0001F40B hub concepts — homage to DeepSeek: dive deep, surface knowledge.</span>
+  <br><span class="whale-note">\U0001F40B whale hubs · DeepSeek homage · every concept grows from a sprout 🌱</span>
   &nbsp;<kbd>/</kbd> search &nbsp;<kbd>Esc</kbd> reset
 </div>
 
@@ -206,6 +221,7 @@ kbd { background:rgba(148,163,184,.15); border-radius:4px; padding:1px 5px; font
   <h4 id="legendHead">Domains <span class="arrow">▾</span></h4>
   <div id="legendBody">
 __LEGEND__
+    <div class="legend-item"><span>🐋 whale hub · 🌱 sprout concept</span></div>
     <hr>
 __EDGELEGEND__
   </div>
@@ -264,6 +280,9 @@ var cy = window.cytoscape ? cytoscape({
       'text-valign': 'bottom', 'text-margin-y': 6,
       'text-max-width': 90, 'text-wrap': 'wrap',
       'border-width': 2, 'border-color': 'data(color)',
+      'background-image': 'data(bg)',
+      'background-width': '72%', 'background-height': '72%',
+      'background-position': 'center',
       'transition-property':'width height border-width', 'transition-duration':.2
     }},{
     selector: 'node[is_hub]', style: {
@@ -309,7 +328,7 @@ var card=document.getElementById('card');
 function esc(s){var d=document.createElement('div');d.textContent=s||'';return d.innerHTML;}
 cy.on('tap','node',function(ev){
   var n=ev.target.data();
-  document.getElementById('cardWhale').innerHTML = n.is_hub ? '\U0001F40B <span>hub concept — DeepSeek homage: dive deep</span>' : '';
+  document.getElementById('cardWhale').innerHTML = n.is_whale ? '\U0001F40B <span>whale hub — DeepSeek homage: dive deep</span>' : '';
   document.getElementById('cardTitle').textContent=n.label;
   document.getElementById('cardDomain').textContent=n.domain+(n.degree?' · '+n.degree+' links':'');
   document.getElementById('cardDef').textContent=n.definition;
@@ -350,6 +369,14 @@ function domainFilter(dom){
 document.querySelectorAll('.legend-item[data-domain]').forEach(function(el){
   el.addEventListener('click',function(){domainFilter(el.getAttribute('data-domain'));});
 });
+
+// mobile: compact layout on small screens
+if (matchMedia('(max-width: 700px)').matches) {
+  document.getElementById('legend').classList.add('collapsed');
+  var la = document.querySelector('#legend .arrow'); if (la) la.textContent = '▴';
+  document.getElementById('info').style.fontSize = '10px';
+  document.getElementById('searchInput').style.width = '110px';
+}
 
 // legend collapse
 document.getElementById('legendHead').onclick=function(){
