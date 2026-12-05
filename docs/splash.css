@@ -33,37 +33,100 @@
     z-index: 2;
 }
 
-/* seed pod: germination ring */
-.splash-pod {
-    width: 74px; height: 74px;
+/* ---- germination: seed from nowhere -> sprout up, mycelium down ---- */
+.germinate {
+    width: 120px; height: 130px;
     margin: 0 auto 26px;
     position: relative;
 }
-.splash-pod .ring {
-    position: absolute; inset: 0;
-    border: 1px solid rgba(129, 140, 248, 0.55);
-    border-radius: 50%;
-    animation: pod-ring 2.6s ease-in-out infinite;
+.germinate svg { overflow: visible; }
+
+/* seed: fades in from literally nothing, drifting slightly upward into place */
+.germinate .seed {
+    fill: none;
+    stroke: #C4B5FD;
+    stroke-width: 2;
+    stroke-linecap: round;
+    opacity: 0;
+    transform: translateY(14px);
+    animation: seed-arrive 0.9s 0.15s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
-.splash-pod .ring:nth-child(2) {
-    inset: 10px;
-    border-color: rgba(45, 212, 191, 0.4);
-    animation-delay: 0.5s;
+@keyframes seed-arrive {
+    0%   { opacity: 0; stroke-dasharray: 40; stroke-dashoffset: 40; }
+    60%  { opacity: 1; }
+    100% { opacity: 1; stroke-dashoffset: 0; transform: translateY(0); }
 }
-.splash-pod .seed {
-    position: absolute; inset: 0;
-    display: flex; align-items: center; justify-content: center;
-    font-size: 30px;
-    filter: drop-shadow(0 0 12px rgba(129, 140, 248, 0.5));
-    animation: pod-seed 2.6s ease-in-out infinite;
+
+/* roots: mycelial threads grow downward from the seed, staggered */
+.germinate .rt {
+    stroke: #2DD4BF;
+    stroke-width: 1.5;
+    stroke-dasharray: 1;
+    stroke-dashoffset: 1;
+    opacity: 0;
+    animation: root-grow 1.1s ease-out forwards;
 }
-@keyframes pod-ring {
-    0%, 100% { transform: scale(1); opacity: 0.7; }
-    50% { transform: scale(1.12); opacity: 1; }
+.germinate .r1 { animation-delay: 1.0s; }
+.germinate .r2 { animation-delay: 1.15s; }
+.germinate .r3 { animation-delay: 1.05s; }
+.germinate .r4 { animation-delay: 1.45s; }
+.germinate .r5 { animation-delay: 1.55s; }
+.germinate .r6 { animation-delay: 1.75s; }
+@keyframes root-grow {
+    0%   { opacity: 0; stroke-dashoffset: 1; }
+    15%  { opacity: 0.8; }
+    100% { opacity: 0.55; stroke-dashoffset: 0; }
 }
-@keyframes pod-seed {
-    0%, 100% { transform: scale(1); }
-    50% { transform: scale(1.15); }
+
+/* root-tip glints: spores waking */
+.germinate .glint {
+    fill: #5EEAD4;
+    opacity: 0;
+    animation: glint-wake 1.4s ease-out forwards;
+}
+.germinate .g1 { animation-delay: 2.2s; }
+.germinate .g2 { animation-delay: 2.35s; }
+.germinate .g3 { animation-delay: 2.5s; }
+@keyframes glint-wake {
+    0%   { opacity: 0; }
+    40%  { opacity: 0.9; }
+    100% { opacity: 0.5; }
+}
+
+/* stem: rises from the seed crown */
+.germinate .stem {
+    stroke: #818CF8;
+    stroke-width: 2.5;
+    stroke-dasharray: 1;
+    stroke-dashoffset: 1;
+    animation: stem-grow 0.9s 1.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+@keyframes stem-grow { to { stroke-dashoffset: 0; } }
+
+/* leaves: the sprout opens */
+.germinate .leaf {
+    stroke: #34D399;
+    stroke-width: 2;
+    stroke-dasharray: 1;
+    stroke-dashoffset: 1;
+    animation: leaf-open 0.8s ease-out forwards;
+}
+.germinate .l1 { animation-delay: 2.25s; }
+.germinate .l2 { animation-delay: 2.4s; }
+@keyframes leaf-open { to { stroke-dashoffset: 0; } }
+
+@media (max-width: 700px) {
+    .germinate { width: 100px; height: 110px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .germinate .seed, .germinate .rt, .germinate .stem,
+    .germinate .leaf, .germinate .glint {
+        animation: none !important;
+        opacity: 1;
+        stroke-dashoffset: 0;
+        transform: none;
+    }
 }
 
 /* title: gradient + letter-rise */
@@ -168,22 +231,6 @@
 }
 @keyframes spore-run { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 
-/* whale passes beneath, silent */
-.splash-whale {
-    position: absolute;
-    bottom: 8%;
-    left: -140px;
-    font-size: 40px;
-    opacity: 0.35;
-    animation: whale-cross 5.2s ease-in-out forwards;
-    z-index: 1;
-}
-@keyframes whale-cross {
-    from { transform: translateX(0) translateY(0); }
-    50% { transform: translateX(58vw) translateY(-14px); }
-    to { transform: translateX(118vw) translateY(-4px); }
-}
-
 /* stats whisper line */
 .splash-stats {
     margin-top: 22px;
@@ -199,13 +246,12 @@
 @media (max-width: 700px) {
     .splash-title { letter-spacing: 1px; }
     .splash-subtitle { letter-spacing: 2px; font-size: 11px; }
-    .splash-whale { font-size: 30px; bottom: 12%; }
 }
 
 @media (prefers-reduced-motion: reduce) {
     #splash-overlay, #splash-content, .splash-title, .splash-subtitle,
     .splash-divider, .splash-message, .splash-progress, .splash-stats,
-    .splash-pod .ring, .splash-pod .seed, .splash-progress .fill, .splash-whale {
+    .splash-progress .fill {
         animation: none !important;
         opacity: 1;
     }

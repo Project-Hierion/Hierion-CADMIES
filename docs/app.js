@@ -11,7 +11,7 @@ document.addEventListener('DOMContentLoaded', function() {
     setTimeout(() => {
         splash.classList.add('hidden');
         app.classList.remove('hidden');
-    }, 4000);
+    }, 5800);
 
     // ---------- NAVIGATION ----------
     const pages = {
