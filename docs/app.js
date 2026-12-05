@@ -1,5 +1,5 @@
 // ============================================================
-// CADMIES — Main Application (v4)
+// CADMIES — Main Application (v5)
 // ============================================================
 
 document.addEventListener('DOMContentLoaded', function() {
@@ -22,17 +22,54 @@ document.addEventListener('DOMContentLoaded', function() {
         map: document.getElementById('page-map')
     };
 
-    function showPage(pageId) {
+    let currentPage = 'dashboard';
+
+    function showPage(pageId, opts) {
+        opts = opts || {};
         Object.values(pages).forEach(p => p.classList.remove('active'));
         if (pages[pageId]) pages[pageId].classList.add('active');
         window.scrollTo(0, 0);
+        currentPage = pageId;
+        // History integration: in-app buttons push; browser back/forward replays.
+        if (!opts.silent) {
+            const target = pageId === 'dashboard' ? '#' : '#' + pageId;
+            if (location.hash !== target) {
+                history.pushState({ page: pageId }, '', target);
+            }
+        }
+        // In-page back buttons return to where the visitor actually came from
+        document.querySelectorAll('.back-btn').forEach(btn => {
+            if (opts.from) btn.dataset.from = opts.from;
+            const lbl = btn.querySelector('span');
+            if (lbl) lbl.textContent = (opts.from === 'dashboard') ? 'Dashboard' : 'Back';
+        });
     }
 
     document.querySelectorAll('[data-page]').forEach(el => {
         el.addEventListener('click', () => {
             const page = el.dataset.page;
-            if (page && pages[page]) showPage(page);
+            if (page && pages[page]) showPage(page, { from: currentPage });
         });
+    });
+
+    // Browser back/forward: replay recorded page states
+    window.addEventListener('popstate', function (e) {
+        const state = e.state || {};
+        let target = state.page;
+        if (!target) {
+            const h = (location.hash || '').replace('#', '');
+            target = pages[h] ? h : 'dashboard';
+        }
+        Object.values(pages).forEach(p => p.classList.remove('active'));
+        if (pages[target]) pages[target].classList.add('active');
+        currentPage = target;
+        window.scrollTo(0, 0);
+    });
+
+    // Deep-link support: opening #browse lands directly on browse
+    window.addEventListener('load', function () {
+        const h = (location.hash || '').replace('#', '');
+        if (h && pages[h]) showPage(h, { silent: true });
     });
 
     // ---------- CONCEPT DATA ----------
