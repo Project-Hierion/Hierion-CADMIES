@@ -75,8 +75,7 @@ kbd { background:rgba(148,163,184,.15); border-radius:4px; padding:1px 5px; font
 <div id="cy"></div>
 
 <div id="info" class="glass">
-  <b>CADMIES Mycelium Map</b> &middot; 650 concepts &middot; 648 links &middot; v3.0 &middot; 2026-12-05 05:12 UTC
-  <br><span class="whale-note">🐋 whale hubs · DeepSeek homage · every concept grows from a sprout 🌱</span>
+  <b>CADMIES Mycelium Map</b> &middot; 650 concepts &middot; 648 links
   &nbsp;<kbd>/</kbd> search &nbsp;<kbd>Esc</kbd> reset
 </div>
 
@@ -104,7 +103,6 @@ kbd { background:rgba(148,163,184,.15); border-radius:4px; padding:1px 5px; font
     <div class="legend-item" data-domain="Ecology" title="click to isolate domain"><div class="color-box" style="background:#4ADE80"></div><span>Ecology (10)</span></div>
     <div class="legend-item" data-domain="Medicine" title="click to isolate domain"><div class="color-box" style="background:#F43F5E"></div><span>Medicine (3)</span></div>
     <div class="legend-item" data-domain="General" title="click to isolate domain"><div class="color-box" style="background:#64748B"></div><span>General (7)</span></div>
-    <div class="legend-item"><span>🐋 whale hub · 🌱 sprout concept</span></div>
     <hr>
     <div class="legend-item"><div class="line-sample" style="border-top:2px solid #34D399"></div><span>builds upon</span></div>
     <div class="legend-item"><div class="line-sample" style="border-top:2px solid #FBBF24"></div><span>related to</span></div>
@@ -214,7 +212,7 @@ var card=document.getElementById('card');
 function esc(s){var d=document.createElement('div');d.textContent=s||'';return d.innerHTML;}
 cy.on('tap','node',function(ev){
   var n=ev.target.data();
-  document.getElementById('cardWhale').innerHTML = n.is_whale ? '🐋 <span>whale hub — DeepSeek homage: dive deep</span>' : '';
+  document.getElementById('cardWhale').innerHTML = '';
   document.getElementById('cardTitle').textContent=n.label;
   document.getElementById('cardDomain').textContent=n.domain+(n.degree?' · '+n.degree+' links':'');
   document.getElementById('cardDef').textContent=n.definition;
