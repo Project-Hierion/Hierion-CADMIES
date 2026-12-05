@@ -195,6 +195,146 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 
     // ---------- BROWSE CONCEPTS (Expandable Cards) ----------
+
+    // ============ CONSTELLATION VIEW ============
+    // Clicking a relationship book-link focuses the grid on the center book
+    // + its kin only, with SVG hyphae connecting them, colored by type.
+    let cvCenterId = null;
+
+    function relColor(key) {
+        return {
+            builds_upon: '56, 189, 248',
+            specializes: '45, 212, 191',
+            related_to: '129, 140, 248',
+            contradicts: '248, 113, 113'
+        }[key] || '129, 140, 248';
+    }
+
+    function conceptById(cid) {
+        return conceptsData.find(x => (x.human_id || x.id) === cid);
+    }
+
+    function openConstellation(centerId) {
+        const center = conceptById(centerId);
+        if (!center) return;
+        cvCenterId = centerId;
+        const cv = document.getElementById('constellation-view');
+        const grid = document.getElementById('constellation-grid');
+        const browseGrid = document.getElementById('browse-grid');
+
+        // gather kin: { id, title, relType }
+        const kin = [];
+        const rels = center.relationships || {};
+        for (const key of Object.keys(rels)) {
+            (rels[key] || []).forEach(item => {
+                if (item.id) kin.push({ id: item.id, title: item.title || item.id, rel: key });
+            });
+        }
+        // dedupe by id (a concept may relate in several ways; keep first, but remember all)
+        const seen = new Map();
+        kin.forEach(k => { if (!seen.has(k.id)) seen.set(k.id, k); });
+
+        document.getElementById('cv-title').textContent =
+            (center.name || 'Concept') + ' \u2014 ' + (seen.size + 1) + ' books in view';
+
+        // render: center first
+        const ids = [centerId, ...seen.keys()];
+        const subset = ids.map(conceptById).filter(Boolean);
+        // temporarily swap the grid the renderer draws into
+        const realGrid = document.getElementById('browse-grid');
+        renderSubsetInto(subset, document.getElementById('constellation-grid'));
+
+        // hide the library, show the constellation
+        browseGrid.parentElement.querySelector('.browse-controls').style.display = 'none';
+        realGrid.style.display = 'none';
+        cv.hidden = false;
+
+        // mark the center card, stamp rel types, then draw the threads
+        setTimeout(() => {
+            const ccard = grid.querySelector('[data-concept-id="' + cssEscape(centerId) + '"]');
+            if (ccard) ccard.classList.add('cv-center', 'expanded');
+            // stamp each kin card with its relationship type for hyphae coloring
+            grid.querySelectorAll('.concept-card:not(.cv-center)').forEach(kard => {
+                const k = seen.get(kard.dataset.conceptId);
+                if (k) kard.dataset.relType = k.rel;
+            });
+            // draw initial threads + redraw after the open-animation settles
+            drawHyphae();
+            setTimeout(drawHyphae, 700);
+        }, 60);
+    }
+
+    function renderSubsetInto(list, gridEl) {
+        // reuse the same card template: temporarily point renderBrowseConcepts at our grid
+        const orig = document.getElementById('browse-grid');
+        orig.id = '_browse_grid_stash';
+        gridEl.id = 'browse-grid';
+        const savedFilter = browseFilter, savedTerm = browseSearchTerm;
+        // stash the full data, render only subset
+        const fullData = conceptsData.slice();
+        conceptsData = list;
+        renderBrowseConcepts('all', '');
+        conceptsData = fullData;
+        gridEl.id = 'constellation-grid';
+        orig.id = 'browse-grid';
+        browseFilter = savedFilter; browseSearchTerm = savedTerm;
+    }
+
+    function cssEscape(v) {
+        return (window.CSS && CSS.escape) ? CSS.escape(v) : String(v).replace(/[^a-zA-Z0-9_-]/g, '\\$&');
+    }
+
+    function drawHyphae() {
+        const stage = document.getElementById('constellation-stage');
+        const svg = document.getElementById('hyphae-layer');
+        const grid = document.getElementById('constellation-grid');
+        if (!stage || !svg || !grid) return;
+        const stageR = stage.getBoundingClientRect();
+        svg.setAttribute('viewBox', '0 0 ' + stageR.width + ' ' + stageR.height);
+        svg.style.width = stageR.width + 'px';
+        svg.style.height = stageR.height + 'px';
+        let paths = '';
+        const centerCard = grid.querySelector('.cv-center');
+        if (centerCard) {
+            const cr = centerCard.getBoundingClientRect();
+            const cx = cr.left - stageR.left + cr.width / 2;
+            const cy = cr.top - stageR.top + cr.height / 2;
+            grid.querySelectorAll('.concept-card:not(.cv-center)').forEach(kard => {
+                const kr = kard.getBoundingClientRect();
+                const kx = kr.left - stageR.left + kr.width / 2;
+                const ky = kr.top - stageR.top + kr.height / 2;
+                const mx = (cx + kx) / 2, my = (cy + ky) / 2;
+                const dx = kx - cx, dy = ky - cy;
+                const bend = Math.min(60, Math.hypot(dx, dy) * 0.18);
+                const c1x = mx - dy / Math.hypot(dx, dy || 1) * bend;
+                const c1y = my + dx / Math.hypot(dx || 1, dy || 1) * bend;
+                const relType = kard.dataset.relType || 'related_to';
+                const rgb = relColor(relType);
+                paths += '<path d="M ' + cx + ' ' + cy + ' Q ' + c1x + ' ' + c1y + ' ' + kx + ' ' + ky +
+                         '" stroke="rgba(' + rgb + ', 0.45)" stroke-width="1.5" fill="none" class="hypha"' +
+                         ' style="--hypha-rgb: ' + rgb + '"/>';
+                // spore node at the midpoint
+                paths += '<circle cx="' + ((cx + kx) / 2) + '" cy="' + ((cy + ky) / 2) +
+                         '" r="2.4" fill="rgba(' + rgb + ', 0.55)"/>';
+            });
+        }
+        svg.innerHTML = paths;
+    }
+
+    function closeConstellation() {
+        const cv = document.getElementById('constellation-view');
+        cv.hidden = true;
+        cvCenterId = null;
+        const browseGrid = document.getElementById('browse-grid');
+        browseGrid.style.display = '';
+        const controls = browseGrid.parentElement.querySelector('.browse-controls');
+        if (controls) controls.style.display = '';
+        renderBrowseConcepts(browseFilter, browseSearchTerm);
+    }
+
+    // wire rel-tag clicks to open the constellation instead of jumping
+    // (rebinding happens per-render in the delegated handler below)
+
     // jump to a concept book: reset filters, search its id, open its card
     function jumpToConcept(conceptId) {
         if (!conceptId) return;
@@ -352,7 +492,9 @@ document.addEventListener('DOMContentLoaded', function() {
         grid.querySelectorAll('.rel-tag').forEach(tag => {
             tag.addEventListener('click', (e) => {
                 e.stopPropagation();
-                jumpToConcept(tag.dataset.targetId);
+                const card = tag.closest('.concept-card');
+                const centerId = card ? card.dataset.conceptId : null;
+                openConstellation(centerId || tag.dataset.targetId);
             });
         });
         // CID copy
@@ -375,6 +517,25 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 
     // ---------- SEARCH (Browse) ----------
+    const cvExit = document.getElementById('cv-exit');
+    if (cvExit) cvExit.addEventListener('click', closeConstellation);
+    // chaining: while in a constellation, clicking a rel-tag re-centers on THAT book's owner
+    const cvGrid = document.getElementById('constellation-grid');
+    if (cvGrid) {
+        cvGrid.addEventListener('click', function (e) {
+            const tag = e.target.closest('.rel-tag');
+            if (!tag) return;
+            e.stopPropagation();
+            const card = tag.closest('.concept-card');
+            const centerId = card ? card.dataset.conceptId : null;
+            if (centerId) openConstellation(centerId);
+        });
+    }
+    let cvResizeT;
+    addEventListener('resize', function () {
+        if (cvCenterId) { clearTimeout(cvResizeT); cvResizeT = setTimeout(drawHyphae, 200); }
+    });
+
     document.getElementById('browse-search').addEventListener('input', function() {
         const search = this.value;
         const activeFilter = document.querySelector('#browse-filters .filter-btn.active');
