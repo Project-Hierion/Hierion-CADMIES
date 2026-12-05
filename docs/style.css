@@ -871,17 +871,7 @@ a:hover { color: #F1F5F9; }
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
-.card-cid-closed {
-  margin-top: auto;
-  font-size: 10.5px;
-  color: var(--text-dim);
-  font-family: ui-monospace, 'SF Mono', Menlo, monospace;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  direction: rtl;          /* show the tail — the unique part */
-  text-align: left;
-}
+
 .expand-hint {
   font-size: 11px;
   color: var(--accent);
@@ -971,22 +961,49 @@ a:hover { color: #F1F5F9; }
 
 /* --- CID drawer, full, tucked neatly --- */
 .cid-box {
-  font-size: 10.5px;
-  color: var(--text-dim);
-  padding-top: 10px;
-  border-top: 1px solid rgba(148, 163, 184, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 2px 0 0;
+  padding: 10px 10px;
+  border: 1px solid rgba(129, 140, 248, 0.3);
+  border-radius: var(--radius-sm);
+  background: linear-gradient(135deg, rgba(129, 140, 248, 0.06), rgba(45, 212, 191, 0.05));
+  cursor: pointer;
+  transition: border-color 0.25s, box-shadow 0.25s;
 }
-.cid-box strong { color: var(--text-secondary); font-weight: 600; }
+.cid-box:hover {
+  border-color: rgba(129, 140, 248, 0.65);
+  box-shadow: 0 0 18px rgba(129, 140, 248, 0.15);
+}
+.cid-label {
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: var(--accent);
+  border: 1px solid rgba(129, 140, 248, 0.4);
+  border-radius: 4px;
+  padding: 2px 6px;
+  flex-shrink: 0;
+}
 .cid-box code {
   font-family: ui-monospace, 'SF Mono', Menlo, monospace;
   font-size: 10.5px;
   word-break: break-all;
-  color: var(--text-dim);
-  cursor: pointer;
-  transition: color 0.2s;
+  text-align: center;
+  color: var(--text-secondary);
+  line-height: 1.5;
 }
-.cid-box code:hover { color: var(--accent); }
-.cid-box .copied-flag { color: var(--accent); opacity: 0; transition: opacity 0.3s; }
+.cid-box .copied-flag {
+  font-size: 9.5px;
+  letter-spacing: 1px;
+  color: var(--accent);
+  opacity: 0;
+  transition: opacity 0.3s;
+  flex-shrink: 0;
+  align-self: center;
+}
 .cid-box .copied-flag.show { opacity: 1; }
 
 /* domain accent colors per canonical domain (spine left edge + badge) */

@@ -87,6 +87,21 @@ document.addEventListener('DOMContentLoaded', function() {
     }
     wireStatCards();
 
+    let conceptIndex = {};
+    function buildConceptIndex() {
+        conceptIndex = {};
+        conceptsData.forEach(c => { conceptIndex[c.human_id] = c; });
+    }
+
+    // slugify: same convention as the map generator
+    function slugify(t) {
+        return String(t).toLowerCase().trim()
+            .replace(/[\u0300-\u036f]/g, '')
+            .replace(/[‘’]/g, '')
+            .replace(/[^a-z0-9]+/g, '_')
+            .replace(/^_+|_+$/g, '');
+    }
+
     // ---------- CONCEPT DATA ----------
     let conceptsData = [];
     let domainCounts = {};
@@ -107,7 +122,9 @@ document.addEventListener('DOMContentLoaded', function() {
             const data = await res.json();
 
             if (data['@graph']) {
-                conceptsData = data['@graph'];
+                conceptsData = data['@graph'] || [];
+                // Derived ids: the @graph has no id field — slugify the name
+                conceptsData.forEach(c => { c.human_id = slugify(c.name || ''); });
             } else if (Array.isArray(data)) {
                 conceptsData = data;
             } else {
@@ -136,6 +153,9 @@ document.addEventListener('DOMContentLoaded', function() {
 
             document.getElementById('browse-count').textContent =
                 `${conceptsData.length} concepts in the mycelium`;
+
+            // Index by id for constellation lookups
+            buildConceptIndex();
 
             // Build domain filters
             buildDomainFilters('browse-filters', 'browse-grid');
@@ -211,7 +231,7 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 
     function conceptById(cid) {
-        return conceptsData.find(x => (x.human_id || x.id) === cid);
+        return conceptIndex[cid] || conceptsData.find(x => (x.human_id || x.id) === cid);
     }
 
     function openConstellation(centerId) {
@@ -253,6 +273,7 @@ document.addEventListener('DOMContentLoaded', function() {
         setTimeout(() => {
             const ccard = grid.querySelector('[data-concept-id="' + cssEscape(centerId) + '"]');
             if (ccard) ccard.classList.add('cv-center', 'expanded');
+            if (!ccard) console.warn('CV: center card not found for', centerId);
             // stamp each kin card with its relationship type for hyphae coloring
             grid.querySelectorAll('.concept-card:not(.cv-center)').forEach(kard => {
                 const k = seen.get(kard.dataset.conceptId);
@@ -456,7 +477,6 @@ document.addEventListener('DOMContentLoaded', function() {
                     <div class="card-header">
                         <span class="domain-badge">${escapeHtml(domain)}</span>
                         <h4>${escapeHtml(title)}</h4>
-                        <span class="card-cid-closed">${escapeHtml(cid || '')}</span>
                         <span class="expand-hint">Click to open the book ↓</span>
                     </div>
                     <div class="card-detail">
@@ -469,7 +489,7 @@ document.addEventListener('DOMContentLoaded', function() {
                                 <h5>Relationships</h5>
                                 ${relHtml || '<p class="no-rels">No relationships recorded yet.</p>'}
                             </div>
-                            ${cid ? `<div class="cid-box"><strong>CID</strong> <code title="Click to copy">${escapeHtml(cid)}</code> <span class="copied-flag">· copied</span></div>` : ''}
+                            ${cid ? `<div class="cid-box" title="The permanent fingerprint of this book — click to copy"><span class="cid-label">CID</span><code>${escapeHtml(cid)}</code><span class="copied-flag">copied</span></div>` : ''}
                         </div>
                     </div>
                 </article>
