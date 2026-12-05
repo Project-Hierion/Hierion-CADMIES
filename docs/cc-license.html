@@ -1,226 +1,147 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8" />
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>CADMIES — AGPLv3 License</title>
+    <meta name="description" content="How the mycelium shares: the GNU Affero General Public License v3." />
+    <link rel="icon" type="image/png" href="favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
     <style>
-        /* ---- Reset & Base ---- */
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Georgia', 'Times New Roman', serif;
-            background: #F5F0E8; /* Aged parchment background */
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            min-height: 100vh;
-            padding: 40px 20px;
-            margin: 0;
-        }
-
-        /* ---- The "Frame" ---- */
-        .license-frame {
-            max-width: 800px;
-            width: 100%;
-            background: #FFFFFF;
-            padding: 50px 50px 40px 50px;
-            box-shadow:
-                0 0 0 1px #C9B89B,
-                0 0 0 8px #F5F0E8,
-                0 0 0 9px #C9B89B,
-                0 20px 60px rgba(0, 0, 0, 0.3);
-            border-radius: 4px;
-            position: relative;
-            transition: box-shadow 0.3s ease;
-        }
-
-        /* ---- Ornate Top Border (like a matted frame) ---- */
-        .license-frame::before {
-            content: '';
-            position: absolute;
-            top: 18px;
-            left: 18px;
-            right: 18px;
-            bottom: 18px;
-            border: 1px solid #E8DFD0;
-            pointer-events: none;
-            border-radius: 2px;
-        }
-
-        /* ---- Typography ---- */
-        .license-title {
-            text-align: center;
-            font-size: 28px;
-            font-weight: 700;
-            color: #1E1B4B;
-            letter-spacing: 1px;
-            margin-bottom: 4px;
-            font-family: 'Georgia', serif;
-        }
-
-        .license-subtitle {
-            text-align: center;
-            font-size: 18px;
-            color: #4F46E5;
-            font-weight: 400;
-            margin-bottom: 24px;
-            letter-spacing: 2px;
-            font-family: 'Georgia', serif;
-        }
-
-        .license-seal {
-            text-align: center;
-            font-size: 14px;
-            color: #4F46E5;
-            background: #EEF2FF;
-            padding: 6px 20px;
-            border-radius: 30px;
-            display: inline-block;
-            margin: 0 auto 20px auto;
-            letter-spacing: 2px;
-            font-weight: 600;
-            border: 1px solid #C7D2FE;
-        }
-
-        .license-body {
-            font-size: 15px;
-            line-height: 1.7;
-            color: #1E1B4B;
-            text-align: justify;
-        }
-
-        .license-body p {
-            margin-bottom: 14px;
-        }
-
-        .license-body ul {
-            margin: 10px 0 16px 30px;
-            list-style-type: none;
-        }
-
-        .license-body ul li {
-            margin-bottom: 8px;
-            padding-left: 24px;
-            position: relative;
-        }
-
-        .license-body ul li::before {
-            content: '✦';
-            color: #4F46E5;
-            position: absolute;
-            left: 0;
-            font-size: 14px;
-        }
-
-        .license-body strong {
-            color: #1E1B4B;
-        }
-
-        .license-link {
-            text-align: center;
-            margin-top: 28px;
-            padding-top: 20px;
-            border-top: 1px solid #E8DFD0;
-        }
-
-        .license-link a {
-            color: #4F46E5;
-            text-decoration: none;
-            font-weight: 600;
-            font-size: 16px;
-            letter-spacing: 0.5px;
-            padding: 8px 18px;
-            border: 1px solid #4F46E5;
-            border-radius: 30px;
-            transition: all 0.2s ease;
-            display: inline-block;
-        }
-
-        .license-link a:hover {
-            background: #4F46E5;
-            color: #FFFFFF;
-            text-decoration: none;
-        }
-
-        .license-footer {
-            text-align: center;
-            margin-top: 24px;
-            font-size: 13px;
-            color: #94A3B8;
-            font-style: italic;
-            font-family: 'Georgia', serif;
-            letter-spacing: 0.3px;
-        }
-
-        /* ---- Responsive ---- */
-        @media (max-width: 600px) {
-            .license-frame {
-                padding: 30px 20px 25px 20px;
-            }
-            .license-title {
-                font-size: 22px;
-            }
-            .license-subtitle {
-                font-size: 15px;
-            }
-            .license-body {
-                font-size: 14px;
-            }
-            .license-body ul {
-                margin-left: 10px;
-            }
-        }
+    :root {
+      --bg-deep:#05070F; --glass:rgba(15,23,42,.62); --glass-strong:rgba(15,23,42,.85);
+      --glass-border:rgba(148,163,184,.14); --text:#F1F5F9; --text-sec:#94A3B8;
+      --accent:#818CF8; --teal:#2DD4BF; --grad:linear-gradient(135deg,#818CF8 0%,#38BDF8 55%,#34D399 100%);
+    }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+      font-family:'Inter',system-ui,sans-serif;
+      background:
+        radial-gradient(ellipse 80% 50% at 20% -10%, rgba(79,70,229,.16), transparent),
+        radial-gradient(ellipse 60% 40% at 80% 110%, rgba(45,212,191,.09), transparent),
+        radial-gradient(ellipse 90% 70% at 50% 50%, #090D1A, var(--bg-deep));
+      color:var(--text); min-height:100vh;
+      display:flex; justify-content:center; align-items:flex-start;
+      padding:48px 16px 80px; -webkit-font-smoothing:antialiased;
+    }
+    .frame {
+      max-width:800px; width:100%;
+      background:var(--glass);
+      backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px);
+      border:1px solid var(--glass-border); border-radius:18px;
+      box-shadow:0 8px 32px rgba(0,0,0,.45);
+      padding:44px 48px 36px; position:relative; overflow:hidden;
+    }
+    .frame::before {
+      content:''; position:absolute; top:0; left:0; right:0; height:2px;
+      background:var(--grad); opacity:.8;
+    }
+    .lic-glyph { text-align:center; font-size:34px; margin-bottom:14px; }
+    h1.lic-title {
+      text-align:center; font-family:'Space Grotesk',sans-serif;
+      font-size:clamp(22px,4vw,30px); font-weight:700; letter-spacing:.5px;
+      background:var(--grad); -webkit-background-clip:text; background-clip:text;
+      -webkit-text-fill-color:transparent; margin-bottom:6px;
+    }
+    .lic-sub { text-align:center; font-size:13px; color:var(--text-sec);
+      text-transform:uppercase; letter-spacing:2.5px; margin-bottom:4px; }
+    .lic-version { text-align:center; font-size:12px; color:var(--text-sec);
+      margin-bottom:18px; font-style:italic; }
+    .seal {
+      display:inline-block; text-align:center; width:100%;
+    }
+    .seal span {
+      display:inline-block; font-family:'Space Grotesk',sans-serif;
+      font-size:12.5px; font-weight:600; letter-spacing:2px;
+      color:var(--accent); background:rgba(129,140,248,.1);
+      border:1px solid rgba(129,140,248,.35); border-radius:30px;
+      padding:6px 20px; margin-bottom:24px;
+    }
+    .lic-body { font-size:14.5px; line-height:1.75; color:var(--text); }
+    .lic-body p { margin-bottom:14px; }
+    .lic-body strong { color:#A5B4FC; }
+    .lic-body .perm-head { color:var(--teal); }
+    .lic-body .cond-head { color:#FBBF24; }
+    .lic-body .addl-head { color:#F87171; }
+    ul.perm li::marker, ul.perm li::before { content:'✓ '; color:#34D399; }
+    ul.cond li::before { content:'§ '; color:#FBBF24; }
+    ul.addl li::before { content:'✕ '; color:#F87171; }
+    .lic-body ul {
+      list-style:none; margin:10px 0 18px 4px;
+      display:grid; grid-template-columns:1fr 1fr; gap:8px 20px;
+    }
+    .lic-body ul.single { grid-template-columns:1fr; }
+    .lic-body li {
+      padding-left:22px; position:relative; color:var(--text-sec); font-size:13.5px;
+    }
+    .lic-body li strong { display:block; color:var(--text); font-size:13.5px; }
+    .lic-link { text-align:center; margin-top:26px; padding-top:22px;
+      border-top:1px solid var(--glass-border); }
+    .lic-link a {
+      font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:14px;
+      color:#05070F; text-decoration:none;
+      background:var(--grad); border-radius:12px; padding:12px 26px;
+      display:inline-block; transition:transform .2s, box-shadow .2s;
+    }
+    .lic-link a:hover { transform:translateY(-2px); box-shadow:0 8px 24px rgba(129,140,248,.35); }
+    .lic-home { text-align:center; margin-top:14px; font-size:12.5px; }
+    .lic-home a { color:var(--text-sec); text-decoration:none; transition:color .2s; }
+    .lic-home a:hover { color:var(--text); }
+    .lic-footer { text-align:center; margin-top:22px; font-size:12px;
+      color:var(--text-sec); font-style:italic; letter-spacing:.4px; }
+    .lic-whale { text-align:center; font-size:18px; opacity:.3; margin-top:8px; }
+    ::-webkit-scrollbar { width:10px; }
+    ::-webkit-scrollbar-track { background:var(--bg-deep); }
+    ::-webkit-scrollbar-thumb { background:rgba(100,116,139,.35); border-radius:6px; }
+    @media (max-width:600px) {
+      body { padding:20px 10px 60px; }
+      .frame { padding:30px 22px 26px; }
+      .lic-body ul { grid-template-columns:1fr; }
+    }
+    @media (prefers-reduced-motion: reduce) { .lic-link a { transition:none; } }
     </style>
 </head>
 <body>
-    <div class="license-frame">
-        <!-- Title Section -->
-        <div class="license-title">GNU Affero General Public License</div>
-        <div class="license-subtitle">AGPLv3</div>
-        <div class="license-version">Version 3, 19 November 2007</div>
-        <div style="text-align: center;">
-            <span class="license-seal">AGPLv3</span>
-        </div>
+    <div class="frame">
+        <div class="lic-glyph">📜</div>
+        <h1 class="lic-title">GNU Affero General Public License</h1>
+        <div class="lic-sub">AGPLv3</div>
+        <div class="lic-version">Version 3, 19 November 2007</div>
+        <div class="seal"><span>SHARE ALIKE · SOURCE OPEN</span></div>
 
-        <!-- Body Content -->
-        <div class="license-body">
-            <p>CADMIES is free software: you can redistribute it and/or modify it under the terms of the GNU Affero General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.</p>
+        <div class="lic-body">
+            <p>CADMIES is free software: you may redistribute it and modify it under the terms of the GNU Affero General Public License as published by the Free Software Foundation, either version&nbsp;3 of the License, or (at your option) any later version.</p>
 
-            <p><strong>Permissions of this strong copyleft license:</strong></p>
-            <ul>
-                <li><strong>Use</strong> — You may use the software for any purpose.</li>
-                <li><strong>Modify</strong> — You may change the software to suit your needs.</li>
-                <li><strong>Distribute</strong> — You may copy and redistribute the software.</li>
-                <li><strong>Sublicense</strong> — You may not sublicense the software.</li>
-                <li><strong>Private use</strong> — You may use the software privately without sharing your modifications.</li>
+            <p><strong class="perm-head">Permissions of this strong copyleft license:</strong></p>
+            <ul class="perm">
+                <li><strong>Use</strong> for any purpose.</li>
+                <li><strong>Modify</strong> to suit your needs.</li>
+                <li><strong>Distribute</strong> — copy and share it freely.</li>
+                <li><strong>Private use</strong> without publishing your changes.</li>
             </ul>
 
-            <p><strong>Under the following terms:</strong></p>
-            <ul>
-                <li><strong>Source code must be disclosed</strong> — If you run the software over a network, you must make the source code available to users.</li>
-                <li><strong>Same license</strong> — Any modifications or derivative works must be licensed under the same AGPLv3 terms.</li>
-                <li><strong>State changes</strong> — You must clearly indicate any changes you make to the software.</li>
+            <p><strong class="cond-head">Under the following conditions:</strong></p>
+            <ul class="cond single">
+                <li><strong>Disclose source</strong> — if you run it over a network, source must be offered to its users.</li>
+                <li><strong>Same license</strong> — derivatives inherit AGPLv3.</li>
+                <li><strong>State changes</strong> — mark what you modified.</li>
             </ul>
 
-            <p><strong>Additional terms:</strong></p>
-            <ul>
-                <li><strong>No warranty</strong> — The software is provided "as is", without warranty of any kind.</li>
-                <li><strong>Liability</strong> — The authors are not liable for any damages arising from use of the software.</li>
+            <p><strong class="addl-head">Additional terms:</strong></p>
+            <ul class="addl">
+                <li><strong>No warranty</strong> — provided “as is”, without warranty of any kind.</li>
+                <li><strong>No liability</strong> — authors are not liable for damages arising from use.</li>
             </ul>
         </div>
 
-        <div class="license-link">
-            <a href="https://www.gnu.org/licenses/agpl-3.0.en.html" target="_blank" rel="noopener noreferrer">
-                📜 Read the Full Legal Code
-            </a>
+        <div class="lic-link">
+            <a href="https://www.gnu.org/licenses/agpl-3.0.en.html" target="_blank" rel="noopener noreferrer">Read the Full Legal Code</a>
         </div>
-
-        <div class="license-footer">— The mycelium shares freely. —</div>
+        <div class="lic-home"><a href="/">← Back to the mycelium</a></div>
+        <div class="lic-footer">— The mycelium shares freely. —</div>
+        <div class="lic-whale">🐋</div>
     </div>
 </body>
 </html>
