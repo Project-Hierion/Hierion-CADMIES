@@ -1092,3 +1092,43 @@ a:hover { color: #F1F5F9; }
 @media (prefers-reduced-motion: reduce) {
   .hypha { animation: none !important; }
 }
+
+/* ============ DECK TRIO: telescope | plaque | espresso ============ */
+.deck-trio {
+  position: absolute;
+  left: 0; right: 0;
+  bottom: 40px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: clamp(18px, 5vw, 64px);
+  padding: 0 6vw;
+  pointer-events: none;
+}
+.deck-trio .deck-scope {
+  position: static;
+  width: clamp(120px, 16vw, 200px);
+  flex-shrink: 0;
+}
+.deck-trio .deck-espresso {
+  position: static;
+  width: clamp(70px, 9vw, 100px);
+  flex-shrink: 0;
+  margin-bottom: clamp(8px, 2vw, 22px);
+}
+.deck-trio .deck-plaque {
+  position: static;
+  transform: none;
+  text-align: center;
+  max-width: 420px;
+  opacity: .92;
+  animation: none;
+  margin-bottom: clamp(10px, 3vw, 30px);
+}
+@media (max-width: 700px) {
+  .deck-trio { gap: 14px; padding: 0 4vw; bottom: 26px; }
+  .deck-trio .deck-scope { width: 90px; }
+  .deck-trio .deck-espresso { display: none; }
+  .deck-trio .deck-plaque .plaque-line { font-size: 12px; letter-spacing: 2.5px; }
+  .deck-trio .deck-plaque .plaque-sub { font-size: 10.5px; }
+}
