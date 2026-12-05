@@ -89,7 +89,7 @@
             <h1 class="splash-title">CADMIES</h1>
             <p class="splash-subtitle">Cosmium Angelo Digital Mycorrhizal Intelligence EcoSystem</p>
             <div class="splash-divider"><span class="node"></span></div>
-            <p class="splash-message"><span id="splash-msg" class="fade">Spores germinating…</span></p>
+            <p class="splash-message"><span id="splash-msg" class="fade">A seed arrives…</span></p>
             <div class="splash-progress"><div class="fill"></div></div>
             <p class="splash-stats"><b>650</b> concepts · <b>16</b> domains · <b>686</b> relationships · AGPLv3</p>
         </div>
@@ -116,9 +116,9 @@
             life: 1, trail: [] }); }
           var msgEl = document.getElementById('splash-msg');
           var MSGS = [
-            'Spores germinating…',
-            'Threads seeking kin…',
-            'Here’s what the mycelium knows…',
+            'A seed arrives…',
+            'Roots seek the dark…',
+            'The sprout reaches for light…',
             'Opening the library…'
           ];
           var mi = 0;
@@ -128,8 +128,8 @@
             void msgEl.offsetWidth; // restart animation
             msgEl.textContent = MSGS[mi];
             msgEl.classList.add('fade');
-          }, 1050);
-          setTimeout(function(){ clearInterval(msgTimer); }, 4200);
+          }, 1150);
+          setTimeout(function(){ clearInterval(msgTimer); }, 5800);
           var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
           function draw(ts) {
             ctx.clearRect(0, 0, cv.width, cv.height);
@@ -492,9 +492,8 @@
       // soft-lit discs that wander across the view, orbit-like
       var planets = [];
       var PLANET_TYPES = [
-        { r: 26, base: '125, 211, 252', tilt: -0.35, speed: 0.010, ring: false },  // ice-blue
-        { r: 18, base: '251, 191, 36',  tilt: 0.5,  speed: 0.016, ring: true  },   // amber ringed
-        { r: 34, base: '167, 139, 250', tilt: -0.2, speed: 0.007, ring: false }     // violet giant
+        { r: 44, base: '216, 180, 140', tilt: -0.25, band: true,  ring: false },  // Jupiter: banded tan giant
+        { r: 38, base: '233, 213, 166', tilt: 0.45,  band: true,  ring: true  }    // Saturn: pale gold, ringed
       ];
       function spawnPlanet() {
         var t = PLANET_TYPES[Math.floor(Math.random() * PLANET_TYPES.length)];
@@ -503,7 +502,7 @@
           t: t,
           x: fromLeft ? -t.r * 2 : W + t.r * 2,
           y: H * (0.2 + Math.random() * 0.55),
-          vx: (fromLeft ? 1 : -1) * t.speed * 60,
+          vx: (fromLeft ? 1 : -1) * (0.18 + Math.random() * 0.12),
           vy: (Math.random() - 0.5) * 0.08,
           alpha: 0,
           ringAng: Math.random() * Math.PI
@@ -520,27 +519,48 @@
       function easeIn(t) { return t * t * t; }
 
       function drawPlanet(p) {
+        var a = p.alpha;
         var gr = ctx.createRadialGradient(
-          p.x + p.t.r * 0.4, p.y - p.t.r * 0.5, p.t.r * 0.1,
+          p.x + p.t.r * 0.35, p.y - p.t.r * 0.4, p.t.r * 0.1,
           p.x, p.y, p.t.r
         );
-        gr.addColorStop(0, 'rgba(' + p.t.base + ', ' + (0.30 * p.alpha) + ')');
-        gr.addColorStop(1, 'rgba(' + p.t.base + ', ' + (0.06 * p.alpha) + ')');
+        gr.addColorStop(0, 'rgba(' + p.t.base + ', ' + (0.34 * a) + ')');
+        gr.addColorStop(1, 'rgba(' + p.t.base + ', ' + (0.08 * a) + ')');
         ctx.fillStyle = gr;
         ctx.beginPath(); ctx.arc(p.x, p.y, p.t.r, 0, 6.283); ctx.fill();
-        // terminator line (shadow side)
-        ctx.strokeStyle = 'rgba(5, 7, 15, ' + (0.35 * p.alpha) + ')';
+        // cloud bands (clip to disc)
+        ctx.save();
+        ctx.beginPath(); ctx.arc(p.x, p.y, p.t.r, 0, 6.283); ctx.clip();
+        for (var b = -2; b <= 2; b++) {
+          ctx.strokeStyle = 'rgba(5, 7, 15, ' + (0.10 * a * Math.abs(Math.sin(b * 2.1 + p.t.tilt))) + ')';
+          ctx.lineWidth = 2;
+          ctx.beginPath();
+          ctx.ellipse(p.x, p.y + b * p.t.r * 0.28, p.t.r, p.t.r * 0.10, p.t.tilt * 0.3, 0, 6.283);
+          ctx.stroke();
+        }
+        if (!p.t.ring) {  // Jupiter: the Great Red Spot, a quiet rust smudge
+          ctx.fillStyle = 'rgba(191, 106, 74, ' + (0.22 * a) + ')';
+          ctx.beginPath();
+          ctx.ellipse(p.x + p.t.r * 0.3, p.y + p.t.r * 0.25, p.t.r * 0.22, p.t.r * 0.12, 0.2, 0, 6.283);
+          ctx.fill();
+        }
+        ctx.restore();
+        // night side rim
+        ctx.strokeStyle = 'rgba(5, 7, 15, ' + (0.30 * a) + ')';
         ctx.lineWidth = 1.5;
         ctx.beginPath();
-        ctx.ellipse(p.x, p.y, p.t.r, p.t.r * Math.abs(Math.cos(p.tilt)), 0, Math.PI, 0);
+        ctx.arc(p.x, p.y, p.t.r - 0.5, Math.PI * 0.55, Math.PI * 1.45);
         ctx.stroke();
-        if (p.t.ring) {
+        if (p.t.ring) {  // Saturn
           ctx.save();
           ctx.translate(p.x, p.y);
           ctx.rotate(p.t.tilt);
-          ctx.strokeStyle = 'rgba(251, 191, 36, ' + (0.16 * p.alpha) + ')';
-          ctx.lineWidth = 2;
-          ctx.beginPath(); ctx.ellipse(0, 0, p.t.r * 1.7, p.t.r * 0.5, 0, 0, 6.283); ctx.stroke();
+          ctx.strokeStyle = 'rgba(233, 213, 166, ' + (0.14 * a) + ')';
+          ctx.lineWidth = 3;
+          ctx.beginPath(); ctx.ellipse(0, 0, p.t.r * 1.9, p.t.r * 0.45, 0, 0, 6.283); ctx.stroke();
+          ctx.lineWidth = 1;
+          ctx.strokeStyle = 'rgba(233, 213, 166, ' + (0.10 * a) + ')';
+          ctx.beginPath(); ctx.ellipse(0, 0, p.t.r * 2.2, p.t.r * 0.55, 0, 0, 6.283); ctx.stroke();
           ctx.restore();
         }
       }
@@ -558,7 +578,7 @@
           pt = 0;
           ph = PHASE[phaseIdx];
           // entering DEEPSPACE: set per-star drift targets & schedule visitors
-          if (ph === 'DEEPSPACE') { nextCometIn = 1200 + Math.random() * 1500; nextPlanetIn = 1500 + Math.random() * 2500; }
+          if (ph === 'DEEPSPACE') { nextCometIn = 1200 + Math.random() * 1500; nextPlanetIn = 30000 + Math.random() * 60000; }
         }
 
         // target spread per phase
@@ -648,14 +668,17 @@
         // ===== planets =====
         if (ph === 'DEEPSPACE') {
           planetTimer += 16;
-          if (planetTimer >= nextPlanetIn) { spawnPlanet(); planetTimer = 0; nextPlanetIn = 6000 + Math.random() * 5000; }
+          if (planetTimer >= nextPlanetIn && planets.length === 0) {
+            spawnPlanet(); planetTimer = 0;
+            nextPlanetIn = 45000 + Math.random() * 75000;  // once in a long, long while
+          }
         }
         for (var p2 = planets.length - 1; p2 >= 0; p2--) {
           var pl = planets[p2];
           pl.x += pl.vx; pl.y += pl.vy;
           // gentle fade in, then out near the far edge
           var edgeDist = (pl.vx > 0) ? (W - pl.x) : pl.x;
-          pl.alpha = Math.min(0.85, Math.min(pl.x / (W * 0.25), edgeDist / (W * 0.25)));
+          pl.alpha = Math.min(0.5, Math.min(pl.x / (W * 0.25), edgeDist / (W * 0.25)));
           if (pl.x < -pl.t.r * 3 || pl.x > W + pl.t.r * 3) { planets.splice(p2, 1); continue; }
           drawPlanet(pl);
         }
