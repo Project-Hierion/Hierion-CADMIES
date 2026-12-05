@@ -51,9 +51,9 @@ EDGE_STYLES = {
 WHALE = '\U0001F40B'  # whale glyph
 SPROUT = '\U0001F331'  # sprout glyph
 
-# Nodes carrying the whale INSIDE their circle. Provisional: top-3 hubs;
+# Nodes carrying the whale INSIDE their circle. FINAL LIST: gardener decision.
 # final list is the gardener decision. Everyone else gets the sprout.
-WHALE_NODES = {'emergence', 'cosmium', 'quantum_entanglement'}
+WHALE_NODES = set()  # empty until gardener decides the roster (2026-12-05)
 
 def emoji_uri(ch, color_hex):
     '''Render emoji glyph as inline SVG data-URI for cytoscape background-image.'''
