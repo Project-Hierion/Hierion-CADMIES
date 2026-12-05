@@ -378,3 +378,70 @@ a:hover { color: #F1F5F9; }
 ::-webkit-scrollbar-track { background: var(--bg-deep); }
 ::-webkit-scrollbar-thumb { background: rgba(100, 116, 139, 0.35); border-radius: 6px; }
 ::-webkit-scrollbar-thumb:hover { background: rgba(129, 140, 248, 0.5); }
+
+/* ============================================================
+   MOBILE PASS v3.1 — phone-first ergonomics
+   ============================================================ */
+@media (max-width: 700px) {
+  .app-container, .full-page-container { padding: 20px 12px 72px; }
+
+  /* hero + tagline */
+  .hero-title { font-size: 2rem; }
+  .header-tagline { font-size: 11px; line-height: 1.5; padding: 0 6px; }
+  .header-emoji { font-size: 30px !important; }
+
+  /* stats: 2×3 grid, tighter */
+  .stats-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; margin-bottom: 24px; }
+  .stat-card { padding: 14px 8px; }
+  .stat-number { font-size: 19px; }
+  .stat-orcid .stat-number { font-size: 11px !important; letter-spacing: 0; word-break: break-all; }
+  .stat-label { font-size: 10px; letter-spacing: 0.5px; }
+
+  /* nav cards: single column, big tap targets */
+  .nav-grid { grid-template-columns: 1fr; gap: 12px; }
+  .nav-card { padding: 18px 18px; }
+  .nav-card-icon { font-size: 26px; margin-bottom: 8px; }
+  .nav-card h3 { font-size: 15.5px; }
+  .nav-card p { font-size: 12.5px; }
+
+  /* touch affordances: kill hover-lift (sticky on touch), min 44px targets */
+  .stat-card:hover, .nav-card:hover, .concept-card:hover, .btn-primary:hover
+    { transform: none; }
+  .back-btn, .btn-primary, .btn-secondary { min-height: 44px; }
+  .back-btn { padding: 12px 18px; font-size: 14px; }
+
+  /* browse: compact search + chips */
+  .browse-controls { gap: 8px; }
+  .browse-controls input[type="text"] { padding: 12px 12px; font-size: 16px; /* prevents iOS zoom */ }
+  .domain-filter { width: 100%; padding: 12px; font-size: 16px; /* iOS zoom-proof */ }
+  .concept-grid { grid-template-columns: 1fr; gap: 10px; }
+  .domain-tags { gap: 6px; }
+  .domain-tag { font-size: 11px; padding: 6px 10px; }
+
+  /* doctor sign breathing room */
+  .doctor-out { padding: 34px 20px; margin: 32px auto; }
+  .doctor-out h2 { font-size: 21px; }
+  .doctor-out p { font-size: 13.5px; }
+
+  /* map embed shorter */
+  .map-frame { height: 62vh; }
+
+  /* translate controls stacked neatly */
+  .translate-controls { gap: 8px; }
+  .translate-toggle { padding: 8px 14px; font-size: 13px; }
+  #translate-select { width: 100%; max-width: 240px; padding: 10px; font-size: 16px; }
+
+  /* whale watermark smaller, less in the way */
+  .whale-mark { font-size: 18px; right: 12px; bottom: 12px; }
+
+  /* footer */
+  .referral-footer { flex-wrap: wrap; }
+}
+
+/* respect users who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .starfield::after { animation: none; }
+  .whale-mark { animation: none; }
+  .page.active { animation: none; }
+  * { transition-duration: 0.01ms !important; }
+}
