@@ -262,18 +262,7 @@ a:hover { color: #F1F5F9; }
 }
 .browse-controls input[type="text"]:focus { border-color: var(--accent); box-shadow: var(--shadow-glow); }
 .concept-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
-.concept-card {
-  background: var(--glass);
-  border: 1px solid var(--glass-border);
-  border-radius: var(--radius-md);
-  padding: 18px;
-  cursor: pointer;
-  transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
-}
-.concept-card:hover { border-color: rgba(129, 140, 248, 0.5); transform: translateY(-2px); box-shadow: var(--shadow-glow); }
-.concept-card h4 { font-size: 14.5px; margin-bottom: 6px; color: var(--text-primary); }
-.concept-card .concept-domain { font-size: 11px; color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.6px; margin-bottom: 8px; }
-.concept-card p { font-size: 12.5px; color: var(--text-secondary); line-height: 1.55; }
+/* concept-card base styles superseded by THE BOOK STANDARD (below) */
 .domain-filter {
   background: var(--glass);
   border: 1px solid var(--glass-border);
@@ -828,4 +817,202 @@ a:hover { color: #F1F5F9; }
 @media (prefers-reduced-motion: reduce) {
   .domain-card, .domain-card:hover, .dc-bar .fill { animation: none !important; transition: none !important; }
   .domain-card:hover { transform: none; }
+}
+/* ============================================================
+   THE BOOK STANDARD — uniform concept cards (books on shelves)
+   Closed spine: domain chip · title · CID · expand hint — fixed height.
+   Open book: description, insight, poetry, relationships, full CID.
+   ============================================================ */
+.concept-grid { grid-auto-flow: dense; }
+
+.concept-card {
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  border-left: 3px solid var(--domain-accent, var(--accent));
+  border-radius: var(--radius-md);
+  padding: 0;
+  cursor: pointer;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: border-color 0.25s, transform 0.25s, box-shadow 0.25s;
+}
+.concept-card:hover {
+  border-color: rgba(129, 140, 248, 0.55);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-glow);
+}
+
+/* --- closed spine: uniform --- */
+.card-header {
+  padding: 16px 18px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-height: 148px;
+}
+.domain-badge {
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--domain-accent, var(--accent));
+  align-self: flex-start;
+}
+.card-header h4 {
+  font-family: var(--font-display);
+  font-size: 15px;
+  line-height: 1.35;
+  color: var(--text-primary);
+  margin: 0;
+  /* clamp to 2 lines for uniformity */
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.card-cid-closed {
+  margin-top: auto;
+  font-size: 10.5px;
+  color: var(--text-dim);
+  font-family: ui-monospace, 'SF Mono', Menlo, monospace;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  direction: rtl;          /* show the tail — the unique part */
+  text-align: left;
+}
+.expand-hint {
+  font-size: 11px;
+  color: var(--accent);
+  opacity: 0.75;
+  transition: opacity 0.2s;
+}
+.concept-card:hover .expand-hint { opacity: 1; }
+.concept-card.expanded .expand-hint { display: none; }
+
+/* --- the pages: hidden until opened --- */
+.card-detail {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.concept-card.expanded .card-detail {
+  max-height: 1200px;
+  transition: max-height 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.card-detail-inner {
+  padding: 4px 18px 16px;
+  border-top: 1px solid rgba(148, 163, 184, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* --- open book content --- */
+.definition-full p {
+  font-size: 14.5px;
+  line-height: 1.7;
+  color: var(--text-secondary);
+  margin: 10px 0 0;
+}
+.extra-section {
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: var(--text-secondary);
+  padding-left: 12px;
+  border-left: 2px solid rgba(129, 140, 248, 0.35);
+}
+.extra-section.poetic blockquote {
+  margin: 4px 0 0;
+  font-style: italic;
+  color: var(--text-dim);
+}
+.extra-section.mantra em { color: var(--accent); }
+
+/* --- relationships as clickable book-links --- */
+.relationships h5 {
+  font-size: 11px;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: var(--text-dim);
+  margin: 0 0 8px;
+}
+.rel-group {
+  font-size: 12px;
+  margin-bottom: 6px;
+  color: var(--text-dim);
+  line-height: 2;
+}
+.rel-tag {
+  display: inline-block;
+  font-size: 11.5px;
+  padding: 3px 10px;
+  margin: 2px 4px 2px 0;
+  border-radius: 20px;
+  border: 1px solid rgba(129, 140, 248, 0.35);
+  color: #A5B4FC;
+  background: rgba(129, 140, 248, 0.08);
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+}
+.rel-tag:hover {
+  background: rgba(129, 140, 248, 0.2);
+  border-color: rgba(129, 140, 248, 0.7);
+}
+.rel-specializes { border-color: rgba(45, 212, 191, 0.35); color: #5EEAD4; background: rgba(45, 212, 191, 0.08); }
+.rel-specializes:hover { background: rgba(45, 212, 191, 0.18); }
+.rel-builds_upon { border-color: rgba(56, 189, 248, 0.35); color: #7DD3FC; background: rgba(56, 189, 248, 0.08); }
+.rel-builds_upon:hover { background: rgba(56, 189, 248, 0.18); }
+.rel-related_to { border-color: rgba(129, 140, 248, 0.35); color: #A5B4FC; background: rgba(129, 140, 248, 0.08); }
+.rel-contradicts { border-color: rgba(248, 113, 113, 0.4); color: #FCA5A5; background: rgba(248, 113, 113, 0.08); }
+.rel-contradicts:hover { background: rgba(248, 113, 113, 0.18); }
+.no-rels { font-size: 11.5px; color: var(--text-dim); font-style: italic; }
+
+/* --- CID drawer, full, tucked neatly --- */
+.cid-box {
+  font-size: 10.5px;
+  color: var(--text-dim);
+  padding-top: 10px;
+  border-top: 1px solid rgba(148, 163, 184, 0.1);
+}
+.cid-box strong { color: var(--text-secondary); font-weight: 600; }
+.cid-box code {
+  font-family: ui-monospace, 'SF Mono', Menlo, monospace;
+  font-size: 10.5px;
+  word-break: break-all;
+  color: var(--text-dim);
+  cursor: pointer;
+  transition: color 0.2s;
+}
+.cid-box code:hover { color: var(--accent); }
+.cid-box .copied-flag { color: var(--accent); opacity: 0; transition: opacity 0.3s; }
+.cid-box .copied-flag.show { opacity: 1; }
+
+/* domain accent colors per canonical domain (spine left edge + badge) */
+.concept-card[data-domain="Philosophy"]        { --domain-accent: #A78BFA; }
+.concept-card[data-domain="Physics"]          { --domain-accent: #7DD3FC; }
+.concept-card[data-domain="Biology"]          { --domain-accent: #6EE7B7; }
+.concept-card[data-domain="Mathematics"]      { --domain-accent: #FCD34D; }
+.concept-card[data-domain="Consciousness"]    { --domain-accent: #C4B5FD; }
+.concept-card[data-domain="Chemistry"]        { --domain-accent: #F9A8D4; }
+.concept-card[data-domain="Ethics"]           { --domain-accent: #FCA5A5; }
+.concept-card[data-domain="Computer Science"]  { --domain-accent: #5EEAD4; }
+.concept-card[data-domain="Psychology"]       { --domain-accent: #FDA4AF; }
+.concept-card[data-domain="Spirituality"]     { --domain-accent: #FDE68A; }
+.concept-card[data-domain="Neuroscience"]     { --domain-accent: #93C5FD; }
+.concept-card[data-domain="Sociology"]        { --domain-accent: #FDBA74; }
+.concept-card[data-domain="Economics"]        { --domain-accent: #86EFAC; }
+.concept-card[data-domain="Ecology"]          { --domain-accent: #34D399; }
+.concept-card[data-domain="Medicine"]         { --domain-accent: #F0ABFC; }
+.concept-card[data-domain="General"]          { --domain-accent: #94A3B8; }
+
+@media (prefers-reduced-motion: reduce) {
+  .concept-card, .card-detail, .rel-tag, .expand-hint { transition: none !important; }
+}
+
+@media (max-width: 700px) {
+  .card-header { min-height: 132px; padding: 14px 14px 12px; }
+  .card-detail-inner { padding: 4px 14px 14px; }
+  .definition-full p { font-size: 13.5px; }
 }

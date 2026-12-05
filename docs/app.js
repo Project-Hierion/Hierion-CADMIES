@@ -195,6 +195,49 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 
     // ---------- BROWSE CONCEPTS (Expandable Cards) ----------
+    // jump to a concept book: reset filters, search its id, open its card
+    function jumpToConcept(conceptId) {
+        if (!conceptId) return;
+        showPage('browse');
+        const searchEl = document.getElementById('browse-search');
+        if (searchEl) searchEl.value = '';
+        document.getElementById('browse-filters').querySelectorAll('.filter-btn').forEach(b => {
+            b.classList.toggle('active', b.dataset.filter === 'all');
+        });
+        browseFilter = 'all';
+        renderBrowseConcepts('all', '');
+        // find the card and expand it, scrolling into view
+        const target = document.querySelector(`.concept-card[data-concept-id="${CSS.escape(conceptId)}"]`);
+        if (target) {
+            document.querySelectorAll('.concept-card.expanded').forEach(c => c.classList.remove('expanded'));
+            target.classList.add('expanded');
+            target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        } else {
+            // not on this page-load batch: search by title via the data
+            const c = conceptsData.find(x => (x.human_id || x.id) === conceptId);
+            if (c && c.name) {
+                const se = document.getElementById('browse-search');
+                if (se) { se.value = c.name; renderBrowseConcepts('all', c.name); }
+            }
+        }
+    }
+
+    function copyText(t) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+            return navigator.clipboard.writeText(t).then(() => true).catch(() => fallbackCopy(t));
+        }
+        return Promise.resolve(fallbackCopy(t));
+    }
+    function fallbackCopy(t) {
+        try {
+            const ta = document.createElement('textarea');
+            ta.value = t; ta.style.position = 'fixed'; ta.style.opacity = '0';
+            document.body.appendChild(ta); ta.select();
+            document.execCommand('copy'); document.body.removeChild(ta);
+            return true;
+        } catch (e) { return false; }
+    }
+
     function renderBrowseConcepts(filter, search) {
         filter = filter || browseFilter;
         search = (search !== undefined) ? search : browseSearchTerm;
@@ -247,7 +290,8 @@ document.addEventListener('DOMContentLoaded', function() {
                 if (items.length > 0) {
                     const tags = items.map(item => {
                         const relTitle = item.title || item.id || item;
-                        return `<span class="rel-tag rel-${key}">${escapeHtml(relTitle)}</span>`;
+                        const relId = item.id || '';
+                        return `<span class="rel-tag rel-${key}" data-target-id="${escapeHtml(relId)}" title="Open this book">${escapeHtml(relTitle)}</span>`;
                     }).join('');
                     relHtml += `<div class="rel-group"><strong>${label}:</strong> ${tags}</div>`;
                 }
@@ -267,33 +311,60 @@ document.addEventListener('DOMContentLoaded', function() {
                 }
             }
 
-            // Preview (first ~180 chars)
-            const preview = def.substring(0, 180) + (def.length > 180 ? '…' : '');
-
             html += `
-                <article class="concept-card" data-domain="${escapeHtml(domain)}" data-raw-domain="${escapeHtml(rawDomain)}" data-search="${escapeHtml(title.toLowerCase())} ${escapeHtml(domain.toLowerCase())} ${escapeHtml(id.toLowerCase())}">
-                    <div class="card-header" onclick="this.parentElement.classList.toggle('expanded')">
+                <article class="concept-card" data-domain="${escapeHtml(domain)}" data-raw-domain="${escapeHtml(rawDomain)}" data-concept-id="${escapeHtml(id)}" data-search="${escapeHtml(title.toLowerCase())} ${escapeHtml(domain.toLowerCase())} ${escapeHtml(id.toLowerCase())}">
+                    <div class="card-header">
                         <span class="domain-badge">${escapeHtml(domain)}</span>
                         <h4>${escapeHtml(title)}</h4>
-                        <p class="definition-preview">${escapeHtml(preview)}</p>
-                        <span class="expand-hint">Click to expand ↓</span>
+                        <span class="card-cid-closed">${escapeHtml(cid || '')}</span>
+                        <span class="expand-hint">Click to open the book ↓</span>
                     </div>
                     <div class="card-detail">
-                        <div class="definition-full">
-                            <p>${escapeHtml(def)}</p>
+                        <div class="card-detail-inner">
+                            <div class="definition-full">
+                                <p>${escapeHtml(def)}</p>
+                            </div>
+                            ${extrasHtml}
+                            <div class="relationships">
+                                <h5>Relationships</h5>
+                                ${relHtml || '<p class="no-rels">No relationships recorded yet.</p>'}
+                            </div>
+                            ${cid ? `<div class="cid-box"><strong>CID</strong> <code title="Click to copy">${escapeHtml(cid)}</code> <span class="copied-flag">· copied</span></div>` : ''}
                         </div>
-                        ${extrasHtml}
-                        <div class="relationships">
-                            <h5>Relationships</h5>
-                            ${relHtml || '<p class="no-rels">No relationships recorded yet.</p>'}
-                        </div>
-                        ${cid ? `<div class="cid-box"><strong>Permanent CID:</strong><br><code>${escapeHtml(cid)}</code></div>` : ''}
                     </div>
                 </article>
             `;
         });
 
         grid.innerHTML = html;
+
+        // === BOOK INTERACTIONS (delegated, survives re-render) ===
+        // open/close: one book at a time
+        grid.querySelectorAll('.card-header').forEach(header => {
+            header.addEventListener('click', () => {
+                const card = header.parentElement;
+                const wasExpanded = card.classList.contains('expanded');
+                grid.querySelectorAll('.concept-card.expanded').forEach(c => c.classList.remove('expanded'));
+                if (!wasExpanded) card.classList.add('expanded');
+            });
+        });
+        // book-links: jump to the referenced concept
+        grid.querySelectorAll('.rel-tag').forEach(tag => {
+            tag.addEventListener('click', (e) => {
+                e.stopPropagation();
+                jumpToConcept(tag.dataset.targetId);
+            });
+        });
+        // CID copy
+        grid.querySelectorAll('.cid-box code').forEach(codeEl => {
+            codeEl.addEventListener('click', (e) => {
+                e.stopPropagation();
+                copyText(codeEl.textContent).then(ok2 => {
+                    const flag = codeEl.parentElement.querySelector('.copied-flag');
+                    if (flag && ok2) { flag.classList.add('show'); setTimeout(() => flag.classList.remove('show'), 1400); }
+                });
+            });
+        });
 
         // === TRANSLATE.JS FIX: Retranslate newly injected concept cards ===
         if (typeof translate !== 'undefined') {
