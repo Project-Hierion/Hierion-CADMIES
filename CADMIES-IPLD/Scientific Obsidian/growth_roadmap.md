@@ -95,9 +95,9 @@ Recent heavy lifts:
 
 ## 📜 RECENT SESSIONS (rolling 3 — full notes in Raw-CADMIES)
 
-- **Session-068** (2026-11-22 → 23) — The CERN Clean Room Overhaul on LLMDataHub and Harvest 19. See [[Session-068-2026-11-22-to-2026-11-23-The-CERN-Clean-Room-Overhaul-on-LLMDataHub-and-Harvest-19]]
 - **Session-069** (2026-11-23 → 24) — Vault Health Restoration and the Deploy Key Doctrine. See [[Session-069-2026-11-23-to-2026-11-24-Vault-Health-Restoration-and-The-Deploy-Key-Doctrine]]
 - **Session-070** (2026-11-23 → 24) — Round Two the Vault Health Upgrade and the Roadmap Pipeline. See [[Session-070-2026-11-23-to-2026-11-24-Round-Two-The-Vault-Health-Upgrade-and-The-Roadmap-Pipeline]]
+- **Session-071** (2026-12-05) — LLMDataHub Deploy Key Doctrine and Harvest 20 21 Curation. See [[Session-071-2026-12-05-LLMDataHub-Deploy-Key-Doctrine-and-Harvest-20-21-Curation]]
 
 ---
 
