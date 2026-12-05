@@ -1100,9 +1100,9 @@ a:hover { color: #F1F5F9; }
   bottom: 40px;
   display: flex;
   align-items: flex-end;
-  justify-content: center;
+  justify-content: space-between;
   gap: clamp(18px, 5vw, 64px);
-  padding: 0 6vw;
+  padding: 0 clamp(24px, 7vw, 110px);
   pointer-events: none;
 }
 .deck-trio .deck-scope {
