@@ -207,8 +207,7 @@ kbd { background:rgba(148,163,184,.15); border-radius:4px; padding:1px 5px; font
 <div id="cy"></div>
 
 <div id="info" class="glass">
-  <b>CADMIES Mycelium Map</b> &middot; __NNODES__ concepts &middot; __NEDGES__ links &middot; v__VERSION__ &middot; __STAMP__
-  <br><span class="whale-note">\U0001F40B whale hubs · DeepSeek homage · every concept grows from a sprout 🌱</span>
+  <b>CADMIES Mycelium Map</b> &middot; __NNODES__ concepts &middot; __NEDGES__ links
   &nbsp;<kbd>/</kbd> search &nbsp;<kbd>Esc</kbd> reset
 </div>
 
@@ -221,7 +220,6 @@ kbd { background:rgba(148,163,184,.15); border-radius:4px; padding:1px 5px; font
   <h4 id="legendHead">Domains <span class="arrow">▾</span></h4>
   <div id="legendBody">
 __LEGEND__
-    <div class="legend-item"><span>🐋 whale hub · 🌱 sprout concept</span></div>
     <hr>
 __EDGELEGEND__
   </div>
@@ -328,7 +326,7 @@ var card=document.getElementById('card');
 function esc(s){var d=document.createElement('div');d.textContent=s||'';return d.innerHTML;}
 cy.on('tap','node',function(ev){
   var n=ev.target.data();
-  document.getElementById('cardWhale').innerHTML = n.is_whale ? '\U0001F40B <span>whale hub — DeepSeek homage: dive deep</span>' : '';
+  document.getElementById('cardWhale').innerHTML = '';
   document.getElementById('cardTitle').textContent=n.label;
   document.getElementById('cardDomain').textContent=n.domain+(n.degree?' · '+n.degree+' links':'');
   document.getElementById('cardDef').textContent=n.definition;

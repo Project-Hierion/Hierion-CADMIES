@@ -11,7 +11,7 @@ document.addEventListener('DOMContentLoaded', function() {
     setTimeout(() => {
         splash.classList.add('hidden');
         app.classList.remove('hidden');
-    }, 5800);
+    }, 8500);
 
     // ---------- NAVIGATION ----------
     const pages = {
@@ -19,7 +19,8 @@ document.addEventListener('DOMContentLoaded', function() {
         mistral: document.getElementById('page-mistral'),
         browse: document.getElementById('page-browse'),
         add: document.getElementById('page-add'),
-        map: document.getElementById('page-map')
+        map: document.getElementById('page-map'),
+        domains: document.getElementById('page-domains')
     };
 
     let currentPage = 'dashboard';
@@ -71,6 +72,20 @@ document.addEventListener('DOMContentLoaded', function() {
         const h = (location.hash || '').replace('#', '');
         if (h && pages[h]) showPage(h, { silent: true });
     });
+
+    // ---------- STAT CARDS: navigational ----------
+    function wireStatCards() {
+        document.querySelectorAll('.stat-card[data-stat]').forEach(card => {
+            card.style.cursor = 'pointer';
+            card.addEventListener('click', () => {
+                const stat = card.dataset.stat;
+                if (stat === 'concepts') showPage('browse');
+                else if (stat === 'relationships') { window.location.href = 'mycelium_map.html'; }
+                else if (stat === 'domains') showPage('domains');
+            });
+        });
+    }
+    wireStatCards();
 
     // ---------- CONCEPT DATA ----------
     let conceptsData = [];
@@ -130,6 +145,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
             // Build domain list for dropdown
             buildDomainList();
+    renderDomainsGrid();
 
             // Check map status
             checkMapStatus();
@@ -296,6 +312,33 @@ document.addEventListener('DOMContentLoaded', function() {
     });
 
     // ---------- DOMAIN DROPDOWN ----------
+    function renderDomainsGrid() {
+        const grid = document.getElementById('domains-grid');
+        if (!grid || !Object.keys(domainCounts).length) return;
+        const sorted = Object.entries(domainCounts).sort((a, b) => b[1] - a[1]);
+        const max = sorted[0][1] || 1;
+        grid.innerHTML = sorted.map(([d, n]) => `
+            <div class="domain-card" data-domain="${escapeHtml(d)}">
+                <h3>${escapeHtml(d)}</h3>
+                <span class="dc-count">${n} concept${n === 1 ? '' : 's'}</span>
+                <div class="dc-bar"><div class="fill" style="width:${Math.max(4, (n / max) * 100)}%"></div></div>
+            </div>`).join('');
+        grid.querySelectorAll('.domain-card').forEach(card => {
+            card.addEventListener('click', () => {
+                const domain = card.dataset.domain;
+                showPage('browse');
+                const bf = document.getElementById('browse-filters');
+                if (bf) {
+                    bf.querySelectorAll('.filter-btn').forEach(b => {
+                        b.classList.toggle('active', b.dataset.filter === domain);
+                    });
+                    renderBrowseConcepts(domain, '');
+                }
+                document.getElementById('browse-search').value = '';
+            });
+        });
+    }
+
     function buildDomainList() {
         const container = document.getElementById('domain-list');
         if (!container) return;
