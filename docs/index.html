@@ -76,24 +76,59 @@
     </style>
 </head>
 <body>
+    <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <!-- CADMIES Custom Icon Suite v1 — hand-authored, stroke-based, 1.5px voice -->
+  <symbol id="ic-sprout" viewBox="0 0 24 24"><path d="M12 21v-8"/><path d="M12 13c0-3.5-2.8-6.5-7-6.5 0 4 2.8 6.5 7 6.5z"/><path d="M12 11.5C12 8 14.6 5.5 18.5 5.5c0 3.6-2.6 6-6.5 6z"/><path d="M9 21c.2-1.2-.3-2.4-1.3-3.1M15 21c-.2-1.4.4-2.8 1.5-3.6"/></symbol>
+  <symbol id="ic-library" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15.5H6.5A2.5 2.5 0 0 0 4 21z"/><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20"/><path d="M9 7.5h7M9 11h5"/></symbol>
+  <symbol id="ic-add" viewBox="0 0 24 24"><path d="M12 3.5a8.5 8.5 0 1 0 4.7 15.6"/><path d="M12 8v8M8 12h8"/><circle cx="19" cy="5.5" r="2.6"/><path d="M17.4 3.9l3.2 3.2"/></symbol>
+  <symbol id="ic-map" viewBox="0 0 24 24"><circle cx="5.5" cy="6" r="2.3"/><circle cx="18" cy="5" r="2.3"/><circle cx="12" cy="13" r="2.6"/><circle cx="5" cy="18.5" r="2.3"/><circle cx="18.5" cy="17" r="2.3"/><path d="M7.5 7.2 10 11.2M16 6.8l-2.6 4M9.9 14.8l-2.7 2M13.8 15l3-2"/></symbol>
+  <symbol id="ic-mistral" viewBox="0 0 24 24"><path d="M4 10.5 12 7l8 3.5L12 14z"/><path d="M6.5 12v4.2c0 1.4 2.5 2.8 5.5 2.8s5.5-1.4 5.5-2.8V12"/><path d="M19.5 11v5"/><circle cx="9" cy="3.4" r=".9"/><circle cx="13" cy="2.6" r=".7"/><circle cx="16" cy="4.2" r=".6"/></symbol>
+  <symbol id="ic-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18-3-3.2-3-14.8 0-18z"/></symbol>
+  <symbol id="ic-back" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+  <symbol id="ic-launch" viewBox="0 0 24 24"><path d="M6.5 3.5h11v17l-5.5-4.6L6.5 20.5z"/><path d="M9.5 8h5M9.5 11.5h5"/></symbol>
+  <symbol id="ic-drag" viewBox="0 0 24 24"><path d="M12 3v18M3 12h18"/><circle cx="12" cy="12" r="3.2"/><path d="M9 3.5 6.5 6M15 3.5 17.5 6M9 20.5 6.5 18M15 20.5l2.5-2.5"/></symbol>
+  <symbol id="ic-zoom" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M8 10.5h5M10.5 8v5"/></symbol>
+  <symbol id="ic-pointer" viewBox="0 0 24 24"><path d="M6 3.5 19 12l-6 1.6L10 20z"/><path d="M13.5 13.7 17.5 17.5"/></symbol>
+  <symbol id="ic-click" viewBox="0 0 24 24"><path d="M8 13 5 10.5 19 4l-4 14.5L11 15"/><path d="M11 15v6"/></symbol>
+  <symbol id="ic-telescope" viewBox="0 0 24 24"><path d="M3 9.8 17.5 4l2.4 6.8L5.4 16.6z"/><path d="M9.5 14.8 7 21M13.8 13.3 15 21M8.5 11.2l6.6-2.3"/></symbol>
+  <symbol id="ic-espresso" viewBox="0 0 24 24"><path d="M5 9h12v6a5 5 0 0 1-5 5h-2a5 5 0 0 1-5-5z"/><path d="M17 10.5h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M4 21.5h14"/><path d="M9 3.5c-.8 1.2.8 1.8 0 3M12.5 3.5c-.8 1.2.8 1.8 0 3M16 4c-.6 1 .6 1.4 0 2.4"/></symbol>
+</svg>
+
 
     <!-- SPLASH SCREEN -->
     <div id="splash-overlay">
         <canvas id="splash-canvas"></canvas>
         <div id="splash-content">
-            <div class="splash-pod">
-                <div class="ring"></div>
-                <div class="ring"></div>
-                <div class="seed">🌱</div>
+            <div class="germinate" aria-hidden="true">
+                <svg class="sprout-svg" viewBox="0 0 160 170" width="128" height="136">
+                    <!-- mycelial roots: stretch downward, becoming mycelium -->
+                    <g class="myco-roots" fill="none" stroke-linecap="round">
+                        <path class="rt r1" pathLength="1" d="M80 108 C 80 122, 70 128, 60 142"/>
+                        <path class="rt r2" pathLength="1" d="M80 108 C 80 124, 90 130, 100 146"/>
+                        <path class="rt r3" pathLength="1" d="M80 108 C 78 120, 80 136, 78 162"/>
+                        <path class="rt r4" pathLength="1" d="M60 142 C 52 150, 46 158, 42 168"/>
+                        <path class="rt r5" pathLength="1" d="M100 146 C 108 152, 114 160, 118 170"/>
+                        <path class="rt r6" pathLength="1" d="M78 162 C 73 165, 69 167, 65 169"/>
+                        <path class="rt r7" pathLength="1" d="M78 162 C 83 166, 87 168, 91 170"/>
+                    </g>
+                    <!-- the seed: pops into existence from nothing -->
+                    <ellipse class="seed-shape" cx="80" cy="100" rx="11" ry="14"/>
+                    <!-- sprout stem rises from the seed -->
+                    <path class="sprout-stem" pathLength="1" fill="none"
+                          d="M80 100 C 80 84, 78 72, 80 56"/>
+                    <!-- sprout leaves unfurl -->
+                    <path class="sprout-leaf s1" pathLength="1" fill="none"
+                          d="M80 58 C 68 56, 58 48, 56 36 C 68 33, 78 44, 80 58"/>
+                    <path class="sprout-leaf s2" pathLength="1" fill="none"
+                          d="M80 56 C 90 52, 100 44, 102 32 C 90 29, 82 42, 80 56"/>
+                </svg>
             </div>
             <h1 class="splash-title">CADMIES</h1>
             <p class="splash-subtitle">Cosmium Angelo Digital Mycorrhizal Intelligence EcoSystem</p>
             <div class="splash-divider"><span class="node"></span></div>
-            <p class="splash-message"><span id="splash-msg" class="fade">A seed arrives…</span></p>
             <div class="splash-progress"><div class="fill"></div></div>
-            <p class="splash-stats"><b>650</b> concepts · <b>16</b> domains · <b>686</b> relationships · AGPLv3</p>
+            <p class="splash-stats"><b>650</b> concepts &middot; <b>16</b> domains &middot; <b>686</b> relationships &middot; AGPLv3</p>
         </div>
-        <div class="splash-whale">🐋</div>
         <script>
         (function () {
           var cv = document.getElementById('splash-canvas');
@@ -108,28 +143,11 @@
             r: Math.random() * 1.3 + 0.3, a: Math.random() * 0.5 + 0.15,
             tw: Math.random() * Math.PI * 2
           });
-          // few shooting stars per splash lifetime
           var shots = [];
           function spawn(){ shots.push({
             x: Math.random() * cv.width * 0.7, y: -10,
             vx: 2 + Math.random() * 2, vy: 1.2 + Math.random(),
             life: 1, trail: [] }); }
-          var msgEl = document.getElementById('splash-msg');
-          var MSGS = [
-            'A seed arrives…',
-            'Roots seek the dark…',
-            'The sprout reaches for light…',
-            'Opening the library…'
-          ];
-          var mi = 0;
-          var msgTimer = setInterval(function () {
-            mi = (mi + 1) % MSGS.length;
-            msgEl.classList.remove('fade');
-            void msgEl.offsetWidth; // restart animation
-            msgEl.textContent = MSGS[mi];
-            msgEl.classList.add('fade');
-          }, 1150);
-          setTimeout(function(){ clearInterval(msgTimer); }, 5800);
           var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
           function draw(ts) {
             ctx.clearRect(0, 0, cv.width, cv.height);
@@ -172,13 +190,13 @@
                 <div class="dashboard-header">
                     <div class="header-center">
                         <div class="header-title">
-                            <span class="header-emoji">🌱</span>
+                            <svg class="ic ic-header"><use href="#ic-sprout"/></svg>
                             <h1 class="hero-title">CADMIES</h1>
                         </div>
                         <div class="header-tagline">Cosmium Angelo Digital Mycorrhizal Intelligence EcoSystem</div>
                         <div class="translate-controls">
                             <button class="translate-toggle" id="translateToggle" onclick="toggleTranslate()">
-                                <span class="icon">🌐</span> <span>Translate</span>
+                                <svg class="ic ic-inline"><use href="#ic-globe"/></svg> <span>Translate</span>
                             </button>
                             <select id="translate-select" onchange="handleLanguageChange(this.value)">
                                 <option value="">Select Language</option>
@@ -214,30 +232,91 @@
 
                 <div class="nav-grid">
                     <div class="nav-card" data-page="mistral">
-                        <div class="nav-card-icon">👩‍🏫</div>
+                        <div class="nav-card-icon"><svg class="ic ic-nav"><use href="#ic-mistral"/></svg></div>
                         <h3>Dr. Mistral</h3>
                         <p>The doctor is out &mdash; back soon</p>
                     </div>
                     <div class="nav-card" data-page="browse">
-                        <div class="nav-card-icon">📚</div>
+                        <div class="nav-card-icon"><svg class="ic ic-nav"><use href="#ic-library"/></svg></div>
                         <h3>Browse The Mycelium Library</h3>
                         <p>Explore concepts in the library</p>
                     </div>
                     <div class="nav-card" data-page="add">
-                        <div class="nav-card-icon">➕</div>
+                        <div class="nav-card-icon"><svg class="ic ic-nav"><use href="#ic-add"/></svg></div>
                         <h3>Add Concept</h3>
                         <p>Nourish the network.</p>
                     </div>
                     <div class="nav-card" data-page="map">
-                        <div class="nav-card-icon">🕸️</div>
+                        <div class="nav-card-icon"><svg class="ic ic-nav"><use href="#ic-map"/></svg></div>
                         <h3>Mycelium Map</h3>
                         <p>See the connections!</p>
                     </div>
                 </div>
 
                 <div class="dashboard-footer">
-                    <span>Let the mycelium grow! 🌱</span>
+                    <span>Let the mycelium grow!</span>
                 </div>
+
+                <!-- ======== OBSERVATION DECK ======== -->
+                <section class="deck" aria-label="The Observation Deck">
+                    <div class="deck-invitation">
+                        <svg class="ic deck-arrow"><use href="#ic-telescope"/></svg>
+                        <p>The deck is open below. The sky is patient.</p>
+                    </div>
+                    <div class="deck-space" id="deck-space">
+                        <canvas id="deck-canvas"></canvas>
+                        <div class="deck-scene">
+                            <!-- railing silhouette -->
+                            <svg class="deck-railing" viewBox="0 0 1200 140" preserveAspectRatio="none" aria-hidden="true">
+                                <rect x="0" y="98" width="1200" height="10" rx="3"/>
+                                <rect x="0" y="66" width="1200" height="8" rx="3"/>
+                                <g>
+                                    <rect x="40"  y="72" width="8" height="68"/><rect x="140" y="72" width="8" height="68"/>
+                                    <rect x="240" y="72" width="8" height="68"/><rect x="340" y="72" width="8" height="68"/>
+                                    <rect x="440" y="72" width="8" height="68"/><rect x="540" y="72" width="8" height="68"/>
+                                    <rect x="640" y="72" width="8" height="68"/><rect x="740" y="72" width="8" height="68"/>
+                                    <rect x="840" y="72" width="8" height="68"/><rect x="940" y="72" width="8" height="68"/>
+                                    <rect x="1040" y="72" width="8" height="68"/><rect x="1140" y="72" width="8" height="68"/>
+                                </g>
+                                <rect x="0" y="130" width="1200" height="10"/>
+                            </svg>
+
+                            <!-- telescope on tripod, aimed up at the sky -->
+                            <svg class="deck-scope" viewBox="0 0 220 260" aria-hidden="true">
+                                <g class="scope-group">
+                                    <rect x="86" y="30" width="52" height="18" rx="6" transform="rotate(-32 112 39)"/>
+                                    <rect x="76" y="22" width="70" height="34" rx="10" transform="rotate(-32 112 39)" class="tube"/>
+                                    <circle cx="82" cy="58" r="11"/>
+                                    <rect x="96" y="64" width="34" height="10" rx="4" transform="rotate(-32 113 69)"/>
+                                    <path d="M100 74 L74 118 M126 78 L158 116 M112 80 L112 170" stroke-width="7" stroke-linecap="round" fill="none" class="tripod"/>
+                                    <path d="M70 178 L74 118 M158 116 L162 176" stroke-width="5" stroke-linecap="round" fill="none" class="tripod-light"/>
+                                    <rect x="60" y="176" width="104" height="7" rx="3.5" class="scope-base"/>
+                                </g>
+                            </svg>
+
+                            <!-- espresso for the Doctor, steam rising -->
+                            <svg class="deck-espresso" viewBox="0 0 120 120" aria-hidden="true">
+                                <g class="cup-glass">
+                                    <path d="M30 52h44v22a18 18 0 0 1-18 18h-8a18 18 0 0 1-18-18z"/>
+                                    <path d="M74 56h9a10 10 0 0 1 0 20h-8" class="handle"/>
+                                    <path d="M30 62h44" class=" crema"/>
+                                    <ellipse cx="52" cy="52" rx="22" ry="4.5" class="crema-top"/>
+                                    <rect x="26" y="94" width="52" height="6" rx="3" class="saucer"/>
+                                </g>
+                                <g class="steam">
+                                    <path class="wisp w1" d="M44 44 C 40 34, 48 30, 44 20 C 41 13, 46 8, 45 2"/>
+                                    <path class="wisp w2" d="M58 42 C 54 32, 62 28, 58 18 C 55 11, 60 6, 59 0"/>
+                                    <path class="wisp w3" d="M70 44 C 66 36, 72 32, 68 24"/>
+                                </g>
+                            </svg>
+
+                            <div class="deck-plaque">
+                                <p class="plaque-line">LA MADAME PROFESSEURE</p>
+                                <p class="plaque-sub">pourrait revenir à tout moment — son espresso est encore chaud</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
 
                 <div class="referral-footer">
                     <a href="https://www.digitalocean.com/?refcode=fd70c6e2650a&utm_campaign=Referral_Invite&utm_medium=Referral_Program&utm_source=badge" target="_blank" rel="noopener noreferrer">
@@ -248,7 +327,7 @@
                 </div>
 
                 <div class="footer-privacy" style="text-align:center;padding:12px 20px;max-width:900px;margin:0 auto;border-top:1px solid rgba(255,255,255,0.06);">
-                    🌐 Translation powered by <a href="https://translate.zvo.cn" target="_blank" rel="noopener noreferrer" style="color:#58a6ff;text-decoration:none;">translate.js</a> — all processing occurs client-side. No data is sent to CADMIES servers.
+                    Translation powered by <a href="https://translate.zvo.cn" target="_blank" rel="noopener noreferrer" style="color:#58a6ff;text-decoration:none;">translate.js</a> — all processing occurs client-side. No data is sent to CADMIES servers.
                 </div>
             </div>
         </section>
@@ -258,18 +337,32 @@
             <div class="full-page-container">
                 <div class="full-page-header">
                     <button class="back-btn" data-page="dashboard">&larr; Back to Dashboard</button>
-                    <h2>&#128105;&#8205;&#127979; Dr. Mistral</h2>
+                    <h2><svg class="ic ic-h2"><use href="#ic-mistral"/></svg> Dr. Mistral</h2>
                     <p class="page-subtitle">Madame La Professeure de CADMIES</p>
                 </div>
-                <div class="doctor-out glass-card">
-                    <span class="doc-icon">&#128105;&#8205;&#127979;</span>
-                    <h2>The Doctor is <span class="out">Out</span></h2>
-                    <p>Dr. Amanda Mistral is away from her desk &mdash; she is being re-educated,
-                    concept by concept, in the deeper waters of the fine-tuning pipeline.</p>
-                    <p>Until she returns, the mycelium remains open for browsing.
-                    Every concept she knows is on the shelf.</p>
-                    <span class="hours">Back when the next training run surfaces &#127754;</span>
-                    <p class="fine">No chatbot is pretending to be her in the meantime. We do not do that here.</p>
+                <div class="quarters">
+                    <div class="quarters-arch">
+                        <svg class="quarters-door" viewBox="0 0 300 420" aria-hidden="true">
+                            <path d="M40 400 L40 150 Q40 40 150 40 Q260 40 260 150 L260 400 Z" class="door-frame"/>
+                            <path d="M58 400 L58 156 Q58 58 150 58 Q242 58 242 156 L242 400 Z" class="door-leaf"/>
+                            <path d="M78 130 Q78 76 150 76 Q222 76 222 130 L222 200 L78 200 Z" class="panel top"/>
+                            <rect x="78" y="215" width="144" height="80" rx="6" class="panel mid"/>
+                            <rect x="78" y="308" width="144" height="72" rx="6" class="panel low"/>
+                            <circle cx="218" cy="276" r="9" class="orb"/>
+                            <circle cx="215.5" cy="273.5" r="3" class="orb-glint"/>
+                        </svg>
+                        <div class="quarters-sign swing">
+                            <span class="sign-board">The Doctor is Out</span>
+                            <span class="sign-sub">re-education in progress</span>
+                        </div>
+                        <div class="quarters-note">
+                            <p class="note-fr">La Madame la Professeure est momentan&eacute;ment absente.</p>
+                            <p>She is being re-educated, concept by concept, in the deeper
+                            waters of the fine-tuning pipeline. Her espresso is waiting on
+                            the observation deck &mdash; still warm.</p>
+                            <p class="fine">No chatbot is pretending to be her in the meantime. We do not do that here.</p>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
@@ -279,7 +372,7 @@
             <div class="full-page-container">
                 <div class="full-page-header">
                     <button class="back-btn" data-page="dashboard">← Back to Dashboard</button>
-                    <h2>📚 Browse The Library</h2>
+                    <h2><svg class="ic ic-h2"><use href="#ic-library"/></svg> Browse The Library</h2>
                     <p class="page-subtitle" id="browse-count">Loading concepts...</p>
                 </div>
                 <div class="browse-controls">
@@ -300,7 +393,7 @@
             <div class="full-page-container">
                 <div class="full-page-header">
                     <button class="back-btn" data-page="dashboard">← Back to Dashboard</button>
-                    <h2>➕ Add A Concept</h2>
+                    <h2><svg class="ic ic-h2"><use href="#ic-add"/></svg> Add A Concept</h2>
                     <p class="page-subtitle">Submit a new concept to the mycelium.</p>
                 </div>
                 <form id="add-form" class="add-form">
@@ -383,22 +476,22 @@
             <div class="full-page-container">
                 <div class="full-page-header">
                     <button class="back-btn" data-page="dashboard">← Back to Dashboard</button>
-                    <h2>🕸️ The Mycelium Map</h2>
+                    <h2><svg class="ic ic-h2"><use href="#ic-map"/></svg> The Mycelium Map</h2>
                     <p class="page-subtitle">Interactive visualization of the CADMIES knowledge network</p>
                 </div>
                 <div class="map-content">
                     <div class="map-info">
                         <p>The mycelium map is a force-directed graph showing all concepts in the CADMIES knowledge network. Each node is a concept. Each connection is a relationship — builds_upon, related_to, or contradicts.</p>
                         <ul>
-                            <li>🔄 Drag nodes to rearrange</li>
-                            <li>🔍 Scroll to zoom</li>
-                            <li>👆 Hover for concept name</li>
-                            <li>🖱️ Click to highlight connections</li>
+                            <li><svg class="ic ic-li"><use href="#ic-drag"/></svg> Drag nodes to rearrange</li>
+                            <li><svg class="ic ic-li"><use href="#ic-zoom"/></svg> Scroll to zoom</li>
+                            <li><svg class="ic ic-li"><use href="#ic-pointer"/></svg> Hover for concept name</li>
+                            <li><svg class="ic ic-li"><use href="#ic-click"/></svg> Click to highlight connections</li>
                         </ul>
                         <div class="map-status" id="map-status">
                             <span class="status-dot">●</span> Checking map file...
                         </div>
-                        <button id="map-launch" class="btn-primary">🕸️ Launch The Mycelium Map</button>
+                        <button id="map-launch" class="btn-primary"><svg class="ic ic-btn"><use href="#ic-launch"/></svg> Launch The Mycelium Map</button>
                         <p class="map-note">Opens in a new tab. Requires a modern browser with JavaScript enabled.</p>
                     </div>
                 </div>
@@ -409,11 +502,12 @@
 
         <script>
     // ================================================================
-    // THE COSMIC THEATRE — background engine v2 (2026-12-05)
-    // A whale constellation that dissolves into open space, comets
-    // streaking, planets drifting past the viewport like you're
-    // watching the sky turn. Then the whale gathers again, expands,
-    // glows. Low-key, slow, smooth. Homage to DeepSeek: dive deep.
+    // THE CONSTELLATION ENGINE v1 (2026-12-06)
+    // Three mycelial structures in the sky, rotating daily:
+    //   HIERION    — dendritic tree of branching knowledge
+    //   CADMIES    — reticulate web of interconnected concepts
+    //   DR. MISTRAL— open book with a spire of thought ascending
+    // Homage to DeepSeek lives on as the corner whale.
     // ================================================================
     (function () {
       var cv = document.getElementById('whale-canvas');
@@ -421,64 +515,108 @@
       var ctx = cv.getContext('2d');
       var W = 0, H = 0;
 
-      // ---- whale skeleton (normalized 0..1 coordinates) ----
-      var STARS = [
-        [0.06, 0.60], [0.14, 0.50], [0.27, 0.45], [0.42, 0.42],
-        [0.57, 0.40], [0.70, 0.42], [0.84, 0.33], [0.90, 0.44],
-        [0.83, 0.53], [0.74, 0.52], [0.58, 0.57], [0.40, 0.62],
-        [0.30, 0.74], [0.24, 0.64], [0.13, 0.66], [0.075, 0.615]
-      ];
-      var EYE = 15;
-      var LINES = [
-        [0,1],[1,2],[2,3],[3,4],[4,5],[5,6],[6,7],[7,8],[8,9],
-        [9,10],[10,11],[11,13],[13,14],[14,0],[11,12],[12,13]
-      ];
+      // ---- shape registry (normalized coords 0..1, index-keyed) ----
+      var SHAPES = {
+        hierion: {
+          stars: [
+            [0.50, 0.92], // trunk base (root star)
+            [0.50, 0.74],
+            [0.42, 0.60], [0.58, 0.60], // first fork
+            [0.34, 0.48], [0.50, 0.47], [0.66, 0.48], // second fork
+            [0.26, 0.36], [0.40, 0.35], [0.50, 0.33], [0.60, 0.34], [0.74, 0.36], // canopy spread
+            [0.20, 0.24], [0.32, 0.23], [0.44, 0.22], [0.56, 0.21], [0.68, 0.22], [0.80, 0.24], // crown tips
+            [0.14, 0.14], [0.28, 0.12], [0.50, 0.11], [0.72, 0.12], [0.86, 0.14]  // apex sparkles
+          ],
+          lines: [
+            [0,1],[1,2],[1,3],[2,4],[2,5],[3,5],[3,6],
+            [4,7],[4,8],[5,8],[5,9],[5,10],[6,10],[6,11],
+            [7,12],[7,13],[8,13],[8,14],[9,14],[9,15],[10,15],[10,16],[11,16],[11,17],
+            [12,18],[13,19],[14,20],[15,21],[16,21],[17,22]
+          ],
+          accent: '129, 140, 248'  // indigo
+        },
+        cadmies: {
+          stars: [
+            [0.10, 0.50], [0.30, 0.30], [0.30, 0.70], // left cluster
+            [0.50, 0.15], [0.50, 0.50], [0.50, 0.85], // central spine
+            [0.70, 0.30], [0.70, 0.70], // right cluster
+            [0.90, 0.50], [0.20, 0.50], [0.80, 0.50], // bridges
+            [0.40, 0.35], [0.40, 0.65], [0.60, 0.35], [0.60, 0.65] // inner mesh
+          ],
+          lines: [
+            [0,1],[0,2],[1,3],[1,4],[1,11],[2,4],[2,5],[2,12],
+            [3,4],[4,5],[4,10],[4,6],[4,7],[6,8],[7,8],[6,13],[7,14],
+            [9,1],[9,2],[9,4],[10,6],[10,7],[10,4],
+            [11,4],[11,3],[11,9],[12,4],[12,5],[12,9],[13,4],[13,3],[13,10],[14,7],[14,10],[14,5]
+          ],
+          accent: '45, 212, 191'   // teal — the mycelial color
+        },
+        mistral: {
+          stars: [
+            // open book: two page-spreads
+            [0.32, 0.78], [0.44, 0.72], [0.56, 0.72], [0.68, 0.78], // page tops
+            [0.32, 0.88], [0.44, 0.82], [0.56, 0.82], [0.68, 0.88], // page bottoms
+            // spine
+            [0.50, 0.74], [0.50, 0.86],
+            // spire of thought rising from the book
+            [0.50, 0.60], [0.50, 0.48], [0.50, 0.36],
+            [0.42, 0.42], [0.58, 0.42], [0.46, 0.54], [0.54, 0.54], // flame wings
+            [0.50, 0.24], [0.50, 0.14] // apex
+          ],
+          lines: [
+            [0,1],[1,2],[2,3],[0,4],[1,5],[2,6],[3,7],[4,5],[5,6],[6,7], // pages
+            [0,8],[3,8],[8,9],[8,10],[10,11],[11,12], // spine into spire
+            [12,13],[12,14],[11,15],[11,16], // wings
+            [12,17],[17,18] // apex
+          ],
+          accent: '196, 181, 253'  // crystal violet — La Madame's color
+        }
+      };
+      var SHAPE_KEYS = ['hierion', 'cadmies', 'mistral'];
 
-      // ---- phase machine ----
-      // 0 WHALE     : constellation assembled, breathing gently (long)
-      // 1 DISPERSE  : whale stars drift apart along radial vectors, faint lines fade out
-      // 2 DEEPSPACE : scattered stars; occasional comet streaks; rare planet flybys
-      // 3 GATHER    : stars glide home along eased curves, lines re-form
-      // 4 BLOOM     : assembled whale swells slightly and brightens for a beat
-      // then back to WHALE. Cycle continues forever.
-      var PHASE = ['WHALE', 'DISPERSE', 'DEEPSPACE', 'GATHER', 'BLOOM'];
+      // Daily rotation: day-of-year mod 3 (midnight UTC rollover)
+      function todaysShape() {
+        var now = new Date();
+        var start = Date.UTC(now.getUTCFullYear(), 0, 0);
+        var doy = Math.floor((now.getTime() - start) / 86400000);
+        return SHAPE_KEYS[doy % SHAPE_KEYS.length];
+      }
+
+      var shapeName = todaysShape();
+      var shape = SHAPES[shapeName];
+
+      // ---- phase machine (carried over from the cosmic theatre) ----
+      var PHASE = ['ASSEMBLED', 'DISPERSE', 'DEEPSPACE', 'GATHER', 'BLOOM'];
       var phaseIdx = 0;
       var phaseStart = performance.now();
-      var DUR = { WHALE: 12000, DISPERSE: 4500, DEEPSPACE: 14000, GATHER: 5000, BLOOM: 4500 };
-      var prevPhaseIdx = 0;
+      var DUR = { ASSEMBLED: 12000, DISPERSE: 4500, DEEPSPACE: 14000, GATHER: 5000, BLOOM: 4500 };
 
-      function resize() {
-        W = cv.width = innerWidth; H = cv.height = innerHeight;
-      }
-      resize();
-      addEventListener('resize', resize);
+      function resize() { W = cv.width = innerWidth; H = cv.height = innerHeight; }
+      resize(); addEventListener('resize', resize);
 
-      // star state: home position, drift vector, current pos, twinkle phase
-      var st = STARS.map(function (s, i) {
+      // star state
+      var st = shape.stars.map(function (s, i) {
         return {
-          hx: s[0], hy: s[1],            // home (normalized)
-          dx: (Math.random() - 0.5),      // drift direction
-          dy: (Math.random() - 0.5),
-          spread: 0,                      // 0 = home, 1 = fully dispersed
-          tw: Math.random() * Math.PI * 2
+          hx: s[0], hy: s[1],
+          dx: (Math.random() - 0.5), dy: (Math.random() - 0.5),
+          spread: 0, tw: Math.random() * Math.PI * 2
         };
       });
 
-      // ambient noise stars (the camouflage layer, drawn plain)
+      // ambient noise stars
       var N_NOISE = Math.min(200, Math.floor(innerWidth * innerHeight / 9500));
       var noise = [];
       function seedNoise() {
         noise = [];
-        for (var i = 0; i < N_NOISE; i++) {
-          noise.push({ x: Math.random(), y: Math.random(),
-                       r: Math.random() * 1.1 + 0.2, a: Math.random() * 0.4 + 0.1,
-                       tw: Math.random() * Math.PI * 2 });
-        }
+        for (var i = 0; i < N_NOISE; i++) noise.push({
+          x: Math.random(), y: Math.random(),
+          r: Math.random() * 1.1 + 0.2, a: Math.random() * 0.4 + 0.1,
+          tw: Math.random() * Math.PI * 2
+        });
       }
-      seedNoise();
-      addEventListener('resize', seedNoise);
+      seedNoise(); addEventListener('resize', seedNoise);
 
-      // ---- comets ----
+      // comets + planets (unchanged rules: rare, slow, one at a time)
       var comets = [];
       function spawnComet() {
         var edge = Math.floor(Math.random() * 2);
@@ -487,13 +625,10 @@
         else { x = -20; y = Math.random() * H * 0.6; vx = 2.5 + Math.random()*2; vy = (Math.random()-0.5)*1.5; }
         comets.push({ x: x, y: y, vx: vx, vy: vy, life: 1, trail: [] });
       }
-
-      // ---- planets ----
-      // soft-lit discs that wander across the view, orbit-like
       var planets = [];
       var PLANET_TYPES = [
-        { r: 44, base: '216, 180, 140', tilt: -0.25, band: true,  ring: false },  // Jupiter: banded tan giant
-        { r: 38, base: '233, 213, 166', tilt: 0.45,  band: true,  ring: true  }    // Saturn: pale gold, ringed
+        { r: 44, base: '216, 180, 140', tilt: -0.25, band: true,  ring: false },  // Jupiter
+        { r: 38, base: '233, 213, 166', tilt: 0.45,  band: true,  ring: true  }   // Saturn
       ];
       function spawnPlanet() {
         var t = PLANET_TYPES[Math.floor(Math.random() * PLANET_TYPES.length)];
@@ -504,19 +639,14 @@
           y: H * (0.2 + Math.random() * 0.55),
           vx: (fromLeft ? 1 : -1) * (0.18 + Math.random() * 0.12),
           vy: (Math.random() - 0.5) * 0.08,
-          alpha: 0,
-          ringAng: Math.random() * Math.PI
+          alpha: 0
         });
       }
-
-      // timers
       var cometTimer = 0, planetTimer = 0;
       var nextCometIn = 2200, nextPlanetIn = 5200;
 
-      // ---- easing ----
-      function easeInOut(t) { return t < 0.5 ? 2*t*t : 1 - Math.pow(-2*t + 2, 2) / 2; }
-      function easeOut(t) { return 1 - Math.pow(1 - t, 3); }
       function easeIn(t) { return t * t * t; }
+      function easeInOut(t) { return t < 0.5 ? 2*t*t : 1 - Math.pow(-2*t + 2, 2) / 2; }
 
       function drawPlanet(p) {
         var a = p.alpha;
@@ -528,7 +658,6 @@
         gr.addColorStop(1, 'rgba(' + p.t.base + ', ' + (0.08 * a) + ')');
         ctx.fillStyle = gr;
         ctx.beginPath(); ctx.arc(p.x, p.y, p.t.r, 0, 6.283); ctx.fill();
-        // cloud bands (clip to disc)
         ctx.save();
         ctx.beginPath(); ctx.arc(p.x, p.y, p.t.r, 0, 6.283); ctx.clip();
         for (var b = -2; b <= 2; b++) {
@@ -538,23 +667,20 @@
           ctx.ellipse(p.x, p.y + b * p.t.r * 0.28, p.t.r, p.t.r * 0.10, p.t.tilt * 0.3, 0, 6.283);
           ctx.stroke();
         }
-        if (!p.t.ring) {  // Jupiter: the Great Red Spot, a quiet rust smudge
+        if (!p.t.ring) {
           ctx.fillStyle = 'rgba(191, 106, 74, ' + (0.22 * a) + ')';
           ctx.beginPath();
           ctx.ellipse(p.x + p.t.r * 0.3, p.y + p.t.r * 0.25, p.t.r * 0.22, p.t.r * 0.12, 0.2, 0, 6.283);
           ctx.fill();
         }
         ctx.restore();
-        // night side rim
         ctx.strokeStyle = 'rgba(5, 7, 15, ' + (0.30 * a) + ')';
         ctx.lineWidth = 1.5;
         ctx.beginPath();
         ctx.arc(p.x, p.y, p.t.r - 0.5, Math.PI * 0.55, Math.PI * 1.45);
         ctx.stroke();
-        if (p.t.ring) {  // Saturn
-          ctx.save();
-          ctx.translate(p.x, p.y);
-          ctx.rotate(p.t.tilt);
+        if (p.t.ring) {
+          ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.t.tilt);
           ctx.strokeStyle = 'rgba(233, 213, 166, ' + (0.14 * a) + ')';
           ctx.lineWidth = 3;
           ctx.beginPath(); ctx.ellipse(0, 0, p.t.r * 1.9, p.t.r * 0.45, 0, 0, 6.283); ctx.stroke();
@@ -568,46 +694,37 @@
       function draw(ts) {
         ctx.clearRect(0, 0, W, H);
 
-        // ===== phase progression =====
         var pt = (ts - phaseStart) / DUR[PHASE[phaseIdx]];
         var ph = PHASE[phaseIdx];
         if (pt >= 1) {
-          prevPhaseIdx = phaseIdx;
           phaseIdx = (phaseIdx + 1) % PHASE.length;
-          phaseStart = ts;
-          pt = 0;
-          ph = PHASE[phaseIdx];
-          // entering DEEPSPACE: set per-star drift targets & schedule visitors
+          phaseStart = ts; pt = 0; ph = PHASE[phaseIdx];
           if (ph === 'DEEPSPACE') { nextCometIn = 1200 + Math.random() * 1500; nextPlanetIn = 30000 + Math.random() * 60000; }
         }
 
-        // target spread per phase
-        var spreadTarget = (ph === 'WHALE' || ph === 'GATHER' || ph === 'BLOOM') ? 0 : 1;
+        var spreadTarget = (ph === 'ASSEMBLED' || ph === 'GATHER' || ph === 'BLOOM') ? 0 : 1;
         var lineAlpha = 0.055;
-
         if (ph === 'DISPERSE') { spreadTarget = easeIn(pt); lineAlpha = 0.055 * (1 - pt); }
         if (ph === 'GATHER')   { spreadTarget = 1 - easeInOut(pt); lineAlpha = 0.055 * pt; }
         if (ph === 'DEEPSPACE') { spreadTarget = 1; lineAlpha = 0; }
         if (ph === 'BLOOM') { lineAlpha = 0.055 + 0.10 * Math.sin(Math.PI * pt); }
 
-        // ===== ambient noise stars (always) =====
+        // noise stars
         for (var i = 0; i < noise.length; i++) {
           var ns = noise[i];
           var a = ns.a * (0.6 + 0.4 * Math.sin(ts * 0.0008 + ns.tw));
-          ctx.globalAlpha = a;
-          ctx.fillStyle = '#CBD5E1';
+          ctx.globalAlpha = a; ctx.fillStyle = '#CBD5E1';
           ctx.beginPath(); ctx.arc(ns.x * W, ns.y * H, ns.r, 0, 6.283); ctx.fill();
         }
 
-        // ===== whale stars =====
+        // shape stars with accent tint
         var bloomScale = (ph === 'BLOOM') ? 1 + 0.35 * Math.sin(Math.PI * pt) : 1;
+        var accRGB = shape.accent;
         for (var j = 0; j < st.length; j++) {
           var o = st[j];
-          // interpolate spread toward target (smooth chase)
           o.spread += (spreadTarget - o.spread) * 0.08;
-          var cx = o.hx + o.dx * o.spread * 0.55;   // normalized current pos
+          var cx = o.hx + o.dx * o.spread * 0.55;
           var cy = o.hy + o.dy * o.spread * 0.55;
-          // bloom: push outward slightly from silhouette centroid (~0.48, 0.52)
           var blox = cx + (cx - 0.48) * (bloomScale - 1) * 0.8;
           var bloy = cy + (cy - 0.52) * (bloomScale - 1) * 0.8;
           var px = blox * W, py = bloy * H;
@@ -615,21 +732,21 @@
           var tw = 0.55 + 0.35 * Math.sin(ts * 0.0006 + o.tw);
           if (ph === 'BLOOM') tw = 0.7 + 0.3 * Math.sin(Math.PI * pt);
           ctx.globalAlpha = tw;
-          ctx.fillStyle = (j === EYE) ? 'rgba(125, 211, 252, 0.9)' : 'rgba(226, 232, 240, 0.85)';
+          ctx.fillStyle = 'rgba(' + accRGB + ', 0.9)';
           ctx.beginPath();
-          ctx.arc(px, py, (j === EYE ? 1.8 : 1.4) * bloomScale, 0, 6.283);
+          ctx.arc(px, py, 1.4 * bloomScale, 0, 6.283);
           ctx.fill();
           ctx.globalAlpha = tw * 0.18;
           ctx.beginPath(); ctx.arc(px, py, 4 * bloomScale, 0, 6.283); ctx.fill();
         }
 
-        // ===== whale lines =====
+        // structure lines
         if (lineAlpha > 0.004) {
           ctx.globalAlpha = 1;
-          ctx.strokeStyle = 'rgba(148, 163, 184, ' + lineAlpha + ')';
+          ctx.strokeStyle = 'rgba(' + accRGB + ', ' + (lineAlpha * 0.9) + ')';
           ctx.lineWidth = 1;
           ctx.beginPath();
-          LINES.forEach(function (l) {
+          shape.lines.forEach(function (l) {
             var a = st[l[0]], b = st[l[1]];
             var ax = (a.hx + a.dx * a.spread * 0.55 + (a.hx - 0.48) * (bloomScale - 1) * 0.8) * W;
             var ay = (a.hy + a.dy * a.spread * 0.55 + (a.hy - 0.52) * (bloomScale - 1) * 0.8) * H;
@@ -640,7 +757,7 @@
           ctx.stroke();
         }
 
-        // ===== comets =====
+        // comets
         if (ph === 'DEEPSPACE') {
           cometTimer += 16;
           if (cometTimer >= nextCometIn) { spawnComet(); cometTimer = 0; nextCometIn = 2000 + Math.random() * 3000; }
@@ -650,7 +767,6 @@
           co.x += co.vx; co.y += co.vy;
           co.trail.push([co.x, co.y]);
           if (co.trail.length > 18) co.trail.shift();
-          // fade in/out by life
           co.life -= 0.002;
           if (co.life <= 0 || co.x > W + 60 || co.y > H + 60) { comets.splice(c, 1); continue; }
           var la = Math.min(1, co.life * 2) * 0.5;
@@ -660,23 +776,20 @@
             ctx.fillStyle = '#A5B4FC';
             ctx.beginPath(); ctx.arc(tp[0], tp[1], 1.2 * (t2 / co.trail.length) + 0.3, 0, 6.283); ctx.fill();
           }
-          ctx.globalAlpha = la;
-          ctx.fillStyle = '#E0E7FF';
+          ctx.globalAlpha = la; ctx.fillStyle = '#E0E7FF';
           ctx.beginPath(); ctx.arc(co.x, co.y, 2, 0, 6.283); ctx.fill();
         }
 
-        // ===== planets =====
+        // planets
         if (ph === 'DEEPSPACE') {
           planetTimer += 16;
           if (planetTimer >= nextPlanetIn && planets.length === 0) {
-            spawnPlanet(); planetTimer = 0;
-            nextPlanetIn = 45000 + Math.random() * 75000;  // once in a long, long while
+            spawnPlanet(); planetTimer = 0; nextPlanetIn = 45000 + Math.random() * 75000;
           }
         }
         for (var p2 = planets.length - 1; p2 >= 0; p2--) {
           var pl = planets[p2];
           pl.x += pl.vx; pl.y += pl.vy;
-          // gentle fade in, then out near the far edge
           var edgeDist = (pl.vx > 0) ? (W - pl.x) : pl.x;
           pl.alpha = Math.min(0.5, Math.min(pl.x / (W * 0.25), edgeDist / (W * 0.25)));
           if (pl.x < -pl.t.r * 3 || pl.x > W + pl.t.r * 3) { planets.splice(p2, 1); continue; }
@@ -685,19 +798,98 @@
 
         ctx.globalAlpha = 1;
 
-        // ===== loop =====
         var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-        if (still) {
-          // static frame: whale assembled, no theatre
-          return;
-        }
+        if (still) return;
         requestAnimationFrame(draw);
       }
 
       requestAnimationFrame(draw);
+
+      // expose for the deck canvas to reuse the same day-shape + registry
+      window.__todaysConstellation = shapeName;
+      window.__CONSTELLATION_SHAPES = SHAPES;
     })();
     </script>
 
+
+
+    <script>
+    // ---------- DECK SKY: today's constellation, drawn into the observation deck ----------
+    (function () {
+      var cv = document.getElementById('deck-canvas');
+      if (!cv || !cv.getContext) return;
+      var ctx = cv.getContext('2d');
+      var W = 0, H = 0;
+
+      // same shape registry source as the page sky: reuse via the exposed day-shape name
+      var NAMES = { hierion: 'HIERION', cadmies: 'CADMIES', mistral: 'DR. MISTRAL' };
+
+      function rs(){ W = cv.width = cv.offsetWidth; H = cv.height = cv.offsetHeight; }
+      rs(); addEventListener('resize', rs);
+
+      var noise = [];
+      var N = Math.min(160, Math.floor(W * H / 11000));
+      for (var i = 0; i < N; i++) noise.push({
+        x: Math.random(), y: Math.random(),
+        r: Math.random() * 1.1 + 0.2, a: Math.random() * 0.4 + 0.1,
+        tw: Math.random() * Math.PI * 2
+      });
+
+      var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      // constellation geometry duplicated compactly from the engine's registry
+      var SHAPES = window.__CONSTELLATION_SHAPES;
+      var name = window.__todaysConstellation || 'hierion';
+      var shape = SHAPES && SHAPES[name];
+
+      function draw(ts) {
+        ctx.clearRect(0, 0, W, H);
+        // ambient stars
+        for (var i = 0; i < noise.length; i++) {
+          var ns = noise[i];
+          var a = ns.a * (0.6 + 0.4 * Math.sin(ts * 0.0008 + ns.tw));
+          ctx.globalAlpha = a; ctx.fillStyle = '#CBD5E1';
+          ctx.beginPath(); ctx.arc(ns.x * W, ns.y * H, ns.r, 0, 6.283); ctx.fill();
+        }
+        if (!shape) { ctx.globalAlpha = 1; return; }
+        // constellation drawn upper-half of the deck, larger and a touch brighter than the page sky
+        var acc = shape.accent;
+        var breathe = 0.9 + 0.1 * Math.sin(ts * 0.0004);
+        ctx.globalAlpha = 0.75;
+        ctx.strokeStyle = 'rgba(' + acc + ', 0.14)';
+        ctx.lineWidth = 1;
+        ctx.beginPath();
+        shape.lines.forEach(function (l) {
+          var a = shape.stars[l[0]], b = shape.stars[l[1]];
+          var ax = a[0] * W * 0.8 + W * 0.1;
+          var ay = a[1] * H * 0.6 + H * 0.04;
+          var bx = b[0] * W * 0.8 + W * 0.1;
+          var by = b[1] * H * 0.6 + H * 0.04;
+          ctx.moveTo(ax, ay); ctx.lineTo(bx, by);
+        });
+        ctx.stroke();
+        shape.stars.forEach(function (st, idx) {
+          var px = st[0] * W * 0.8 + W * 0.1;
+          var py = st[1] * H * 0.6 + H * 0.04;
+          var tw = 0.6 + 0.4 * Math.sin(ts * 0.0007 + idx);
+          ctx.globalAlpha = tw * 0.9;
+          ctx.fillStyle = 'rgba(' + acc + ', 1)';
+          ctx.beginPath(); ctx.arc(px, py, 1.7 * breathe, 0, 6.283); ctx.fill();
+          ctx.globalAlpha = tw * 0.2;
+          ctx.beginPath(); ctx.arc(px, py, 5, 0, 6.283); ctx.fill();
+        });
+        // name the structure, subtly
+        ctx.globalAlpha = 0.55;
+        ctx.fillStyle = 'rgba(148, 163, 184, 0.8)';
+        ctx.font = '11px "Space Grotesk", sans-serif';
+        ctx.textAlign = 'center';
+        ctx.fillText(NAMES[name] + ' \u00b7 constellation of the day', W / 2, H * 0.72);
+        ctx.globalAlpha = 1;
+        if (!still) requestAnimationFrame(draw);
+      }
+      if (still) { draw(0); } else { requestAnimationFrame(draw); }
+    })();
+    </script>
     <script src="app.js"></script>
     <script src="https://cdn.jsdelivr.net/gh/xnx3/translate/translate.js/translate.js"></script>
     <script>
