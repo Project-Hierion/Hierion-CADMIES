@@ -95,9 +95,9 @@ Recent heavy lifts:
 
 ## 📜 RECENT SESSIONS (rolling 3 — full notes in Raw-CADMIES)
 
-- **Session-069** (2026-11-23 → 24) — Vault Health Restoration and the Deploy Key Doctrine. See [[Session-069-2026-11-23-to-2026-11-24-Vault-Health-Restoration-and-The-Deploy-Key-Doctrine]]
-- **Session-070** (2026-11-23 → 24) — Round Two the Vault Health Upgrade and the Roadmap Pipeline. See [[Session-070-2026-11-23-to-2026-11-24-Round-Two-The-Vault-Health-Upgrade-and-The-Roadmap-Pipeline]]
-- **Session-071** (2026-12-05) — LLMDataHub Deploy Key Doctrine and Harvest 20 21 Curation. See [[Session-071-2026-12-05-LLMDataHub-Deploy-Key-Doctrine-and-Harvest-20-21-Curation]]
+- **Session-072** (2026-12-05 → 06) — The Deep Mycelium Visual Waves. Domain normalization, map v3, dashboard overhaul, cosmic theatre, splash germination, observation deck, Dr. Mistral's quarters.
+- **Session-073** (2026-12-06) — The Library of Books. Book Standard cards, Constellation View, CID fingerprint boxes, derived ids, real-constellation fact-check on the deck.
+- **Session-074** (2026-12-06) — Deck cleanup and fidelity. Duplicate fixtures removed, plaque removed, per-visit random constellations, faithful line-figures, favicon, roadmap sync. See prior sessions for full detail ([[Session-071-2026-12-05-LLMDataHub-Deploy-Key-Doctrine-and-Harvest-20-21-Curation]] and prior)
 
 ---
 
