@@ -374,63 +374,10 @@ document.addEventListener('DOMContentLoaded', function() {
         el.classList.remove('hidden');
     }
 
-    // ---------- CHAT ----------
-    const chatInput = document.getElementById('chat-input');
-    const chatSend = document.getElementById('chat-send');
-    const chatDisplay = document.getElementById('chat-display');
-    const chatStatus = document.getElementById('chat-status');
-
-    function addChatMessage(role, text) {
-        const div = document.createElement('div');
-        div.className = `chat-message ${role}`;
-        const label = role === 'user' ? 'You:' : 'Dr. Mistral:';
-        div.innerHTML = `<span class="msg-label">${label}</span><span class="msg-text">${escapeHtml(text)}</span>`;
-        chatDisplay.appendChild(div);
-        chatDisplay.scrollTop = chatDisplay.scrollHeight;
-    }
-
-    async function sendChatMessage() {
-        const query = chatInput.value.trim();
-        if (!query) return;
-        chatInput.value = '';
-        addChatMessage('user', query);
-
-        const thinkingDiv = document.createElement('div');
-        thinkingDiv.className = 'chat-message assistant';
-        thinkingDiv.innerHTML = `<span class="msg-label">Dr. Mistral:</span><span class="msg-text"><em>Thinking...</em></span>`;
-        chatDisplay.appendChild(thinkingDiv);
-        chatDisplay.scrollTop = chatDisplay.scrollHeight;
-
-        chatSend.disabled = true;
-        chatStatus.textContent = 'Connecting to Dr. Mistral...';
-        chatStatus.style.color = '#F59E0B';
-
-        try {
-            await new Promise(resolve => setTimeout(resolve, 1500));
-            const responses = [
-                "Bonjour, mon ami! That's a fascinating question. Let me consult the library for you...",
-                "Ah, c'est une bonne question! The mycelium has knowledge on this. Let me think...",
-                "Here's what the mycelium knows about that. The connections are subtle but profound.",
-                "I recall something from the stacks. The librarian Willie would know this one too.",
-            ];
-            const reply = responses[Math.floor(Math.random() * responses.length)];
-            thinkingDiv.innerHTML = `<span class="msg-label">Dr. Mistral:</span><span class="msg-text">${escapeHtml(reply)}</span>`;
-            chatStatus.textContent = '🟢 Connected to Dr. Mistral';
-            chatStatus.style.color = '#10B981';
-            if (window.chirp) window.chirp();
-        } catch (err) {
-            thinkingDiv.innerHTML = `<span class="msg-label">Dr. Mistral:</span><span class="msg-text"><em>Désolé, mon ami. I'm having trouble connecting. Please try again.</em></span>`;
-            chatStatus.textContent = '🔴 Connection error';
-            chatStatus.style.color = '#EF4444';
-            console.error('Chat error:', err);
-        }
-        chatSend.disabled = false;
-    }
-
-    chatSend.addEventListener('click', sendChatMessage);
-    chatInput.addEventListener('keydown', (e) => {
-        if (e.key === 'Enter') sendChatMessage();
-    });
+    // ---------- CHAT RETIRED (v3) ----------
+    // The fake Dr. Mistral responder was removed 2026-12-05.
+    // The page now shows an honest "The Doctor is Out" sign.
+    // She returns when a real model is wired in. No chatbots pretend here.
 
     // ---------- UTILITY ----------
     function escapeHtml(str) {

@@ -89,6 +89,8 @@
     </div>
 
     <!-- MAIN APP -->
+    <div class="starfield"></div>
+    <div class="whale-mark" title="">&#128011;<span class="tip">In tribute to DeepSeek — dive deep, surface knowledge.</span></div>
     <div id="app" class="hidden">
 
         <!-- DASHBOARD -->
@@ -98,7 +100,7 @@
                     <div class="header-center">
                         <div class="header-title">
                             <span class="header-emoji">🌱</span>
-                            <h1>CADMIES</h1>
+                            <h1 class="hero-title">CADMIES</h1>
                         </div>
                         <div class="header-tagline">Cosmium Angelo Digital Mycorrhizal Intelligence EcoSystem</div>
                         <div class="translate-controls">
@@ -141,7 +143,7 @@
                     <div class="nav-card" data-page="mistral">
                         <div class="nav-card-icon">👩‍🏫</div>
                         <h3>Dr. Mistral</h3>
-                        <p>Chat with Dr. Mistral</p>
+                        <p>The doctor is out &mdash; back soon</p>
                     </div>
                     <div class="nav-card" data-page="browse">
                         <div class="nav-card-icon">📚</div>
@@ -182,50 +184,19 @@
         <section id="page-mistral" class="page">
             <div class="full-page-container">
                 <div class="full-page-header">
-                    <button class="back-btn" data-page="dashboard">← Back to Dashboard</button>
-                    <h2>👩‍🏫 Dr. Mistral</h2>
+                    <button class="back-btn" data-page="dashboard">&larr; Back to Dashboard</button>
+                    <h2>&#128105;&#8205;&#127979; Dr. Mistral</h2>
                     <p class="page-subtitle">Madame La Professeure de CADMIES</p>
                 </div>
-                <div class="chat-container">
-                    <div class="chat-display" id="chat-display">
-                        <div class="chat-message system">
-                            <span class="msg-label">Dr. Mistral:</span>
-                            <span class="msg-text">Bonjour, mon ami. I am Dr. Amanda Mistral. Ask me anything about the mycelium, and I shall consult the library.</span>
-                        </div>
-                    </div>
-                    <div class="chat-controls">
-                        <div class="control-group">
-                            <label>Model</label>
-                            <select id="chat-model">
-                                <option value="tinyllama:1.1b">TinyLlama (Fast)</option>
-                                <option value="mistral:7b" selected>Mistral (Deep)</option>
-                            </select>
-                        </div>
-                        <div class="control-group">
-                            <label>Tone</label>
-                            <select id="chat-tone">
-                                <option value="helpful">Helpful</option>
-                                <option value="scholarly">Scholarly</option>
-                                <option value="casual">Casual</option>
-                                <option value="french" selected>French</option>
-                            </select>
-                        </div>
-                        <div class="control-group">
-                            <label>Max Concepts</label>
-                            <select id="chat-max">
-                                <option value="3">3</option>
-                                <option value="5" selected>5</option>
-                                <option value="10">10</option>
-                                <option value="20">20</option>
-                                <option value="all">All</option>
-                            </select>
-                        </div>
-                    </div>
-                    <div class="chat-input-area">
-                        <input type="text" id="chat-input" placeholder="Ask Dr. Mistral about the mycelium..." />
-                        <button id="chat-send">Send</button>
-                    </div>
-                    <div class="chat-status" id="chat-status">🟢 Connected to Dr. Mistral</div>
+                <div class="doctor-out glass-card">
+                    <span class="doc-icon">&#128105;&#8205;&#127979;</span>
+                    <h2>The Doctor is <span class="out">Out</span></h2>
+                    <p>Dr. Amanda Mistral is away from her desk &mdash; she is being re-educated,
+                    concept by concept, in the deeper waters of the fine-tuning pipeline.</p>
+                    <p>Until she returns, the mycelium remains open for browsing.
+                    Every concept she knows is on the shelf.</p>
+                    <span class="hours">Back when the next training run surfaces &#127754;</span>
+                    <p class="fine">No chatbot is pretending to be her in the meantime. We do not do that here.</p>
                 </div>
             </div>
         </section>
