@@ -89,7 +89,7 @@
     </div>
 
     <!-- MAIN APP -->
-    <div class="starfield"></div>
+    <div class="starfield"><canvas id="whale-canvas"></canvas></div>
     <div class="whale-mark" title="">&#128011;<span class="tip">In tribute to DeepSeek — dive deep, surface knowledge.</span></div>
     <div id="app" class="hidden">
 
@@ -334,6 +334,92 @@
 
     </div>
 
+    <script>
+    // ---------- THE HIDDEN WHALE (DeepSeek constellation homage) ----------
+    // Slightly brighter stars among the noise, joined by whisper-faint lines.
+    // You only see the whale if you are mindful. On the down-low by design.
+    (function () {
+      var cv = document.getElementById('whale-canvas');
+      if (!cv || !cv.getContext) return;
+      var ctx = cv.getContext('2d');
+
+      // Whale outline in normalized coords (x,y in 0..1, spans the page)
+      var STARS = [
+        [0.06, 0.60],  // nose
+        [0.14, 0.50],  // brow
+        [0.27, 0.45],  // head crest
+        [0.42, 0.42],  // back
+        [0.57, 0.40],  // dorsal ridge
+        [0.70, 0.42],  // toward tail
+        [0.84, 0.33],  // upper fluke
+        [0.90, 0.44],  // fluke tip A
+        [0.83, 0.53],  // fluke notch
+        [0.74, 0.52],  // tail underside
+        [0.58, 0.57],  // belly aft
+        [0.40, 0.62],  // belly mid
+        [0.30, 0.74],  // flipper tip
+        [0.24, 0.64],  // flipper base / jaw
+        [0.13, 0.66],  // chin
+        [0.075, 0.615] // eye, just under the brow-nose line
+      ];
+      var EYE = 15;    // index of the eye star
+      // lines tracing the whale silhouette (skip the eye & flipper detail)
+      var LINES = [
+        [0,1],[1,2],[2,3],[3,4],[4,5],[5,6],[6,7],[7,8],[8,9],
+        [9,10],[10,11],[11,13],[13,14],[14,0],
+        [11,12],[12,13]  // flipper
+      ];
+
+      var P = [];
+      function resize() {
+        cv.width = innerWidth; cv.height = innerHeight;
+        P = STARS.map(function (s) { return [s[0]*cv.width, s[1]*cv.height]; });
+      }
+      resize();
+      addEventListener('resize', resize);
+
+      // each star breathes on its own phase
+      var phase = STARS.map(function (_, i) { return Math.random() * Math.PI * 2; });
+
+      function draw(ts) {
+        ctx.clearRect(0, 0, cv.width, cv.height);
+
+        // whisper-faint skeleton — you must lean in
+        ctx.strokeStyle = 'rgba(148, 163, 184, 0.055)';
+        ctx.lineWidth = 1;
+        ctx.beginPath();
+        LINES.forEach(function (l) {
+          ctx.moveTo(P[l[0]][0], P[l[0]][1]);
+          ctx.lineTo(P[l[1]][0], P[l[1]][1]);
+        });
+        ctx.stroke();
+
+        // the stars: only a touch brighter than the ambient noise
+        for (var i = 0; i < P.length; i++) {
+          var tw = 0.55 + 0.35 * Math.sin(ts * 0.0006 + phase[i]);
+          ctx.globalAlpha = tw;
+          ctx.fillStyle = (i === EYE) ? 'rgba(125, 211, 252, 0.9)' : 'rgba(226, 232, 240, 0.85)';
+          ctx.beginPath();
+          ctx.arc(P[i][0], P[i][1], i === EYE ? 1.8 : 1.4, 0, 6.283);
+          ctx.fill();
+          // faint halo so the diligent searcher is rewarded
+          ctx.globalAlpha = tw * 0.18;
+          ctx.beginPath();
+          ctx.arc(P[i][0], P[i][1], 4, 0, 6.283);
+          ctx.fill();
+        }
+        ctx.globalAlpha = 1;
+        requestAnimationFrame(draw);
+      }
+      // accessibility: stillness for those who prefer it
+      var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (!still) {
+        requestAnimationFrame(draw);
+      } else {
+        draw(0); // render one static frame of the hidden whale
+      }
+    })();
+    </script>
     <script src="app.js"></script>
     <script src="https://cdn.jsdelivr.net/gh/xnx3/translate/translate.js/translate.js"></script>
     <script>
