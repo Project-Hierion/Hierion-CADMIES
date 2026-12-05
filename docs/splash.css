@@ -1,95 +1,213 @@
 /* ============================================================
-   SPLASH SCREEN — DeepSeek Navy + Indigo
+   SPLASH SCREEN v3 — "First Light"
+   Cosmic veil, mycelial title, whale passing through dawn
    ============================================================ */
 
 #splash-overlay {
     position: fixed;
-    top: 0;
-    left: 0;
-    width: 100vw;
-    height: 100vh;
-    background: #1E1B4B; /* DeepSeek Navy */
+    inset: 0;
+    background: radial-gradient(ellipse 90% 70% at 50% 30%, #0B1023 0%, #05070F 70%);
     display: flex;
     align-items: center;
     justify-content: center;
     z-index: 9999;
-    transition: opacity 0.8s ease, visibility 0.8s ease;
+    transition: opacity 1.1s ease, visibility 1.1s ease;
+    overflow: hidden;
 }
+#splash-overlay.hidden { opacity: 0; visibility: hidden; pointer-events: none; }
 
-#splash-overlay.hidden {
-    opacity: 0;
-    visibility: hidden;
-    pointer-events: none;
+#splash-canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
 }
 
 #splash-content {
+    position: relative;
     text-align: center;
-    color: #FFFFFF;
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    color: #F1F5F9;
+    font-family: 'Space Grotesk', 'Inter', system-ui, sans-serif;
     padding: 20px;
-    max-width: 600px;
+    max-width: 640px;
+    z-index: 2;
 }
 
-.splash-emoji {
-    font-size: 56px;
-    margin-bottom: 8px;
+/* seed pod: germination ring */
+.splash-pod {
+    width: 74px; height: 74px;
+    margin: 0 auto 26px;
+    position: relative;
+}
+.splash-pod .ring {
+    position: absolute; inset: 0;
+    border: 1px solid rgba(129, 140, 248, 0.55);
+    border-radius: 50%;
+    animation: pod-ring 2.6s ease-in-out infinite;
+}
+.splash-pod .ring:nth-child(2) {
+    inset: 10px;
+    border-color: rgba(45, 212, 191, 0.4);
+    animation-delay: 0.5s;
+}
+.splash-pod .seed {
+    position: absolute; inset: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 30px;
+    filter: drop-shadow(0 0 12px rgba(129, 140, 248, 0.5));
+    animation: pod-seed 2.6s ease-in-out infinite;
+}
+@keyframes pod-ring {
+    0%, 100% { transform: scale(1); opacity: 0.7; }
+    50% { transform: scale(1.12); opacity: 1; }
+}
+@keyframes pod-seed {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.15); }
 }
 
+/* title: gradient + letter-rise */
 .splash-title {
-    font-size: 52px;
+    font-size: clamp(44px, 9vw, 68px);
     font-weight: 700;
-    letter-spacing: -1px;
+    letter-spacing: 2px;
     margin: 0;
-    color: #FFFFFF;
+    background: linear-gradient(135deg, #818CF8 0%, #38BDF8 55%, #34D399 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-size: 200% auto;
+    animation: title-glow 4s linear infinite, rise-in 0.9s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+@keyframes title-glow { to { background-position: 200% center; } }
+@keyframes rise-in {
+    from { opacity: 0; transform: translateY(22px); }
+    to { opacity: 1; transform: translateY(0); }
 }
 
 .splash-subtitle {
-    font-size: 14px;
-    font-weight: 400;
-    color: #6366F1; /* DeepSeek Accent */
-    letter-spacing: 0.5px;
-    margin: 6px 0 20px 0;
-    line-height: 1.4;
+    font-size: 13px;
+    font-weight: 500;
+    color: #94A3B8;
+    letter-spacing: 3.5px;
+    text-transform: uppercase;
+    margin: 12px 0 26px;
+    animation: rise-in 0.9s 0.25s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 
+/* mycelium divider: growing threads */
 .splash-divider {
-    width: 80px;
-    height: 2px;
-    background: #4F46E5; /* DeepSeek Indigo */
-    margin: 0 auto 20px auto;
-    border-radius: 2px;
+    height: 14px;
+    margin: 0 auto 26px;
+    position: relative;
+    width: 180px;
+    opacity: 0;
+    animation: rise-in 0.9s 0.45s both;
+}
+.splash-divider::before, .splash-divider::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    width: 66px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(129, 140, 248, 0.8));
+}
+.splash-divider::before { left: 0; }
+.splash-divider::after {
+    right: 0;
+    background: linear-gradient(90deg, rgba(45, 212, 191, 0.8), transparent);
+}
+.splash-divider .node {
+    position: absolute;
+    left: 50%; top: 50%;
+    width: 6px; height: 6px;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    background: linear-gradient(135deg, #818CF8, #2DD4BF);
+    box-shadow: 0 0 10px rgba(129, 140, 248, 0.8);
+    animation: node-pulse 2.4s ease-in-out infinite;
+}
+@keyframes node-pulse {
+    0%, 100% { box-shadow: 0 0 8px rgba(129, 140, 248, 0.6); }
+    50% { box-shadow: 0 0 22px rgba(45, 212, 191, 0.9); }
 }
 
+/* rotating status wisdom */
 .splash-message {
-    font-size: 18px;
-    font-weight: 400;
-    color: #E2E8F0; /* Subtle white */
+    font-size: 15px;
+    color: #E2E8F0;
     line-height: 1.6;
-    margin: 0 0 30px 0;
+    min-height: 26px;
+    margin: 0 0 30px;
+    animation: rise-in 0.9s 0.65s both;
+}
+.splash-message .fade { animation: msg-cycle 1.4s ease-in-out; }
+@keyframes msg-cycle {
+    0% { opacity: 0; transform: translateY(6px); }
+    100% { opacity: 1; transform: translateY(0); }
 }
 
-.splash-message strong {
-    color: #4F46E5;
-    font-weight: 600;
+/* germination progress: spore track */
+.splash-progress {
+    width: 220px;
+    height: 3px;
+    margin: 0 auto;
+    background: rgba(148, 163, 184, 0.12);
+    border-radius: 3px;
+    overflow: hidden;
+    opacity: 0;
+    animation: rise-in 0.9s 0.85s both;
 }
+.splash-progress .fill {
+    height: 100%;
+    width: 100%;
+    background: linear-gradient(90deg, #818CF8, #38BDF8, #34D399);
+    border-radius: 3px;
+    transform-origin: left;
+    animation: spore-run 3.4s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+@keyframes spore-run { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 
+/* whale passes beneath, silent */
 .splash-whale {
-    font-size: 48px;
-    opacity: 0.6;
+    position: absolute;
+    bottom: 8%;
+    left: -140px;
+    font-size: 40px;
+    opacity: 0.35;
+    animation: whale-cross 5.2s ease-in-out forwards;
+    z-index: 1;
+}
+@keyframes whale-cross {
+    from { transform: translateX(0) translateY(0); }
+    50% { transform: translateX(58vw) translateY(-14px); }
+    to { transform: translateX(118vw) translateY(-4px); }
 }
 
-/* Fade-in animation for splash content */
-#splash-content {
-    animation: fadeUp 1s ease-out forwards;
+/* stats whisper line */
+.splash-stats {
+    margin-top: 22px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #64748B;
+    text-transform: uppercase;
+    opacity: 0;
+    animation: rise-in 0.9s 1.05s both;
+}
+.splash-stats b { color: #94A3B8; font-weight: 600; }
+
+@media (max-width: 700px) {
+    .splash-title { letter-spacing: 1px; }
+    .splash-subtitle { letter-spacing: 2px; font-size: 11px; }
+    .splash-whale { font-size: 30px; bottom: 12%; }
 }
 
-@keyframes fadeUp {
-    0% {
-        opacity: 0;
-        transform: translateY(20px);
-    }
-    100% {
+@media (prefers-reduced-motion: reduce) {
+    #splash-overlay, #splash-content, .splash-title, .splash-subtitle,
+    .splash-divider, .splash-message, .splash-progress, .splash-stats,
+    .splash-pod .ring, .splash-pod .seed, .splash-progress .fill, .splash-whale {
+        animation: none !important;
         opacity: 1;
-        transform: translateY(0);
     }
+    .splash-progress .fill { transform: scaleX(1); }
 }

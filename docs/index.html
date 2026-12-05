@@ -79,13 +79,86 @@
 
     <!-- SPLASH SCREEN -->
     <div id="splash-overlay">
+        <canvas id="splash-canvas"></canvas>
         <div id="splash-content">
-            <div class="splash-emoji">🌱</div>
+            <div class="splash-pod">
+                <div class="ring"></div>
+                <div class="ring"></div>
+                <div class="seed">🌱</div>
+            </div>
             <h1 class="splash-title">CADMIES</h1>
-            <p class="splash-subtitle">Cosmium Angelo Digital Mycorrhizal<br />Intelligence EcoSystem</p>
-            <div class="splash-divider"></div>
-            <p class="splash-message">The mycelium awaits you.</p>
+            <p class="splash-subtitle">Cosmium Angelo Digital Mycorrhizal Intelligence EcoSystem</p>
+            <div class="splash-divider"><span class="node"></span></div>
+            <p class="splash-message"><span id="splash-msg" class="fade">Spores germinating…</span></p>
+            <div class="splash-progress"><div class="fill"></div></div>
+            <p class="splash-stats"><b>650</b> concepts · <b>16</b> domains · <b>686</b> relationships · AGPLv3</p>
         </div>
+        <div class="splash-whale">🐋</div>
+        <script>
+        (function () {
+          var cv = document.getElementById('splash-canvas');
+          if (!cv || !cv.getContext) return;
+          var ctx = cv.getContext('2d');
+          function rs(){ cv.width = innerWidth; cv.height = innerHeight; }
+          rs(); addEventListener('resize', rs);
+          var N = Math.min(140, Math.floor(cv.width * cv.height / 11000));
+          var stars = [];
+          for (var i = 0; i < N; i++) stars.push({
+            x: Math.random(), y: Math.random(),
+            r: Math.random() * 1.3 + 0.3, a: Math.random() * 0.5 + 0.15,
+            tw: Math.random() * Math.PI * 2
+          });
+          // few shooting stars per splash lifetime
+          var shots = [];
+          function spawn(){ shots.push({
+            x: Math.random() * cv.width * 0.7, y: -10,
+            vx: 2 + Math.random() * 2, vy: 1.2 + Math.random(),
+            life: 1, trail: [] }); }
+          var msgEl = document.getElementById('splash-msg');
+          var MSGS = [
+            'Spores germinating…',
+            'Threads seeking kin…',
+            'Here’s what the mycelium knows…',
+            'Opening the library…'
+          ];
+          var mi = 0;
+          var msgTimer = setInterval(function () {
+            mi = (mi + 1) % MSGS.length;
+            msgEl.classList.remove('fade');
+            void msgEl.offsetWidth; // restart animation
+            msgEl.textContent = MSGS[mi];
+            msgEl.classList.add('fade');
+          }, 1050);
+          setTimeout(function(){ clearInterval(msgTimer); }, 4200);
+          var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+          function draw(ts) {
+            ctx.clearRect(0, 0, cv.width, cv.height);
+            for (var i = 0; i < stars.length; i++) {
+              var s = stars[i];
+              var a = s.a * (0.55 + 0.45 * Math.sin(ts * 0.0012 + s.tw));
+              ctx.globalAlpha = a; ctx.fillStyle = '#CBD5E1';
+              ctx.beginPath(); ctx.arc(s.x * cv.width, s.y * cv.height, s.r, 0, 6.283); ctx.fill();
+            }
+            if (!still) {
+              if (shots.length < 2 && Math.random() < 0.006) spawn();
+              for (var c = shots.length - 1; c >= 0; c--) {
+                var o = shots[c];
+                o.x += o.vx; o.y += o.vy; o.life -= 0.02;
+                o.trail.push([o.x, o.y]); if (o.trail.length > 12) o.trail.shift();
+                if (o.life <= 0) { shots.splice(c, 1); continue; }
+                for (var t = 0; t < o.trail.length; t++) {
+                  ctx.globalAlpha = o.life * (t / o.trail.length) * 0.6;
+                  ctx.fillStyle = '#A5B4FC';
+                  ctx.beginPath(); ctx.arc(o.trail[t][0], o.trail[t][1], 1, 0, 6.283); ctx.fill();
+                }
+              }
+            }
+            ctx.globalAlpha = 1;
+            if (!still) requestAnimationFrame(draw);
+          }
+          if (still) { draw(0); } else { requestAnimationFrame(draw); }
+        })();
+        </script>
     </div>
 
     <!-- MAIN APP -->
@@ -334,92 +407,274 @@
 
     </div>
 
-    <script>
-    // ---------- THE HIDDEN WHALE (DeepSeek constellation homage) ----------
-    // Slightly brighter stars among the noise, joined by whisper-faint lines.
-    // You only see the whale if you are mindful. On the down-low by design.
+        <script>
+    // ================================================================
+    // THE COSMIC THEATRE — background engine v2 (2026-12-05)
+    // A whale constellation that dissolves into open space, comets
+    // streaking, planets drifting past the viewport like you're
+    // watching the sky turn. Then the whale gathers again, expands,
+    // glows. Low-key, slow, smooth. Homage to DeepSeek: dive deep.
+    // ================================================================
     (function () {
       var cv = document.getElementById('whale-canvas');
       if (!cv || !cv.getContext) return;
       var ctx = cv.getContext('2d');
+      var W = 0, H = 0;
 
-      // Whale outline in normalized coords (x,y in 0..1, spans the page)
+      // ---- whale skeleton (normalized 0..1 coordinates) ----
       var STARS = [
-        [0.06, 0.60],  // nose
-        [0.14, 0.50],  // brow
-        [0.27, 0.45],  // head crest
-        [0.42, 0.42],  // back
-        [0.57, 0.40],  // dorsal ridge
-        [0.70, 0.42],  // toward tail
-        [0.84, 0.33],  // upper fluke
-        [0.90, 0.44],  // fluke tip A
-        [0.83, 0.53],  // fluke notch
-        [0.74, 0.52],  // tail underside
-        [0.58, 0.57],  // belly aft
-        [0.40, 0.62],  // belly mid
-        [0.30, 0.74],  // flipper tip
-        [0.24, 0.64],  // flipper base / jaw
-        [0.13, 0.66],  // chin
-        [0.075, 0.615] // eye, just under the brow-nose line
+        [0.06, 0.60], [0.14, 0.50], [0.27, 0.45], [0.42, 0.42],
+        [0.57, 0.40], [0.70, 0.42], [0.84, 0.33], [0.90, 0.44],
+        [0.83, 0.53], [0.74, 0.52], [0.58, 0.57], [0.40, 0.62],
+        [0.30, 0.74], [0.24, 0.64], [0.13, 0.66], [0.075, 0.615]
       ];
-      var EYE = 15;    // index of the eye star
-      // lines tracing the whale silhouette (skip the eye & flipper detail)
+      var EYE = 15;
       var LINES = [
         [0,1],[1,2],[2,3],[3,4],[4,5],[5,6],[6,7],[7,8],[8,9],
-        [9,10],[10,11],[11,13],[13,14],[14,0],
-        [11,12],[12,13]  // flipper
+        [9,10],[10,11],[11,13],[13,14],[14,0],[11,12],[12,13]
       ];
 
-      var P = [];
+      // ---- phase machine ----
+      // 0 WHALE     : constellation assembled, breathing gently (long)
+      // 1 DISPERSE  : whale stars drift apart along radial vectors, faint lines fade out
+      // 2 DEEPSPACE : scattered stars; occasional comet streaks; rare planet flybys
+      // 3 GATHER    : stars glide home along eased curves, lines re-form
+      // 4 BLOOM     : assembled whale swells slightly and brightens for a beat
+      // then back to WHALE. Cycle continues forever.
+      var PHASE = ['WHALE', 'DISPERSE', 'DEEPSPACE', 'GATHER', 'BLOOM'];
+      var phaseIdx = 0;
+      var phaseStart = performance.now();
+      var DUR = { WHALE: 12000, DISPERSE: 4500, DEEPSPACE: 14000, GATHER: 5000, BLOOM: 4500 };
+      var prevPhaseIdx = 0;
+
       function resize() {
-        cv.width = innerWidth; cv.height = innerHeight;
-        P = STARS.map(function (s) { return [s[0]*cv.width, s[1]*cv.height]; });
+        W = cv.width = innerWidth; H = cv.height = innerHeight;
       }
       resize();
       addEventListener('resize', resize);
 
-      // each star breathes on its own phase
-      var phase = STARS.map(function (_, i) { return Math.random() * Math.PI * 2; });
+      // star state: home position, drift vector, current pos, twinkle phase
+      var st = STARS.map(function (s, i) {
+        return {
+          hx: s[0], hy: s[1],            // home (normalized)
+          dx: (Math.random() - 0.5),      // drift direction
+          dy: (Math.random() - 0.5),
+          spread: 0,                      // 0 = home, 1 = fully dispersed
+          tw: Math.random() * Math.PI * 2
+        };
+      });
+
+      // ambient noise stars (the camouflage layer, drawn plain)
+      var N_NOISE = Math.min(200, Math.floor(innerWidth * innerHeight / 9500));
+      var noise = [];
+      function seedNoise() {
+        noise = [];
+        for (var i = 0; i < N_NOISE; i++) {
+          noise.push({ x: Math.random(), y: Math.random(),
+                       r: Math.random() * 1.1 + 0.2, a: Math.random() * 0.4 + 0.1,
+                       tw: Math.random() * Math.PI * 2 });
+        }
+      }
+      seedNoise();
+      addEventListener('resize', seedNoise);
+
+      // ---- comets ----
+      var comets = [];
+      function spawnComet() {
+        var edge = Math.floor(Math.random() * 2);
+        var x, y, vx, vy;
+        if (edge === 0) { x = Math.random() * W; y = -20; vx = (Math.random()-0.5)*3; vy = 2 + Math.random()*2; }
+        else { x = -20; y = Math.random() * H * 0.6; vx = 2.5 + Math.random()*2; vy = (Math.random()-0.5)*1.5; }
+        comets.push({ x: x, y: y, vx: vx, vy: vy, life: 1, trail: [] });
+      }
+
+      // ---- planets ----
+      // soft-lit discs that wander across the view, orbit-like
+      var planets = [];
+      var PLANET_TYPES = [
+        { r: 26, base: '125, 211, 252', tilt: -0.35, speed: 0.010, ring: false },  // ice-blue
+        { r: 18, base: '251, 191, 36',  tilt: 0.5,  speed: 0.016, ring: true  },   // amber ringed
+        { r: 34, base: '167, 139, 250', tilt: -0.2, speed: 0.007, ring: false }     // violet giant
+      ];
+      function spawnPlanet() {
+        var t = PLANET_TYPES[Math.floor(Math.random() * PLANET_TYPES.length)];
+        var fromLeft = Math.random() < 0.5;
+        planets.push({
+          t: t,
+          x: fromLeft ? -t.r * 2 : W + t.r * 2,
+          y: H * (0.2 + Math.random() * 0.55),
+          vx: (fromLeft ? 1 : -1) * t.speed * 60,
+          vy: (Math.random() - 0.5) * 0.08,
+          alpha: 0,
+          ringAng: Math.random() * Math.PI
+        });
+      }
+
+      // timers
+      var cometTimer = 0, planetTimer = 0;
+      var nextCometIn = 2200, nextPlanetIn = 5200;
+
+      // ---- easing ----
+      function easeInOut(t) { return t < 0.5 ? 2*t*t : 1 - Math.pow(-2*t + 2, 2) / 2; }
+      function easeOut(t) { return 1 - Math.pow(1 - t, 3); }
+      function easeIn(t) { return t * t * t; }
+
+      function drawPlanet(p) {
+        var gr = ctx.createRadialGradient(
+          p.x + p.t.r * 0.4, p.y - p.t.r * 0.5, p.t.r * 0.1,
+          p.x, p.y, p.t.r
+        );
+        gr.addColorStop(0, 'rgba(' + p.t.base + ', ' + (0.30 * p.alpha) + ')');
+        gr.addColorStop(1, 'rgba(' + p.t.base + ', ' + (0.06 * p.alpha) + ')');
+        ctx.fillStyle = gr;
+        ctx.beginPath(); ctx.arc(p.x, p.y, p.t.r, 0, 6.283); ctx.fill();
+        // terminator line (shadow side)
+        ctx.strokeStyle = 'rgba(5, 7, 15, ' + (0.35 * p.alpha) + ')';
+        ctx.lineWidth = 1.5;
+        ctx.beginPath();
+        ctx.ellipse(p.x, p.y, p.t.r, p.t.r * Math.abs(Math.cos(p.tilt)), 0, Math.PI, 0);
+        ctx.stroke();
+        if (p.t.ring) {
+          ctx.save();
+          ctx.translate(p.x, p.y);
+          ctx.rotate(p.t.tilt);
+          ctx.strokeStyle = 'rgba(251, 191, 36, ' + (0.16 * p.alpha) + ')';
+          ctx.lineWidth = 2;
+          ctx.beginPath(); ctx.ellipse(0, 0, p.t.r * 1.7, p.t.r * 0.5, 0, 0, 6.283); ctx.stroke();
+          ctx.restore();
+        }
+      }
 
       function draw(ts) {
-        ctx.clearRect(0, 0, cv.width, cv.height);
+        ctx.clearRect(0, 0, W, H);
 
-        // whisper-faint skeleton — you must lean in
-        ctx.strokeStyle = 'rgba(148, 163, 184, 0.055)';
-        ctx.lineWidth = 1;
-        ctx.beginPath();
-        LINES.forEach(function (l) {
-          ctx.moveTo(P[l[0]][0], P[l[0]][1]);
-          ctx.lineTo(P[l[1]][0], P[l[1]][1]);
-        });
-        ctx.stroke();
-
-        // the stars: only a touch brighter than the ambient noise
-        for (var i = 0; i < P.length; i++) {
-          var tw = 0.55 + 0.35 * Math.sin(ts * 0.0006 + phase[i]);
-          ctx.globalAlpha = tw;
-          ctx.fillStyle = (i === EYE) ? 'rgba(125, 211, 252, 0.9)' : 'rgba(226, 232, 240, 0.85)';
-          ctx.beginPath();
-          ctx.arc(P[i][0], P[i][1], i === EYE ? 1.8 : 1.4, 0, 6.283);
-          ctx.fill();
-          // faint halo so the diligent searcher is rewarded
-          ctx.globalAlpha = tw * 0.18;
-          ctx.beginPath();
-          ctx.arc(P[i][0], P[i][1], 4, 0, 6.283);
-          ctx.fill();
+        // ===== phase progression =====
+        var pt = (ts - phaseStart) / DUR[PHASE[phaseIdx]];
+        var ph = PHASE[phaseIdx];
+        if (pt >= 1) {
+          prevPhaseIdx = phaseIdx;
+          phaseIdx = (phaseIdx + 1) % PHASE.length;
+          phaseStart = ts;
+          pt = 0;
+          ph = PHASE[phaseIdx];
+          // entering DEEPSPACE: set per-star drift targets & schedule visitors
+          if (ph === 'DEEPSPACE') { nextCometIn = 1200 + Math.random() * 1500; nextPlanetIn = 1500 + Math.random() * 2500; }
         }
+
+        // target spread per phase
+        var spreadTarget = (ph === 'WHALE' || ph === 'GATHER' || ph === 'BLOOM') ? 0 : 1;
+        var lineAlpha = 0.055;
+
+        if (ph === 'DISPERSE') { spreadTarget = easeIn(pt); lineAlpha = 0.055 * (1 - pt); }
+        if (ph === 'GATHER')   { spreadTarget = 1 - easeInOut(pt); lineAlpha = 0.055 * pt; }
+        if (ph === 'DEEPSPACE') { spreadTarget = 1; lineAlpha = 0; }
+        if (ph === 'BLOOM') { lineAlpha = 0.055 + 0.10 * Math.sin(Math.PI * pt); }
+
+        // ===== ambient noise stars (always) =====
+        for (var i = 0; i < noise.length; i++) {
+          var ns = noise[i];
+          var a = ns.a * (0.6 + 0.4 * Math.sin(ts * 0.0008 + ns.tw));
+          ctx.globalAlpha = a;
+          ctx.fillStyle = '#CBD5E1';
+          ctx.beginPath(); ctx.arc(ns.x * W, ns.y * H, ns.r, 0, 6.283); ctx.fill();
+        }
+
+        // ===== whale stars =====
+        var bloomScale = (ph === 'BLOOM') ? 1 + 0.35 * Math.sin(Math.PI * pt) : 1;
+        for (var j = 0; j < st.length; j++) {
+          var o = st[j];
+          // interpolate spread toward target (smooth chase)
+          o.spread += (spreadTarget - o.spread) * 0.08;
+          var cx = o.hx + o.dx * o.spread * 0.55;   // normalized current pos
+          var cy = o.hy + o.dy * o.spread * 0.55;
+          // bloom: push outward slightly from silhouette centroid (~0.48, 0.52)
+          var blox = cx + (cx - 0.48) * (bloomScale - 1) * 0.8;
+          var bloy = cy + (cy - 0.52) * (bloomScale - 1) * 0.8;
+          var px = blox * W, py = bloy * H;
+
+          var tw = 0.55 + 0.35 * Math.sin(ts * 0.0006 + o.tw);
+          if (ph === 'BLOOM') tw = 0.7 + 0.3 * Math.sin(Math.PI * pt);
+          ctx.globalAlpha = tw;
+          ctx.fillStyle = (j === EYE) ? 'rgba(125, 211, 252, 0.9)' : 'rgba(226, 232, 240, 0.85)';
+          ctx.beginPath();
+          ctx.arc(px, py, (j === EYE ? 1.8 : 1.4) * bloomScale, 0, 6.283);
+          ctx.fill();
+          ctx.globalAlpha = tw * 0.18;
+          ctx.beginPath(); ctx.arc(px, py, 4 * bloomScale, 0, 6.283); ctx.fill();
+        }
+
+        // ===== whale lines =====
+        if (lineAlpha > 0.004) {
+          ctx.globalAlpha = 1;
+          ctx.strokeStyle = 'rgba(148, 163, 184, ' + lineAlpha + ')';
+          ctx.lineWidth = 1;
+          ctx.beginPath();
+          LINES.forEach(function (l) {
+            var a = st[l[0]], b = st[l[1]];
+            var ax = (a.hx + a.dx * a.spread * 0.55 + (a.hx - 0.48) * (bloomScale - 1) * 0.8) * W;
+            var ay = (a.hy + a.dy * a.spread * 0.55 + (a.hy - 0.52) * (bloomScale - 1) * 0.8) * H;
+            var bx = (b.hx + b.dx * b.spread * 0.55 + (b.hx - 0.48) * (bloomScale - 1) * 0.8) * W;
+            var by = (b.hy + b.dy * b.spread * 0.55 + (b.hy - 0.52) * (bloomScale - 1) * 0.8) * H;
+            ctx.moveTo(ax, ay); ctx.lineTo(bx, by);
+          });
+          ctx.stroke();
+        }
+
+        // ===== comets =====
+        if (ph === 'DEEPSPACE') {
+          cometTimer += 16;
+          if (cometTimer >= nextCometIn) { spawnComet(); cometTimer = 0; nextCometIn = 2000 + Math.random() * 3000; }
+        }
+        for (var c = comets.length - 1; c >= 0; c--) {
+          var co = comets[c];
+          co.x += co.vx; co.y += co.vy;
+          co.trail.push([co.x, co.y]);
+          if (co.trail.length > 18) co.trail.shift();
+          // fade in/out by life
+          co.life -= 0.002;
+          if (co.life <= 0 || co.x > W + 60 || co.y > H + 60) { comets.splice(c, 1); continue; }
+          var la = Math.min(1, co.life * 2) * 0.5;
+          for (var t2 = 0; t2 < co.trail.length; t2++) {
+            var tp = co.trail[t2];
+            ctx.globalAlpha = la * (t2 / co.trail.length);
+            ctx.fillStyle = '#A5B4FC';
+            ctx.beginPath(); ctx.arc(tp[0], tp[1], 1.2 * (t2 / co.trail.length) + 0.3, 0, 6.283); ctx.fill();
+          }
+          ctx.globalAlpha = la;
+          ctx.fillStyle = '#E0E7FF';
+          ctx.beginPath(); ctx.arc(co.x, co.y, 2, 0, 6.283); ctx.fill();
+        }
+
+        // ===== planets =====
+        if (ph === 'DEEPSPACE') {
+          planetTimer += 16;
+          if (planetTimer >= nextPlanetIn) { spawnPlanet(); planetTimer = 0; nextPlanetIn = 6000 + Math.random() * 5000; }
+        }
+        for (var p2 = planets.length - 1; p2 >= 0; p2--) {
+          var pl = planets[p2];
+          pl.x += pl.vx; pl.y += pl.vy;
+          // gentle fade in, then out near the far edge
+          var edgeDist = (pl.vx > 0) ? (W - pl.x) : pl.x;
+          pl.alpha = Math.min(0.85, Math.min(pl.x / (W * 0.25), edgeDist / (W * 0.25)));
+          if (pl.x < -pl.t.r * 3 || pl.x > W + pl.t.r * 3) { planets.splice(p2, 1); continue; }
+          drawPlanet(pl);
+        }
+
         ctx.globalAlpha = 1;
+
+        // ===== loop =====
+        var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (still) {
+          // static frame: whale assembled, no theatre
+          return;
+        }
         requestAnimationFrame(draw);
       }
-      // accessibility: stillness for those who prefer it
-      var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (!still) {
-        requestAnimationFrame(draw);
-      } else {
-        draw(0); // render one static frame of the hidden whale
-      }
+
+      requestAnimationFrame(draw);
     })();
     </script>
+
     <script src="app.js"></script>
     <script src="https://cdn.jsdelivr.net/gh/xnx3/translate/translate.js/translate.js"></script>
     <script>
