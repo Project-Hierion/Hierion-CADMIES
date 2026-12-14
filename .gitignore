@@ -152,3 +152,6 @@ private-*
 *.zip
 *.tar
 *.gz
+
+# Ephemeral CI artifacts - reports and logs never commit to git (Generated-Artifact Law, 2026-12-14)
+repo-maintenance-automation/logs/

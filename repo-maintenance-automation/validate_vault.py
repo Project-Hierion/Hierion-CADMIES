@@ -367,8 +367,8 @@ def check_roadmap_drift(vault_root, config, fix_mode=False, auto_yes=False):
     issues = []
     roadmap_path = vault_root / "growth_roadmap.md"
     if not roadmap_path.exists():
-        issues.append("ROADMAP_NOT_FOUND: growth_roadmap.md missing from vault root")
-        return issues, {}  # v1.4.0 fix: early-return path now matches the tuple contract
+        # growth_roadmap.md retired (deleted 2026-12-13). Absence is intentional, not drift.
+        return issues, {}  # early-return matches the tuple contract
     phases_dir = vault_root / "Polished-CADMIES/03-Development/"
     phase_statuses = {}
     if phases_dir.exists():

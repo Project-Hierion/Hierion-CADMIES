@@ -87,14 +87,6 @@ doc_types:
     folder: "00-Meta/"
     name_pattern: "*.md"
 
-  roadmap:
-    folder: "./"
-    filename: "growth_roadmap.md"
-    required_frontmatter:
-      - phase
-      - date
-      - status
-
 cross_refs:
   scan_folders:
     - "Raw-CADMIES/Narrative/"
@@ -103,8 +95,6 @@ cross_refs:
     - "00-Meta/"
   link_pattern: "\\[\\[([^\\]]+)\\]\\]"
 
-roadmap_sync:
-  source: "growth_roadmap.md"
 
 privacy:
   local_only_patterns:
