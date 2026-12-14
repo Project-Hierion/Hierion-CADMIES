@@ -122,6 +122,7 @@ private-*
 !.gitignore
 !.gitattributes
 !.nojekyll
+!.github/
 
 # ========================
 # 11. SPECIFIC FILE ALLOWANCES
