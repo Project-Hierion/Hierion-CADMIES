@@ -1,0 +1,8 @@
+# CADMIES-IPLD runtime dependencies (pinned to current major.minor known-good)
+# Core content addressing
+dag-cbor>=0.3
+multiformats>=0.3
+# Local model harvest (harvester pipeline)
+ollama>=0.4
+# CLI JSON pretty-printing used by tools (usually stdlib-adjacent, kept for safety)
+# None beyond the above three families required as of 2026-12-14.

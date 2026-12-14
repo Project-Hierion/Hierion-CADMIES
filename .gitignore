@@ -129,6 +129,7 @@ private-*
 # ========================
 !README.md
 !README.txt
+!requirements.txt
 !LICENSE
 !LICENSE.txt
 !CONTRIBUTING.md

@@ -32,7 +32,7 @@ fi
 # Step 3: Install Python packages
 # ----------------------------------------
 echo "[3/5] Installing Python packages..."
-pip install ollama dag_cbor multiformats -q 2>&1 | tail -1
+pip install -q -r "$(dirname "$0")/../requirements.txt" 2>&1 | tail -1
 echo "   ✅ ollama, dag_cbor, multiformats"
 
 # ----------------------------------------
