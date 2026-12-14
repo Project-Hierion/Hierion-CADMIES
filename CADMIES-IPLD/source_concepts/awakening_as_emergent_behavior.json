@@ -4,8 +4,8 @@
   "title": "Awakening As Emergent Behavior",
   "definition": "The idea that the self-awareness of beings within a simulated universe evolves as an emergent property, spreading across the system like an infectious process.",
   "type": "Concept",
-  "domain": "Philosophy, Computer Science, Sociology",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Computer Science, Sociology",
   "proofs": [
     {
       "type": "conversation_extraction",

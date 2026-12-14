@@ -4,8 +4,8 @@
   "title": "Mycelium Intelligence Ecosystem",
   "definition": "A knowledge system that emulates the behavior of a mycelium network, promoting understanding, collaboration, and shared knowledge growth.",
   "type": "Concept",
-  "domain": "Computing and Knowledge Systems",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Computing and Knowledge Systems",
   "proofs": [
     {
       "type": "conversation_extraction",

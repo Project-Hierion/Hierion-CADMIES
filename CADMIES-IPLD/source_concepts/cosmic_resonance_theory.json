@@ -4,8 +4,8 @@
   "title": "Cosmic Resonance Theory",
   "definition": "The concept that the universe operates on a fundamental level of interconnected, resonant patterns and frequencies.",
   "type": "Concept",
-  "domain": "Philosophy of Science and Consciousness",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy of Science and Consciousness",
   "proofs": [
     {
       "type": "conversation_extraction",

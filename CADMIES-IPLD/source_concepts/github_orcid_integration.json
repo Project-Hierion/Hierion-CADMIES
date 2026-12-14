@@ -4,8 +4,8 @@
   "title": "Github Orcid Integration",
   "definition": "The relationship and limitations between GitHub's integration with ORCID and its API, and how it affects the programmatic accessibility of ORCID data.",
   "type": "Concept",
-  "domain": "Technology",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

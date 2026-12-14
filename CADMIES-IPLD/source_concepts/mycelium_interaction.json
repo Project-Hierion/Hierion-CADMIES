@@ -4,8 +4,8 @@
   "title": "Mycelium Interaction",
   "definition": "The interplay between a knowledge network and a local language model to answer questions, compare insights, and find connections.",
   "type": "Concept",
-  "domain": "Knowledge Systems",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Knowledge Systems",
   "proofs": [
     {
       "type": "conversation_extraction",

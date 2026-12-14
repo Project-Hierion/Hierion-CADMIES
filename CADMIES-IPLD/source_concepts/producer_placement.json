@@ -4,8 +4,8 @@
   "title": "Producer Placement",
   "definition": "The location and management of the producer script within the project's repository structure.",
   "type": "Concept",
-  "domain": "Software Development",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Development",
   "proofs": [
     {
       "type": "conversation_extraction",

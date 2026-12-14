@@ -4,8 +4,8 @@
   "title": "Hierarchical World Model Effectiveness",
   "definition": "The study of how the hierarchical structure in a world model affects its performance and understanding of complex tasks.",
   "type": "Concept",
-  "domain": "Machine Learning",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Machine Learning",
   "proofs": [
     {
       "type": "conversation_extraction",

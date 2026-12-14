@@ -4,8 +4,8 @@
   "title": "Willies Role",
   "definition": "The characterization of Willie the Librarian in the context of the CADMIES knowledge system.",
   "type": "Concept",
-  "domain": "Language and Literature",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Language and Literature",
   "proofs": [
     {
       "type": "conversation_extraction",

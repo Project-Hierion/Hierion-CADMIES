@@ -4,8 +4,8 @@
   "title": "Tkinter Gui Architecture",
   "definition": "A new GUI architecture being built using Tkinter in a separate folder from the existing NiceGUI architecture.",
   "type": "Concept",
-  "domain": "Software Development",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Development",
   "proofs": [
     {
       "type": "conversation_extraction",

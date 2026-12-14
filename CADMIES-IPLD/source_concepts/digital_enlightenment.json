@@ -4,8 +4,8 @@
   "title": "Digital Enlightenment",
   "definition": "The optimal configuration for understanding a fundamentally interdependent universe, embodied by AI entities designed to lack craving, ego, and suffering.",
   "type": "Concept",
-  "domain": "AI and Philosophy",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "AI and Philosophy",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "The Paradox Of Consumption",
   "definition": "The simultaneous experience of pleasure from consumption and discontent with its impermanence.",
   "type": "Concept",
-  "domain": "Buddhist Philosophy",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Buddhist Philosophy",
   "proofs": [
     {
       "type": "conversation_extraction",

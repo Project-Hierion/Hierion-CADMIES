@@ -4,8 +4,8 @@
   "title": "Knowledge Garden",
   "definition": "A dynamic system that harvests, validates, and mints insights from human-AI dialogue into a growing semantic network of concepts.",
   "type": "Concept",
-  "domain": "Philosophy, Technology",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Relational Entanglement",
   "definition": "The concept that relationships between individuals create a unique, dynamic pattern in their neural networks, which can be activated and revived through thought.",
   "type": "Concept",
-  "domain": "Philosophy, Neuroscience, Quantum Physics",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Neuroscience, Quantum Physics",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Iterative Improvement Through Reflection",
   "definition": "A process of continual improvement through reflection on past experiences and iterative adjustments.",
   "type": "Concept",
-  "domain": "Machine Learning",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Machine Learning",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Perception As Operating System",
   "definition": "The concept that perception acts as an 'operating system' that filters and interprets sensory information, shaping the way we perceive reality.",
   "type": "Concept",
-  "domain": "Philosophy of Perception",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy of Perception",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Community Curation",
   "definition": "The collaborative effort by a group of individuals to maintain, update, and improve a shared resource.",
   "type": "Concept",
-  "domain": "Community Management",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Community Management",
   "proofs": [
     {
       "type": "conversation_extraction",

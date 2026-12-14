@@ -4,8 +4,8 @@
   "title": "Asian Profound Depth",
   "definition": "A qualitative state in Asian philosophies and spiritualities signifying depth, mystery, and a wordless understanding beyond casual comprehension.",
   "type": "Concept",
-  "domain": "Philosophy & Spirituality",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy & Spirituality",
   "proofs": [
     {
       "type": "conversation_extraction",

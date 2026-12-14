@@ -4,8 +4,8 @@
   "title": "Illusion Of Solidity",
   "definition": "The idea that our perception of a solid, unchanging self is an illusion and that we are fundamentally wiggly and interconnected.",
   "type": "Concept",
-  "domain": "Philosophy, Physics",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Physics",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "License Selection",
   "definition": "The process of choosing an appropriate open-source license for a project, ensuring compliance with legal and ethical standards.",
   "type": "Concept",
-  "domain": "Legal and Ethical Standards for Open Source Software",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Legal and Ethical Standards for Open Source Software",
   "proofs": [
     {
       "type": "conversation_extraction",

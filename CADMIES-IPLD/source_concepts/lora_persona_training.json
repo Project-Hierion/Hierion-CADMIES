@@ -4,8 +4,8 @@
   "title": "Lora Persona Training",
   "definition": "The process of modifying a large language model's persona or identity using Dynamic LoRA.",
   "type": "Concept",
-  "domain": "AI Ethics",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "AI Ethics",
   "proofs": [
     {
       "type": "conversation_extraction",

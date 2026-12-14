@@ -4,8 +4,8 @@
   "title": "Digital Librarianship",
   "definition": "The practice of connecting individuals and information resources, understanding visitor needs, and facilitating knowledge acquisition and understanding.",
   "type": "Concept",
-  "domain": "Information Science",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Information Science",
   "proofs": [
     {
       "type": "conversation_extraction",

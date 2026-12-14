@@ -4,8 +4,8 @@
   "title": "Cadmies Inventory",
   "definition": "A comprehensive tool that catalogs and analyzes every file in the CADMIES project directory recursively, providing detailed insights into the project's structure and content.",
   "type": "Concept",
-  "domain": "Software Engineering",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Engineering",
   "proofs": [
     {
       "type": "conversation_extraction",

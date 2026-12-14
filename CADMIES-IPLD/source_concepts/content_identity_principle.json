@@ -4,8 +4,8 @@
   "title": "Content Identity Principle",
   "definition": "The principle that each unique and distinct concept within a knowledge system should have a unique, permanent, and machine-parsable identifier.",
   "type": "Concept",
-  "domain": "Knowledge_Systems_Theory",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Knowledge_Systems_Theory",
   "proofs": [
     {
       "type": "conversation_extraction",

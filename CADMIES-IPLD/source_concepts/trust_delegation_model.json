@@ -4,8 +4,8 @@
   "title": "Trust Delegation Model",
   "definition": "A model where a user trusts a third party to verify their identity, which they then use to interact with other systems.",
   "type": "Concept",
-  "domain": "Cybersecurity",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Cybersecurity",
   "proofs": [
     {
       "type": "conversation_extraction",

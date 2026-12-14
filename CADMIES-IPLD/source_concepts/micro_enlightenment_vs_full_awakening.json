@@ -23,7 +23,9 @@
     "license": "CC BY-SA 4.0",
     "purpose": "educational",
     "supersedes": null,
-    "superseded_by": null
+    "superseded_by": "bafyreibgykcji3enkyeiydq5mfzho7eooud5o2n36q7osgowilhvrixm24",
+    "status": "superseded",
+    "deprecation_reason": "Merged into micro_enlightenment_versus_full_awakening during 2026-12-14 curation (duplicate)"
   },
   "relationships": {
     "builds_upon": [

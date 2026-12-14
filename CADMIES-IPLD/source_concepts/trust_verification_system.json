@@ -4,8 +4,8 @@
   "title": "Trust Verification System",
   "definition": "A system that combines privacy and accountability by trusting third-party verification while keeping sensitive data hidden.",
   "type": "Concept",
-  "domain": "Cryptography",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Cryptography",
   "proofs": [
     {
       "type": "conversation_extraction",

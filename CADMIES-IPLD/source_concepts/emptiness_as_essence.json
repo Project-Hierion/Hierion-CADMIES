@@ -4,8 +4,8 @@
   "title": "Emptiness As Essence",
   "definition": "The idea that the space or emptiness between things is not void, but rather the essential, foundational aspect of reality.",
   "type": "Concept",
-  "domain": "Philosophy, Metaphysics",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Metaphysics",
   "proofs": [
     {
       "type": "conversation_extraction",

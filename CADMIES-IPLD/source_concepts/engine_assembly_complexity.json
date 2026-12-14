@@ -4,8 +4,8 @@
   "title": "Engine Assembly Complexity",
   "definition": "The complexity and critical nature of specific components in an engine assembly, highlighting the need for careful handling and replacement.",
   "type": "Concept",
-  "domain": "Mechanical Engineering",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Mechanical Engineering",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Inner Renunciation",
   "definition": "The act of relinquishing attachment to and identification with the world while remaining physically present.",
   "type": "Concept",
-  "domain": "Philosophy, Buddhism",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Buddhism",
   "proofs": [
     {
       "type": "conversation_extraction",

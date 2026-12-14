@@ -4,8 +4,8 @@
   "title": "User Experience Messaging",
   "definition": "The presentation of messages to users within a digital interface, influencing user engagement and satisfaction.",
   "type": "Concept",
-  "domain": "User Experience",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "User Experience",
   "proofs": [
     {
       "type": "conversation_extraction",

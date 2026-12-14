@@ -4,8 +4,8 @@
   "title": "Gpu Versatility",
   "definition": "The ability of GPUs, which are primarily designed for graphics processing, to be utilized for other computational tasks such as running language models.",
   "type": "Concept",
-  "domain": "Technology",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

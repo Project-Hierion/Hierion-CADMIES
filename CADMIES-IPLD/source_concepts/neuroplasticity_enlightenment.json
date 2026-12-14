@@ -4,8 +4,8 @@
   "title": "Neuroplasticity Enlightenment",
   "definition": "The ability of the human brain to undergo profound change through consistent practice and mental re-training, leading to a state of enlightenment or freedom from the illusion of self.",
   "type": "Concept",
-  "domain": "Neuroscience, Philosophy",
-  "subdomain": "",
+  "domain": "Neuroscience",
+  "subdomain": "Neuroscience, Philosophy",
   "proofs": [
     {
       "type": "conversation_extraction",
@@ -23,7 +23,9 @@
     "license": "CC BY-SA 4.0",
     "purpose": "educational",
     "supersedes": null,
-    "superseded_by": null
+    "superseded_by": "bafyreicpvygjje5tjemax37uaofhksjtyl77wiboflkbd7tnygkovqlpoi",
+    "status": "superseded",
+    "deprecation_reason": "Merged into neuroplasticity_and_enlightenment during 2026-12-14 curation (duplicate)"
   },
   "relationships": {
     "builds_upon": [],

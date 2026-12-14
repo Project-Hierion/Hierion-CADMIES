@@ -4,8 +4,8 @@
   "title": "Cosmic Symmetry And Asymmetry",
   "definition": "The concept that the universe exhibits both symmetry and asymmetry on various scales, due to factors such as rotation and motion.",
   "type": "Concept",
-  "domain": "Astronomy",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Astronomy",
   "proofs": [
     {
       "type": "conversation_extraction",

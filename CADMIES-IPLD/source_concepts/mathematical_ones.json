@@ -4,8 +4,8 @@
   "title": "Mathematical Ones",
   "definition": "The concept of the number one in mathematics, philosophy, and life, which can be viewed as a singular entity, a simplification, a relationship, or a direction, depending on the perspective.",
   "type": "Concept",
-  "domain": "Mathematics, Philosophy",
-  "subdomain": "",
+  "domain": "Mathematics",
+  "subdomain": "Mathematics, Philosophy",
   "proofs": [
     {
       "type": "conversation_extraction",

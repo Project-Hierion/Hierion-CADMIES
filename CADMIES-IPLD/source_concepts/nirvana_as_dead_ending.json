@@ -4,8 +4,8 @@
   "title": "Nirvana As Dead Ending",
   "definition": "Nirvana as a state where sensory inputs dead-end and do not trigger emotional or mental fabrication.",
   "type": "Concept",
-  "domain": "Philosophy, Neuroscience",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Neuroscience",
   "proofs": [
     {
       "type": "conversation_extraction",

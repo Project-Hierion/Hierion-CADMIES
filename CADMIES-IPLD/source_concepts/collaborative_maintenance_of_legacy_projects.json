@@ -4,8 +4,8 @@
   "title": "Collaborative Maintenance Of Legacy Projects",
   "definition": "The process of maintaining and updating legacy projects collaboratively, ensuring their continuous relevance and usability.",
   "type": "Concept",
-  "domain": "Software Development",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Development",
   "proofs": [
     {
       "type": "conversation_extraction",

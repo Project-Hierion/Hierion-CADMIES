@@ -4,8 +4,8 @@
   "title": "Scientific Documentation Workflow",
   "definition": "A comprehensive and rigorous workflow for creating scientific-grade documentation, from initial text entry to professional PDF output.",
   "type": "Concept",
-  "domain": "Documentation",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Documentation",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Philanthropic Amplification And Enhancement",
   "definition": "The concept of leveraging philanthropic support to amplify and enhance a free-tier system, with optional enhancement layers for specific use cases.",
   "type": "Concept",
-  "domain": "Sustainability",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Sustainability",
   "proofs": [
     {
       "type": "conversation_extraction",

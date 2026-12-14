@@ -4,8 +4,8 @@
   "title": "Clueless Expert",
   "definition": "A state of profound learning where one has a map but no comprehension of the territory; experiencing moments of enlightenment and frustration simultaneously.",
   "type": "Concept",
-  "domain": "Learning Processes",
-  "subdomain": "",
+  "domain": "Psychology",
+  "subdomain": "Learning Processes",
   "proofs": [
     {
       "type": "conversation_extraction",

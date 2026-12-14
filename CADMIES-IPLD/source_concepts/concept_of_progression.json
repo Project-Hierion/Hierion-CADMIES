@@ -4,8 +4,8 @@
   "title": "Concept Of Progression",
   "definition": "A philosophical concept that explores the relentless pursuit of improvement, satisfaction, and further progression, especially in a dynamic and evolving context like human perception and technology.",
   "type": "Concept",
-  "domain": "Psychology, Technology",
-  "subdomain": "",
+  "domain": "Psychology",
+  "subdomain": "Psychology, Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

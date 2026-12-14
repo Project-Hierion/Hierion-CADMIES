@@ -4,8 +4,8 @@
   "title": "Map Of The Stars",
   "definition": "A comprehensive, cosmic chart of the universe, potentially containing the origin point of all things.",
   "type": "Concept",
-  "domain": "Cosmology & Astrography",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Cosmology & Astrography",
   "proofs": [
     {
       "type": "conversation_extraction",

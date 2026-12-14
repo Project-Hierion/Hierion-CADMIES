@@ -4,8 +4,8 @@
   "title": "Dataset Curation Evolution",
   "definition": "The process of revising and updating dataset descriptions to provide more detailed and accurate information over time.",
   "type": "Concept",
-  "domain": "Data Science",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Data Science",
   "proofs": [
     {
       "type": "conversation_extraction",

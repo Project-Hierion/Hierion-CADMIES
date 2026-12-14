@@ -4,8 +4,8 @@
   "title": "Capability Based Access",
   "definition": "A security model that restricts access to resources based on the possession of capabilities, rather than a person's identity.",
   "type": "Concept",
-  "domain": "Security",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Security",
   "proofs": [
     {
       "type": "conversation_extraction",

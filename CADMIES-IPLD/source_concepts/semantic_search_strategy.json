@@ -4,8 +4,8 @@
   "title": "Semantic Search Strategy",
   "definition": "A technique that uses machine learning algorithms to understand the meaning of queries and return relevant results, expanding the search space beyond simple keyword matching.",
   "type": "Concept",
-  "domain": "Information_Retrieval",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Information_Retrieval",
   "proofs": [
     {
       "type": "conversation_extraction",

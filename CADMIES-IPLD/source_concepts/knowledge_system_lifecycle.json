@@ -4,8 +4,8 @@
   "title": "Knowledge System Lifecycle",
   "definition": "The stages through which a knowledge system evolves, from initial setup and testing to integration with a larger system.",
   "type": "Concept",
-  "domain": "Technology and Education",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Technology and Education",
   "proofs": [
     {
       "type": "conversation_extraction",

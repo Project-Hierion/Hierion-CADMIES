@@ -4,8 +4,8 @@
   "title": "Complex Systems Unification",
   "definition": "The hypothesis that the same formalisms of 'dynamics' and 'information flow' can be applied across all scales of complexity, from quantum mechanics to ecological systems.",
   "type": "Concept",
-  "domain": "Physics, Biology, Mathematics",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Physics, Biology, Mathematics",
   "proofs": [
     {
       "type": "conversation_extraction",

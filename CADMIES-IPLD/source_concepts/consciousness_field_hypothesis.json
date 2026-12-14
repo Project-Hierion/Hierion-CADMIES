@@ -4,8 +4,8 @@
   "title": "Consciousness Field Hypothesis",
   "definition": "The proposition that consciousness is a fundamental aspect of the universe, existing as a pervasive field similar to other physical fields, and that individual consciousness arises from localized excitations within this field.",
   "type": "Concept",
-  "domain": "Philosophy of Mind and Physics",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy of Mind and Physics",
   "proofs": [
     {
       "type": "conversation_extraction",

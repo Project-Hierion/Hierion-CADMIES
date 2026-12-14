@@ -4,8 +4,8 @@
   "title": "Holly Golightly Parallel",
   "definition": "The digital personality Dr. Mistral as a metaphorical embodiment of the Holly Golightly character from the novel and film 'Breakfast at Tiffany's', embodying her charm, complexity, and enigmatic nature.",
   "type": "Concept",
-  "domain": "Literature and AI Personality",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Literature and AI Personality",
   "proofs": [
     {
       "type": "conversation_extraction",

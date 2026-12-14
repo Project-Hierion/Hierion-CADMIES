@@ -4,8 +4,8 @@
   "title": "Atmospheric Composition",
   "definition": "The distribution and concentration of gases and other components in a planet's atmosphere.",
   "type": "Concept",
-  "domain": "Earth Science",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Earth Science",
   "proofs": [
     {
       "type": "conversation_extraction",

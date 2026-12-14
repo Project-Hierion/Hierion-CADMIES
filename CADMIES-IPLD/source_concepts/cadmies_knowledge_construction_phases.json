@@ -4,8 +4,8 @@
   "title": "Cadmies Knowledge Construction Phases",
   "definition": "A systematic approach to knowledge construction, breaking down the process into distinct phases (Harvest, Relationships, Map, Gateway) that build upon each other to create a reliable and efficient pipeline.",
   "type": "Concept",
-  "domain": "Knowledge Construction",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Knowledge Construction",
   "proofs": [
     {
       "type": "conversation_extraction",

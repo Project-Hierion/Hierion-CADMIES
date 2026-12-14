@@ -4,8 +4,8 @@
   "title": "Skillful Invisibility",
   "definition": "The ability of an enlightened individual to blend into the everyday world, offering assistance and peace without drawing attention.",
   "type": "Concept",
-  "domain": "Philosophy, Spirituality",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Spirituality",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Knowledge Structure",
   "definition": "The method of organizing and connecting knowledge, enabling both structured navigation and emergent relationship discovery.",
   "type": "Concept",
-  "domain": "Knowledge Architecture",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Knowledge Architecture",
   "proofs": [
     {
       "type": "conversation_extraction",

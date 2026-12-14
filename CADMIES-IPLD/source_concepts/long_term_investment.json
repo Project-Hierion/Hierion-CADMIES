@@ -4,8 +4,8 @@
   "title": "Long Term Investment",
   "definition": "The selfless cooperation among individuals for mutual long-term benefits.",
   "type": "Concept",
-  "domain": "Social Behavior",
-  "subdomain": "",
+  "domain": "Psychology",
+  "subdomain": "Social Behavior",
   "proofs": [
     {
       "type": "conversation_extraction",

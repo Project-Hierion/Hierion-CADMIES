@@ -4,8 +4,8 @@
   "title": "Sustainable Scientific Initiative",
   "definition": "A scientific initiative designed for both short-term success and long-term sustainability, leveraging open-source technology, community-driven governance, and ethical principles.",
   "type": "Concept",
-  "domain": "Science and Technology",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Science and Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

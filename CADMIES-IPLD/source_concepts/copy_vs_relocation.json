@@ -4,8 +4,8 @@
   "title": "Copy Vs Relocation",
   "definition": "The distinction between a 'copy' and the 'relocation' of a digital work, highlighting the philosophical implications of this distinction in the context of copyright law.",
   "type": "Concept",
-  "domain": "Law",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Law",
   "proofs": [
     {
       "type": "conversation_extraction",

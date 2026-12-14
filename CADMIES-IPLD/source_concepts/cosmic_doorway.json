@@ -4,8 +4,8 @@
   "title": "Cosmic Doorway",
   "definition": "A passage to other realms or dimensions, found at the center of a nebula.",
   "type": "Concept",
-  "domain": "Physics & Astrobiology",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Physics & Astrobiology",
   "proofs": [
     {
       "type": "conversation_extraction",

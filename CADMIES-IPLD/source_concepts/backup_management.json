@@ -4,8 +4,8 @@
   "title": "Backup Management",
   "definition": "The process of managing backups, including scheduling, storage utilization, and data retention.",
   "type": "Concept",
-  "domain": "System Administration",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "System Administration",
   "proofs": [
     {
       "type": "conversation_extraction",

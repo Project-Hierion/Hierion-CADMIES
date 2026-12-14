@@ -4,8 +4,8 @@
   "title": "Robust Log Parsing",
   "definition": "The ability of a system to accurately and consistently extract meaningful information from its log entries, ensuring data integrity and reliability.",
   "type": "Concept",
-  "domain": "Software Development",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Development",
   "proofs": [
     {
       "type": "conversation_extraction",

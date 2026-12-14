@@ -4,8 +4,8 @@
   "title": "Assisted Zettelkasten",
   "definition": "The integration of an AI agent with a Zettelkasten system to streamline knowledge management tasks.",
   "type": "Concept",
-  "domain": "Information Management",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Information Management",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Narrative Adaptation",
   "definition": "The process by which a story or narrative is recontextualized or transformed to suit a new environment or audience, while maintaining its core elements and themes.",
   "type": "Concept",
-  "domain": "Literature & Film",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Literature & Film",
   "proofs": [
     {
       "type": "conversation_extraction",

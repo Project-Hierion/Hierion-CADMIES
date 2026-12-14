@@ -4,8 +4,8 @@
   "title": "Law Of Harm",
   "definition": "The legal principle that regulation should focus on potential harm, rather than physical processes or actions.",
   "type": "Concept",
-  "domain": "Legal Philosophy",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Legal Philosophy",
   "proofs": [
     {
       "type": "conversation_extraction",

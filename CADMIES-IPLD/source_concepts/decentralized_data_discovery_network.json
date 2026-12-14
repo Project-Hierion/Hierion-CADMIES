@@ -4,8 +4,8 @@
   "title": "Decentralized Data Discovery Network",
   "definition": "A network that enables decentralized publication and discovery of data, built on the AT Protocol.",
   "type": "Concept",
-  "domain": "Technology",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Ai Model Comparison",
   "definition": "A comparison of two AI models, Claude and Mistral, based on features, pricing, reasoning power, openness, data control, privacy, and platform support.",
   "type": "Concept",
-  "domain": "Technology",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

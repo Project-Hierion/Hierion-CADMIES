@@ -4,8 +4,8 @@
   "title": "Fleeting Belonging Economy",
   "definition": "A social and commercial model that capitalizes on people's desire for short-term belonging, often through excessive consumption and emotional investment.",
   "type": "Concept",
-  "domain": "Sociology, Economics",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Sociology, Economics",
   "proofs": [
     {
       "type": "conversation_extraction",

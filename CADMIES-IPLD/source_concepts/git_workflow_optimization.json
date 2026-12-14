@@ -4,8 +4,8 @@
   "title": "Git Workflow Optimization",
   "definition": "The process of streamlining and simplifying the use of Git in a development environment to increase efficiency and minimize errors.",
   "type": "Concept",
-  "domain": "Software Development",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Development",
   "proofs": [
     {
       "type": "conversation_extraction",

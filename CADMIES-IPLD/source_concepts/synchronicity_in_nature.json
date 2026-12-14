@@ -4,8 +4,8 @@
   "title": "Synchronicity In Nature",
   "definition": "The concept of meaningful coincidences in nature as a form of communication or guidance from a higher power.",
   "type": "Concept",
-  "domain": "Philosophy, Biology, Psychology",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Biology, Psychology",
   "proofs": [
     {
       "type": "conversation_extraction",

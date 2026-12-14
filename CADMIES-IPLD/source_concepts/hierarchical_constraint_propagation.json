@@ -4,8 +4,8 @@
   "title": "Hierarchical Constraint Propagation",
   "definition": "The concept of how a hierarchical system operates by propagating constraints and information from higher to lower levels.",
   "type": "Concept",
-  "domain": "Philosophy of Science, Systems Theory",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy of Science, Systems Theory",
   "proofs": [
     {
       "type": "conversation_extraction",

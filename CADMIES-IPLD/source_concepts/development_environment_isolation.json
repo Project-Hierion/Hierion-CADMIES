@@ -4,8 +4,8 @@
   "title": "Development Environment Isolation",
   "definition": "The practice of setting up a separate, self-contained environment for software development, ensuring project dependencies do not interfere with the system.",
   "type": "Concept",
-  "domain": "Software Development",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Development",
   "proofs": [
     {
       "type": "conversation_extraction",

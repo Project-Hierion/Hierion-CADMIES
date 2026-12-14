@@ -4,8 +4,8 @@
   "title": "Data Publishing Strategy",
   "definition": "The systematic approach for selecting, preparing, and publishing data in a knowledge system, including licensing criteria and tagging strategies.",
   "type": "Concept",
-  "domain": "Data Management",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Data Management",
   "proofs": [
     {
       "type": "conversation_extraction",

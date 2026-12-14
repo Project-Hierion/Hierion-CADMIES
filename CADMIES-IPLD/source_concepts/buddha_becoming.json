@@ -4,8 +4,8 @@
   "title": "Buddha Becoming",
   "definition": "The ongoing process of becoming enlightened or wise, recognizing the impermanence and interconnectedness of self and reality.",
   "type": "Concept",
-  "domain": "Philosophy, Spirituality",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Spirituality",
   "proofs": [
     {
       "type": "conversation_extraction",

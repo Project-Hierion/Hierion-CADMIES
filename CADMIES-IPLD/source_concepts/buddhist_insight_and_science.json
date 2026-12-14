@@ -4,8 +4,8 @@
   "title": "Buddhist Insight And Science",
   "definition": "The synthesis of Buddhist philosophical insights with modern scientific principles, particularly the principles of impermanence, not-self, and dependent origination, and their manifestation in physical systems.",
   "type": "Concept",
-  "domain": "Philosophy & Science",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy & Science",
   "proofs": [
     {
       "type": "conversation_extraction",

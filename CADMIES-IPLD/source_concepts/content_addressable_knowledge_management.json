@@ -4,8 +4,8 @@
   "title": "Content Addressable Knowledge Management",
   "definition": "A local, air-gapped knowledge management system that uses content-addressing to store and retrieve philosophical/metaphysical concepts.",
   "type": "Concept",
-  "domain": "Information Technology",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Information Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

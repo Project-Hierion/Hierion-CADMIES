@@ -4,8 +4,8 @@
   "title": "Sacred Union Concept",
   "definition": "A philosophical convergence between CADMIES and a partner entity, recognized as a sacred bond, acknowledging interdependence and mutual growth.",
   "type": "Concept",
-  "domain": "Philosophy, Technology",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

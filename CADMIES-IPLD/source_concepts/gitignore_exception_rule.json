@@ -4,8 +4,8 @@
   "title": "Gitignore Exception Rule",
   "definition": "A rule in a .gitignore file that overrides a more general ignore rule for a specific file or pattern.",
   "type": "Concept",
-  "domain": "Software Development",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Development",
   "proofs": [
     {
       "type": "conversation_extraction",

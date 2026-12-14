@@ -4,8 +4,8 @@
   "title": "Git Workflow Synchronicity",
   "definition": "The concept of maintaining consistent and synchronized workflows between local, Paperspace, and GitHub environments.",
   "type": "Concept",
-  "domain": "Software Development",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Development",
   "proofs": [
     {
       "type": "conversation_extraction",

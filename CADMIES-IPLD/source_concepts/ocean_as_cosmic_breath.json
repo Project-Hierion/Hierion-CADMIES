@@ -4,8 +4,8 @@
   "title": "Ocean As Cosmic Breath",
   "definition": "The idea that the ocean's waves mirror the universe's exhalations, connecting us to a foundational rhythm and cosmological resonance.",
   "type": "Concept",
-  "domain": "Physics, Biology, Philosophy",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Physics, Biology, Philosophy",
   "proofs": [
     {
       "type": "conversation_extraction",

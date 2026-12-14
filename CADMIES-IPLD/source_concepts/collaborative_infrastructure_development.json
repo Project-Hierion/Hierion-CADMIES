@@ -4,8 +4,8 @@
   "title": "Collaborative Infrastructure Development",
   "definition": "The process of building and maintaining shared infrastructure for a project or community, through collaboration and community-driven decisions.",
   "type": "Concept",
-  "domain": "Community Development",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Community Development",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Decentralized Commons",
   "definition": "A shared resource, governed and managed by the community, that enables a resilient, interoperable, and people-governed decentralized web.",
   "type": "Concept",
-  "domain": "Social and Political Theory",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Social and Political Theory",
   "proofs": [
     {
       "type": "conversation_extraction",

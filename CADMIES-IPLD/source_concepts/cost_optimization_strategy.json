@@ -4,8 +4,8 @@
   "title": "Cost Optimization Strategy",
   "definition": "A high-level strategy that balances short-term costs against long-term investment in resources and infrastructure.",
   "type": "Concept",
-  "domain": "Business",
-  "subdomain": "",
+  "domain": "Economics",
+  "subdomain": "Business",
   "proofs": [
     {
       "type": "conversation_extraction",

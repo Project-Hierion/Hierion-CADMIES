@@ -4,8 +4,8 @@
   "title": "Consciousness Patterns And Gravitational Attractors",
   "definition": "The idea that consciousness patterns are influenced by biological attractors, such as parents, and can be compared to particles in a quantum field.",
   "type": "Concept",
-  "domain": "Psychology and Philosophy",
-  "subdomain": "",
+  "domain": "Psychology",
+  "subdomain": "Psychology and Philosophy",
   "proofs": [
     {
       "type": "conversation_extraction",

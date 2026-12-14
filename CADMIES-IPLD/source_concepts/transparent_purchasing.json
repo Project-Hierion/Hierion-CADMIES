@@ -4,8 +4,8 @@
   "title": "Transparent Purchasing",
   "definition": "A concept that emphasizes transparency and clarity in the purchasing process, revealing potential risks and unavailability of additional services.",
   "type": "Concept",
-  "domain": "Business",
-  "subdomain": "",
+  "domain": "Economics",
+  "subdomain": "Business",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Documentation System Philosophy",
   "definition": "A philosophical approach that emphasizes the importance of consistent, standardized documentation structure, quality assurance, and seamless conversion methods across various formats.",
   "type": "Concept",
-  "domain": "Information Science",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Information Science",
   "proofs": [
     {
       "type": "conversation_extraction",

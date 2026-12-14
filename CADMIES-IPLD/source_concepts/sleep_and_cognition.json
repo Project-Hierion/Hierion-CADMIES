@@ -4,8 +4,8 @@
   "title": "Sleep And Cognition",
   "definition": "The naturally recurring state of reduced consciousness and sensory activity essential for health, particularly in relation to cognition, emotional regulation, immune function, and memory consolidation.",
   "type": "Concept",
-  "domain": "Biology, Neuroscience",
-  "subdomain": "",
+  "domain": "Biology",
+  "subdomain": "Biology, Neuroscience",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Art As Windows Into Minds",
   "definition": "The idea that art serves as a reflection of the artist's mind, offering a unique perspective or vision.",
   "type": "Concept",
-  "domain": "Aesthetics",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Aesthetics",
   "proofs": [
     {
       "type": "conversation_extraction",

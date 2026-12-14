@@ -4,8 +4,8 @@
   "title": "Data Hygiene In Ai Projects",
   "definition": "The practice of ensuring data cleanliness and consistency in AI projects, from normalizing human_ids to fixing problems at the root, to maintain reliable pipelines.",
   "type": "Concept",
-  "domain": "AI and Data Science",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "AI and Data Science",
   "proofs": [
     {
       "type": "conversation_extraction",

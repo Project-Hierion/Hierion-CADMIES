@@ -4,8 +4,8 @@
   "title": "Documentation Lifecycle",
   "definition": "The process of creating, editing, managing, and version-controlling technical documentation, from initial text entry to professional PDF output.",
   "type": "Concept",
-  "domain": "Documentation",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Documentation",
   "proofs": [
     {
       "type": "conversation_extraction",

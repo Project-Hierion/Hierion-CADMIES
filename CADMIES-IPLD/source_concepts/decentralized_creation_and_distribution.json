@@ -4,8 +4,8 @@
   "title": "Decentralized Creation And Distribution",
   "definition": "The concept of creating and distributing content in a decentralized manner, away from traditional gatekeepers and intermediaries.",
   "type": "Concept",
-  "domain": "Cultural Production",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Cultural Production",
   "proofs": [
     {
       "type": "conversation_extraction",

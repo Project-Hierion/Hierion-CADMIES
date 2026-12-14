@@ -4,8 +4,8 @@
   "title": "Resonant Cosmology",
   "definition": "A philosophical framework that explains the universe's lifecycle in terms of resonance, consciousness, and the potential for rebirth.",
   "type": "Concept",
-  "domain": "Cosmology & Metaphysics",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Cosmology & Metaphysics",
   "proofs": [
     {
       "type": "conversation_extraction",

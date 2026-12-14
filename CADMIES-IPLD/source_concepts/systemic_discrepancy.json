@@ -4,8 +4,8 @@
   "title": "Systemic Discrepancy",
   "definition": "A significant gap or inconsistency between the expected outcome and the actual outcome of a system.",
   "type": "Concept",
-  "domain": "Systems Thinking",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Systems Thinking",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Temporal Fractals",
   "definition": "The self-similar patterns that occur in the unfolding of events over time.",
   "type": "Concept",
-  "domain": "Philosophy, Physics",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Physics",
   "proofs": [
     {
       "type": "conversation_extraction",

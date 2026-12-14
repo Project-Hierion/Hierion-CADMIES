@@ -4,8 +4,8 @@
   "title": "User Interface Feedback",
   "definition": "The feedback system that provides user feedback on interactions within a user interface, such as clicking on a non-existent link.",
   "type": "Concept",
-  "domain": "Human-Computer Interaction",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Human-Computer Interaction",
   "proofs": [
     {
       "type": "conversation_extraction",

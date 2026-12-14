@@ -4,8 +4,8 @@
   "title": "Cartographic Resonance",
   "definition": "A phenomenon experienced by Elian, where his femur hums in response to a significant discovery or location, representing a deep-seated connection to the field of cartography.",
   "type": "Concept",
-  "domain": "Cartography",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Cartography",
   "proofs": [
     {
       "type": "conversation_extraction",

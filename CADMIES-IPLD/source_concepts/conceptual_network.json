@@ -4,8 +4,8 @@
   "title": "Conceptual Network",
   "definition": "A graph-based representation of concepts and their relationships within a domain.",
   "type": "Concept",
-  "domain": "Knowledge Representation",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Knowledge Representation",
   "proofs": [
     {
       "type": "conversation_extraction",

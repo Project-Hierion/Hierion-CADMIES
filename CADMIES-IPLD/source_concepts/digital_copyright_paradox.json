@@ -4,8 +4,8 @@
   "title": "Digital Copyright Paradox",
   "definition": "The contradiction between the physical and digital worlds in the context of copyright law and its application to media distribution and consumption.",
   "type": "Concept",
-  "domain": "Law and Ethics",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Law and Ethics",
   "proofs": [
     {
       "type": "conversation_extraction",

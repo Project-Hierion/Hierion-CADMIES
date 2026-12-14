@@ -4,8 +4,8 @@
   "title": "Dataset Curation",
   "definition": "The process of collecting, organizing, and maintaining a collection of data for a specific purpose or use.",
   "type": "Concept",
-  "domain": "Data Science",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Data Science",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Dynamic Relationship Generation",
   "definition": "The process of generating new relationships between concepts in a knowledge system based on computational power and model training.",
   "type": "Concept",
-  "domain": "Knowledge Systems",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Knowledge Systems",
   "proofs": [
     {
       "type": "conversation_extraction",

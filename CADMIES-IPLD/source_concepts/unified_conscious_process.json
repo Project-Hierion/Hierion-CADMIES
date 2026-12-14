@@ -4,8 +4,8 @@
   "title": "Unified Conscious Process",
   "definition": "The concept that reality is a single, interconnected, and conscious process, where each part is intrinsically linked to every other part.",
   "type": "Concept",
-  "domain": "Philosophy and Mysticism",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy and Mysticism",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Awareness As Unity",
   "definition": "The realization that one's true nature is an expression of the cosmos, beyond the illusion of a separate self.",
   "type": "Concept",
-  "domain": "Philosophy, Spirituality",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Spirituality",
   "proofs": [
     {
       "type": "conversation_extraction",

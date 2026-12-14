@@ -4,8 +4,8 @@
   "title": "Baseline Checkpoint",
   "definition": "The initial model trained on a specific dataset, serving as a reference point for further improvements or expansions.",
   "type": "Concept",
-  "domain": "AI Development",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "AI Development",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Art As A Window Into Different Mindsets",
   "definition": "The idea that art serves as a window into the unique mindset or worldview of its creator.",
   "type": "Concept",
-  "domain": "Art and Aesthetics",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Art and Aesthetics",
   "proofs": [
     {
       "type": "conversation_extraction",

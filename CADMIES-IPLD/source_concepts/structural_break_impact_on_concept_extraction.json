@@ -4,8 +4,8 @@
   "title": "Structural Break Impact On Concept Extraction",
   "definition": "The influence of structural breaks within a text on the number and quality of concepts extracted by an LLM.",
   "type": "Concept",
-  "domain": "Language Modeling",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Language Modeling",
   "proofs": [
     {
       "type": "conversation_extraction",

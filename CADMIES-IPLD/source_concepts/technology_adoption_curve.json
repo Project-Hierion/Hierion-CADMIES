@@ -4,8 +4,8 @@
   "title": "Technology Adoption Curve",
   "definition": "The pattern of adoption of new technologies over time, encompassing the rise of the technology, its growth and maturation, and its eventual broad acceptance.",
   "type": "Concept",
-  "domain": "Technology & Economics",
-  "subdomain": "",
+  "domain": "Economics",
+  "subdomain": "Technology & Economics",
   "proofs": [
     {
       "type": "conversation_extraction",

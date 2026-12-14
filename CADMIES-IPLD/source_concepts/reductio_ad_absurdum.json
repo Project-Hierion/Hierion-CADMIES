@@ -4,8 +4,8 @@
   "title": "Reductio Ad Absurdum",
   "definition": "A form of logical argument where an assumption is contradicted by following its implications to an absurd conclusion. It is used to demonstrate that the assumption is false.",
   "type": "Concept",
-  "domain": "Logic",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Logic",
   "proofs": [
     {
       "type": "conversation_extraction",

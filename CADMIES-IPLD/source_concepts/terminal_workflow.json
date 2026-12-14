@@ -4,8 +4,8 @@
   "title": "Terminal Workflow",
   "definition": "The sequence of terminal commands used for specific tasks, such as automated CID minting and GitHub updates in the context of the CADMIES project.",
   "type": "Concept",
-  "domain": "System Administration",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "System Administration",
   "proofs": [
     {
       "type": "conversation_extraction",

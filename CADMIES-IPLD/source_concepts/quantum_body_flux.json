@@ -4,8 +4,8 @@
   "title": "Quantum Body Flux",
   "definition": "The intrinsic unpredictability and fluidity of the human body, stemming from quantum mechanical processes at its fundamental level.",
   "type": "Concept",
-  "domain": "Philosophy, Quantum Physics, Biology",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Quantum Physics, Biology",
   "proofs": [
     {
       "type": "conversation_extraction",

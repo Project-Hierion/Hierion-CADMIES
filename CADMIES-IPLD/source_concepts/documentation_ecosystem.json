@@ -4,8 +4,8 @@
   "title": "Documentation Ecosystem",
   "definition": "A comprehensive system that encompasses the creation, maintenance, and utilization of documentation, including metrics, analytics, AI-enhanced features, and a governance framework.",
   "type": "Concept",
-  "domain": "Documentation",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Documentation",
   "proofs": [
     {
       "type": "conversation_extraction",

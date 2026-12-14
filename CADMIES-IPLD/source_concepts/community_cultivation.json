@@ -4,8 +4,8 @@
   "title": "Community Cultivation",
   "definition": "The process of recognizing, appreciating, and nurturing contributions to a community, with the goal of building culture and encouraging further involvement.",
   "type": "Concept",
-  "domain": "Community Management",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Community Management",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Relationship As Fundamental",
   "definition": "The idea that relationships and connections between entities are fundamental to the existence and evolution of complex systems.",
   "type": "Concept",
-  "domain": "Philosophy of Biology",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy of Biology",
   "proofs": [
     {
       "type": "conversation_extraction",

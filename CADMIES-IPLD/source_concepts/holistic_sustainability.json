@@ -4,8 +4,8 @@
   "title": "Holistic Sustainability",
   "definition": "A multi-dimensional approach to sustainability that encompasses financial, community, and ethical factors to ensure long-term success and integrity.",
   "type": "Concept",
-  "domain": "Organizational Strategy",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Organizational Strategy",
   "proofs": [
     {
       "type": "conversation_extraction",

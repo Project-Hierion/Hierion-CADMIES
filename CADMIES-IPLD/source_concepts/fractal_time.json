@@ -4,8 +4,8 @@
   "title": "Fractal Time",
   "definition": "The idea that certain societal patterns and processes may repeat self-similarly across different time scales.",
   "type": "Concept",
-  "domain": "Sociology, History, Philosophy",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Sociology, History, Philosophy",
   "proofs": [
     {
       "type": "conversation_extraction",

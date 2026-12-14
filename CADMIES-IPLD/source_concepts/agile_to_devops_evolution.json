@@ -4,8 +4,8 @@
   "title": "Agile To Devops Evolution",
   "definition": "The transformation of Agile methodologies into DevOps practices, focusing on streamlining development and operations to increase efficiency and value delivery.",
   "type": "Concept",
-  "domain": "IT and Software Development",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "IT and Software Development",
   "proofs": [
     {
       "type": "conversation_extraction",

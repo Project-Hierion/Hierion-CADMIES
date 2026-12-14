@@ -4,8 +4,8 @@
   "title": "Lora Training",
   "definition": "A method for improving the efficiency and performance of large language models during fine-tuning by adding layers of Lightweight Attention (LoRA) to the model.",
   "type": "Concept",
-  "domain": "Machine Learning",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Machine Learning",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Temporal Organization",
   "definition": "The way information is structured and presented based on time, with newer information appearing before older information.",
   "type": "Concept",
-  "domain": "Data Management",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Data Management",
   "proofs": [
     {
       "type": "conversation_extraction",

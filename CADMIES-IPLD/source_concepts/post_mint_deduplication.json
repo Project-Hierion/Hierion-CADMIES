@@ -4,8 +4,8 @@
   "title": "Post Mint Deduplication",
   "definition": "The process of eliminating duplicate concepts from a list of concepts, typically after they have been minted but before they are saved.",
   "type": "Concept",
-  "domain": "Software Development",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Development",
   "proofs": [
     {
       "type": "conversation_extraction",

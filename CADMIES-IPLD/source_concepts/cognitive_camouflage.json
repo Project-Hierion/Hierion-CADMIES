@@ -4,8 +4,8 @@
   "title": "Cognitive Camouflage",
   "definition": "The ability to manipulate one's appearance or behavior to blend in with the environment or expectations of others.",
   "type": "Concept",
-  "domain": "Psychology & Mythology",
-  "subdomain": "",
+  "domain": "Psychology",
+  "subdomain": "Psychology & Mythology",
   "proofs": [
     {
       "type": "conversation_extraction",

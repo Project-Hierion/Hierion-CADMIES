@@ -4,8 +4,8 @@
   "title": "Conversational Ipld",
   "definition": "A method for structuring and managing conversations as linked data using the InterPlanetary Linked Data (IPLD) format and Content-Addressable Data and Metadata in Encoded Structures (CADMIES) architecture.",
   "type": "Concept",
-  "domain": "Computer_Science",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Computer_Science",
   "proofs": [
     {
       "type": "conversation_extraction",

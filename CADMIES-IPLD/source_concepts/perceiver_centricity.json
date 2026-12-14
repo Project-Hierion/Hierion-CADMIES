@@ -4,8 +4,8 @@
   "title": "Perceiver Centricity",
   "definition": "The idea that perception and consciousness are central to understanding art, rather than physical realism or optical space.",
   "type": "Concept",
-  "domain": "Art Philosophy",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Art Philosophy",
   "proofs": [
     {
       "type": "conversation_extraction",

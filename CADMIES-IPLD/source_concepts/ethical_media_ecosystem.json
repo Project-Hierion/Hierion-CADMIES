@@ -4,8 +4,8 @@
   "title": "Ethical Media Ecosystem",
   "definition": "A new media ecosystem that values ownership, locality, and the human experience over corporate control and digital scarcity.",
   "type": "Concept",
-  "domain": "Sociology and Media Studies",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Sociology and Media Studies",
   "proofs": [
     {
       "type": "conversation_extraction",

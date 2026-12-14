@@ -4,8 +4,8 @@
   "title": "Legal Collapse Strategy",
   "definition": "A legal strategy that leverages a system's own contradictions to force a collapse of the entire edifice.",
   "type": "Concept",
-  "domain": "Law",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Law",
   "proofs": [
     {
       "type": "conversation_extraction",

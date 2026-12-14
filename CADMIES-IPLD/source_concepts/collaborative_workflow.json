@@ -4,8 +4,8 @@
   "title": "Collaborative Workflow",
   "definition": "The process of executing a project through a systematic set of tasks, using multiple tools and platforms, with the goal of efficiency and accuracy.",
   "type": "Concept",
-  "domain": "Software Development",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Development",
   "proofs": [
     {
       "type": "conversation_extraction",

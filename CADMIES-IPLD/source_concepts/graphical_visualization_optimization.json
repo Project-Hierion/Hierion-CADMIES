@@ -4,8 +4,8 @@
   "title": "Graphical Visualization Optimization",
   "definition": "The strategic modification of graphical representations to enhance readability, comprehension, and aesthetic appeal.",
   "type": "Concept",
-  "domain": "Design",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Design",
   "proofs": [
     {
       "type": "conversation_extraction",

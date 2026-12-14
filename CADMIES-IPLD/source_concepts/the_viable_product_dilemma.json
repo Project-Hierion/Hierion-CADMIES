@@ -4,8 +4,8 @@
   "title": "The Viable Product Dilemma",
   "definition": "The challenge of scaling a viable product or service in the market while lacking the mindset and resources of a business person.",
   "type": "Concept",
-  "domain": "Business Strategy",
-  "subdomain": "",
+  "domain": "Economics",
+  "subdomain": "Business Strategy",
   "proofs": [
     {
       "type": "conversation_extraction",

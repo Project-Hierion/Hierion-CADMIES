@@ -4,8 +4,8 @@
   "title": "Knowledge Symbiosis",
   "definition": "The interplay between local knowledge sources (like Willie's library) and a larger knowledge system (the CADMIES mycelium), enabling informed and contextually relevant responses.",
   "type": "Concept",
-  "domain": "Philosophy of Knowledge",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy of Knowledge",
   "proofs": [
     {
       "type": "conversation_extraction",

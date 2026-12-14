@@ -4,8 +4,8 @@
   "title": "Experimental Sandbox Paradigm",
   "definition": "A development strategy that involves creating a safe, isolated environment for experimental work, enabling easy rollback to the previous state, and maintaining a clean commit history.",
   "type": "Concept",
-  "domain": "Software_Engineering",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software_Engineering",
   "proofs": [
     {
       "type": "conversation_extraction",

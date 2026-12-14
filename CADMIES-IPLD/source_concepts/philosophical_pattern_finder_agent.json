@@ -26,7 +26,13 @@
     "superseded_by": null
   },
   "relationships": {
-    "builds_upon": [],
+    "builds_upon": [
+      "bafyreignxp73ooqeiwdgecmvqv7dbmnimm4orgyca7srzdiykm7kleqbja",
+      "bafyreiftvhx64umvh3jq3tjjzxw6vkcgom7nzqnfojdmqtn4v77bafwu7m",
+      "bafyreigcii5de4qhwnn25i62gxa245s5fwn5nbrzz3in346ut5kem4j474",
+      "bafyreihlh4vwiexvuq667arus727jqs7sifuf3vjuyczwmqqcfpcopghsq",
+      "bafyreiht7rhfuixpxqtfelgckhwboi7ytzar4sullw2f73mksbbsn74f4q"
+    ],
     "contradicts": [],
     "related_to": [
       "fractal_resonance_hypothesis"

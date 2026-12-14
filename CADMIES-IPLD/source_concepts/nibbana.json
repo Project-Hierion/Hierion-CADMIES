@@ -4,8 +4,8 @@
   "title": "Nibbana",
   "definition": "The state of liberation from suffering in Buddhism, achieved through the realization of anatta and dependent origination.",
   "type": "Concept",
-  "domain": "Religion",
-  "subdomain": "",
+  "domain": "Spirituality",
+  "subdomain": "Religion",
   "proofs": [
     {
       "type": "conversation_extraction",

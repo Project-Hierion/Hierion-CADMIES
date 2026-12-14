@@ -4,8 +4,8 @@
   "title": "Mindful Consumption And Everyday Dharma",
   "definition": "The philosophy that recognizes the spiritual significance in everyday consumption and encourages mindful engagement with sensory experiences without clinging or rejecting them.",
   "type": "Concept",
-  "domain": "Buddhist Philosophy",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Buddhist Philosophy",
   "proofs": [
     {
       "type": "conversation_extraction",

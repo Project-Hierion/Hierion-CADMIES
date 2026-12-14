@@ -4,8 +4,8 @@
   "title": "Corporate Capture Of Justice",
   "definition": "The systematic process by which the legal system is compromised or manipulated to serve the interests of corporations over justice and the common good.",
   "type": "Concept",
-  "domain": "Law and Politics",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Law and Politics",
   "proofs": [
     {
       "type": "conversation_extraction",

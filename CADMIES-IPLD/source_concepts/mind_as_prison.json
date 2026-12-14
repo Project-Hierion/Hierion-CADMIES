@@ -4,8 +4,8 @@
   "title": "Mind As Prison",
   "definition": "The idea that the mind acts as a prison, trapping us within a narrative of separation and suffering, while the truth lies in a unified field of silence and peace.",
   "type": "Concept",
-  "domain": "Philosophy, Spirituality",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Spirituality",
   "proofs": [
     {
       "type": "conversation_extraction",

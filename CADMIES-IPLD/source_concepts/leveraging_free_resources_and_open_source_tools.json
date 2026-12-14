@@ -4,8 +4,8 @@
   "title": "Leveraging Free Resources And Open Source Tools",
   "definition": "A strategic approach to project management that reduces costs and increases accessibility by leveraging free resources and open-source tools.",
   "type": "Concept",
-  "domain": "Technology",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

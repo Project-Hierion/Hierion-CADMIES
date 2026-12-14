@@ -4,8 +4,8 @@
   "title": "Conversation Knowledge Transformation",
   "definition": "The process of transforming conversation text into permanent philosophical concepts in a knowledge system.",
   "type": "Concept",
-  "domain": "Knowledge Systems, Philosophy, Language Processing",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Knowledge Systems, Philosophy, Language Processing",
   "proofs": [
     {
       "type": "conversation_extraction",

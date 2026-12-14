@@ -4,8 +4,8 @@
   "title": "Synergistic Interaction",
   "definition": "The novel interaction and combination of concepts from different domains to create a more comprehensive understanding.",
   "type": "Concept",
-  "domain": "Interdisciplinary",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Interdisciplinary",
   "proofs": [
     {
       "type": "conversation_extraction",

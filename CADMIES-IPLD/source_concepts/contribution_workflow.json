@@ -4,8 +4,8 @@
   "title": "Contribution Workflow",
   "definition": "The systematic process that enables users to contribute their minted concepts to a public repository, ensuring authenticity and integrity of the content.",
   "type": "Concept",
-  "domain": "Technology",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

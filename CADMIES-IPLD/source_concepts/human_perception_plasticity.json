@@ -4,8 +4,8 @@
   "title": "Human Perception Plasticity",
   "definition": "The ability of the human brain to adapt and change its sensory abilities through training and technology.",
   "type": "Concept",
-  "domain": "Neuroscience, Philosophy",
-  "subdomain": "",
+  "domain": "Neuroscience",
+  "subdomain": "Neuroscience, Philosophy",
   "proofs": [
     {
       "type": "conversation_extraction",

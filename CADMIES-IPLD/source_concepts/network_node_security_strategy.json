@@ -4,8 +4,8 @@
   "title": "Network Node Security Strategy",
   "definition": "The dual-layered defense strategy used in a headless network to maintain health, consisting of Hard Security and Soft Security.",
   "type": "Concept",
-  "domain": "Distributed Systems",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Distributed Systems",
   "proofs": [
     {
       "type": "conversation_extraction",

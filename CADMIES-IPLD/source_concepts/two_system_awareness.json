@@ -4,8 +4,8 @@
   "title": "Two System Awareness",
   "definition": "The ability to effectively work across local and cloud systems, understanding their differences and utilizing them appropriately.",
   "type": "Concept",
-  "domain": "Computing",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Computing",
   "proofs": [
     {
       "type": "conversation_extraction",

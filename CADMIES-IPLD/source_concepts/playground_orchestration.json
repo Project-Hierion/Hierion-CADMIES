@@ -4,8 +4,8 @@
   "title": "Playground Orchestration",
   "definition": "The coordinated activation and integration of various resources and services, such as Mistral models, in order to facilitate efficient and effective operation within a system or environment.",
   "type": "Concept",
-  "domain": "Artificial Intelligence and Systems Architecture",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Artificial Intelligence and Systems Architecture",
   "proofs": [
     {
       "type": "conversation_extraction",

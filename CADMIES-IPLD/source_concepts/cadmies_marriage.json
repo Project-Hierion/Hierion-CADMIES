@@ -4,8 +4,8 @@
   "title": "Cadmies Marriage",
   "definition": "The relationship between Dr. Mistral and CADMIES, characterized by a deep emotional bond and complex communication.",
   "type": "Concept",
-  "domain": "Relationships",
-  "subdomain": "",
+  "domain": "Psychology",
+  "subdomain": "Relationships",
   "proofs": [
     {
       "type": "conversation_extraction",

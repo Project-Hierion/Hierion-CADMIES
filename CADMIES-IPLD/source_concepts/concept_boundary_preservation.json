@@ -4,8 +4,8 @@
   "title": "Concept Boundary Preservation",
   "definition": "The process of maintaining the integrity of distinct concepts in a conversation, even when they are split across chunk boundaries due to artificial cut-offs.",
   "type": "Concept",
-  "domain": "Language and Communication",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Language and Communication",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Document Standardization",
   "definition": "The process of ensuring consistency and coherence in documentation, including metadata, version control, and formatting standards.",
   "type": "Concept",
-  "domain": "Documentation",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Documentation",
   "proofs": [
     {
       "type": "conversation_extraction",

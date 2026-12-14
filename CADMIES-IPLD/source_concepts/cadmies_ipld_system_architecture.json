@@ -4,8 +4,8 @@
   "title": "Cadmies Ipld System Architecture",
   "definition": "A comprehensive system architecture for the CADMIES knowledge system, consisting of a store, tools, and a knowledge base, functioning independently in an air-gapped environment.",
   "type": "Concept",
-  "domain": "Systems Theory",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Systems Theory",
   "proofs": [
     {
       "type": "conversation_extraction",

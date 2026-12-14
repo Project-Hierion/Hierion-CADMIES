@@ -4,8 +4,8 @@
   "title": "Single Use Reservations",
   "definition": "A concept that refers to reservations or bookings that are designed for single-day use, rather than multi-day use.",
   "type": "Concept",
-  "domain": "Hospitality and Business",
-  "subdomain": "",
+  "domain": "Economics",
+  "subdomain": "Hospitality and Business",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Community Engagement Strategy",
   "definition": "A strategy designed to foster a sense of community, encourage participation, and leverage the unique skills and insights of individual contributors to enhance the overall project.",
   "type": "Concept",
-  "domain": "Social Psychology",
-  "subdomain": "",
+  "domain": "Psychology",
+  "subdomain": "Social Psychology",
   "proofs": [
     {
       "type": "conversation_extraction",

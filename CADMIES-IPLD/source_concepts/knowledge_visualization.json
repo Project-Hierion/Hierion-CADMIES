@@ -4,8 +4,8 @@
   "title": "Knowledge Visualization",
   "definition": "A graphical representation of the connections and relationships between concepts in a knowledge system, used for understanding and exploring the structure of that system.",
   "type": "Concept",
-  "domain": "User Interfaces & Visualization",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "User Interfaces & Visualization",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Gguf Export",
   "definition": "The process of converting a fine-tuned large language model into a compact format (GGUF) for efficient deployment and local use.",
   "type": "Concept",
-  "domain": "Machine Learning",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Machine Learning",
   "proofs": [
     {
       "type": "conversation_extraction",

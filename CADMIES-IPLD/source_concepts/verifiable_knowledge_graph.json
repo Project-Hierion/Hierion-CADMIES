@@ -4,8 +4,8 @@
   "title": "Verifiable Knowledge Graph",
   "definition": "A knowledge graph where concepts are immutable, linked, verifiable, queryable, and reason-able, enabling the creation of a trusted, evolving knowledge ecosystem.",
   "type": "Concept",
-  "domain": "Knowledge Representation",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Knowledge Representation",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Backup Management Strategies",
   "definition": "Various techniques and approaches used to manage and schedule backups.",
   "type": "Concept",
-  "domain": "Information Technology",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Information Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

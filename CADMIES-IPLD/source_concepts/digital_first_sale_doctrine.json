@@ -4,8 +4,8 @@
   "title": "Digital First Sale Doctrine",
   "definition": "The principle in copyright law that the purchaser of a copyrighted work owns the original copy of that work, and has the right to make any number of copies of it for personal use without permission.",
   "type": "Concept",
-  "domain": "Law and Technology",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Law and Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

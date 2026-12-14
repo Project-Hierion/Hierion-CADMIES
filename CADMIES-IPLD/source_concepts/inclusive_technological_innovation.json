@@ -4,8 +4,8 @@
   "title": "Inclusive Technological Innovation",
   "definition": "The concept of creating and implementing technological innovations with the intention of maximizing accessibility, privacy, and resilience, particularly in the context of global knowledge sharing.",
   "type": "Concept",
-  "domain": "Technology and Society",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Technology and Society",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Adaptive Training",
   "definition": "The process of fine-tuning a language model using a sequence of steps, including SFT (Scaled Factorized Training) and DPO (Deep Parameter Optimization), to improve its performance on specific tasks or domains.",
   "type": "Concept",
-  "domain": "Machine Learning",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Machine Learning",
   "proofs": [
     {
       "type": "conversation_extraction",

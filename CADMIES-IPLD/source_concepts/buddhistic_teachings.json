@@ -4,8 +4,8 @@
   "title": "Buddhistic Teachings",
   "definition": "The philosophical teachings of Siddhartha Gautama, the Buddha, primarily focusing on the Four Noble Truths and the Eightfold Path.",
   "type": "Concept",
-  "domain": "Religion",
-  "subdomain": "",
+  "domain": "Spirituality",
+  "subdomain": "Religion",
   "proofs": [
     {
       "type": "conversation_extraction",

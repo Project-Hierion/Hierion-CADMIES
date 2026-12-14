@@ -4,8 +4,8 @@
   "title": "Universes Cosmium Bloom",
   "definition": "The beautiful, complex, static structure resulting from the primordial processes of the universe, signifying its unique, enduring material.",
   "type": "Concept",
-  "domain": "Astronomy",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Astronomy",
   "proofs": [
     {
       "type": "conversation_extraction",

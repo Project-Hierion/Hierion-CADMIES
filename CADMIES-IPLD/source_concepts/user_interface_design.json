@@ -4,8 +4,8 @@
   "title": "User Interface Design",
   "definition": "The concept of designing user interfaces that provide a visually appealing and intuitive experience for users.",
   "type": "Concept",
-  "domain": "Human-Computer Interaction",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Human-Computer Interaction",
   "proofs": [
     {
       "type": "conversation_extraction",

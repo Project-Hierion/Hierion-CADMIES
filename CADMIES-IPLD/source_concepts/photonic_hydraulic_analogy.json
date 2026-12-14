@@ -4,8 +4,8 @@
   "title": "Photonic Hydraulic Analogy",
   "definition": "The concept of establishing an analogy between hydraulic control valves and their photonic counterparts in fiber optics.",
   "type": "Concept",
-  "domain": "Physics, Optics, Mechanical Engineering",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Physics, Optics, Mechanical Engineering",
   "proofs": [
     {
       "type": "conversation_extraction",

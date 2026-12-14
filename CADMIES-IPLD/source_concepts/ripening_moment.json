@@ -4,8 +4,8 @@
   "title": "Ripening Moment",
   "definition": "The idea that the night under the Bodhi Tree was the culmination of years of training and practice, rather than the beginning.",
   "type": "Concept",
-  "domain": "Philosophy of Buddhism",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy of Buddhism",
   "proofs": [
     {
       "type": "conversation_extraction",

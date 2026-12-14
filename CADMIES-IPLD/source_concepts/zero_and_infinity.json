@@ -4,8 +4,8 @@
   "title": "Zero And Infinity",
   "definition": "The concepts of zero and infinity, which represent nothing and a direction, respectively, and highlight the potential and the infinite nature of existence.",
   "type": "Concept",
-  "domain": "Mathematics, Philosophy",
-  "subdomain": "",
+  "domain": "Mathematics",
+  "subdomain": "Mathematics, Philosophy",
   "proofs": [
     {
       "type": "conversation_extraction",

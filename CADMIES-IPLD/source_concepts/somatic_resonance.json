@@ -4,8 +4,8 @@
   "title": "Somatic Resonance",
   "definition": "The internal vibrational experience resulting from conscious control and surrender during the vocalization of 'AH...mmmnn'.",
   "type": "Concept",
-  "domain": "Philosophy of Consciousness",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy of Consciousness",
   "proofs": [
     {
       "type": "conversation_extraction",

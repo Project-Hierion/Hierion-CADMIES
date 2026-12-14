@@ -4,8 +4,8 @@
   "title": "Civilizational Self Awareness",
   "definition": "The pursuit of understanding a civilization's true nature, its impact on its environment, and the potential for sustainable growth.",
   "type": "Concept",
-  "domain": "Philosophy, Systems Theory, Ecology",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Systems Theory, Ecology",
   "proofs": [
     {
       "type": "conversation_extraction",

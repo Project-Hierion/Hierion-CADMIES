@@ -4,8 +4,8 @@
   "title": "Fixed Training Script",
   "definition": "A script that trains an adapter for a language model, with specific considerations and fixes applied.",
   "type": "Concept",
-  "domain": "Machine Learning",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Machine Learning",
   "proofs": [
     {
       "type": "conversation_extraction",

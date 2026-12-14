@@ -4,8 +4,8 @@
   "title": "Historical Context",
   "definition": "The timeline of a concept's discovery and evolution, including key events and milestones.",
   "type": "Concept",
-  "domain": "History of Science",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "History of Science",
   "proofs": [
     {
       "type": "conversation_extraction",

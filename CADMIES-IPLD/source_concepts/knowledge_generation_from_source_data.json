@@ -4,8 +4,8 @@
   "title": "Knowledge Generation From Source Data",
   "definition": "The approach of automatically generating documentation from source data rather than manually maintaining it.",
   "type": "Concept",
-  "domain": "Software Development",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Development",
   "proofs": [
     {
       "type": "conversation_extraction",

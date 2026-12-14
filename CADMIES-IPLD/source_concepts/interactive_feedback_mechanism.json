@@ -4,8 +4,8 @@
   "title": "Interactive Feedback Mechanism",
   "definition": "A system that provides real-time feedback to the user based on their interactions or actions.",
   "type": "Concept",
-  "domain": "Software Engineering",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Engineering",
   "proofs": [
     {
       "type": "conversation_extraction",

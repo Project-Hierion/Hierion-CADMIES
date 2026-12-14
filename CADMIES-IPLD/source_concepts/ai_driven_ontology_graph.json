@@ -4,8 +4,8 @@
   "title": "Ai Driven Ontology Graph",
   "definition": "An AI-powered system that dynamically builds and maintains a universal translator for scientific concepts across disciplines.",
   "type": "Concept",
-  "domain": "AI and Science",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "AI and Science",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Fractal Cosmology",
   "definition": "The idea that fractals, self-similar patterns recurring at different scales, are the fundamental building blocks of the universe and its phenomena.",
   "type": "Concept",
-  "domain": "Physics, Mathematics, Philosophy",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Physics, Mathematics, Philosophy",
   "proofs": [
     {
       "type": "conversation_extraction",

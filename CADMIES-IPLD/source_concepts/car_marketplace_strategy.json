@@ -4,8 +4,8 @@
   "title": "Car Marketplace Strategy",
   "definition": "Strategies to build and monetize a car rental marketplace, focusing on selecting the right business model and vehicle requirements.",
   "type": "Concept",
-  "domain": "Business",
-  "subdomain": "",
+  "domain": "Economics",
+  "subdomain": "Business",
   "proofs": [
     {
       "type": "conversation_extraction",

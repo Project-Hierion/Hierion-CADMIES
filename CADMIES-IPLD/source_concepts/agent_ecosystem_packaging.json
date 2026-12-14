@@ -4,8 +4,8 @@
   "title": "Agent Ecosystem Packaging",
   "definition": "The concept of packaging complete agent networks (runtime, agents, and configuration) as single, portable CAR files for distribution.",
   "type": "Concept",
-  "domain": "Software Engineering",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Engineering",
   "proofs": [
     {
       "type": "conversation_extraction",

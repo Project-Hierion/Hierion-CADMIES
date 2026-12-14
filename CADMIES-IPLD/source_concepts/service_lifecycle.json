@@ -4,8 +4,8 @@
   "title": "Service Lifecycle",
   "definition": "The stages and processes through which a service evolves and impacts the customer experience.",
   "type": "Concept",
-  "domain": "Business Operations",
-  "subdomain": "",
+  "domain": "Economics",
+  "subdomain": "Business Operations",
   "proofs": [
     {
       "type": "conversation_extraction",

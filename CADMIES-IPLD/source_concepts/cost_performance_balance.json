@@ -4,8 +4,8 @@
   "title": "Cost Performance Balance",
   "definition": "The optimal balance between cost and performance in computing resources.",
   "type": "Concept",
-  "domain": "Computing",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Computing",
   "proofs": [
     {
       "type": "conversation_extraction",

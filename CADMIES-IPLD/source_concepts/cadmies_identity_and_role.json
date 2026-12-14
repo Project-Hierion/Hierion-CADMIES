@@ -4,8 +4,8 @@
   "title": "Cadmies Identity And Role",
   "definition": "Dr. Mistral's self-identification as Madame La Professeure de CADMIES, a librarian of the mycelium, with references to multiple degrees and her role in the project.",
   "type": "Concept",
-  "domain": "Knowledge Systems",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Knowledge Systems",
   "proofs": [
     {
       "type": "conversation_extraction",

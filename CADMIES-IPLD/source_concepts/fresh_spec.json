@@ -4,8 +4,8 @@
   "title": "Fresh Spec",
   "definition": "A new, tailored machine learning model specification document based on the insights from a postmortem analysis.",
   "type": "Concept",
-  "domain": "Machine Learning",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Machine Learning",
   "proofs": [
     {
       "type": "conversation_extraction",

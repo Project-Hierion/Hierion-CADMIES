@@ -4,8 +4,8 @@
   "title": "Energy Of Remembrance",
   "definition": "The concept that the energy of a person's thoughts and memory creates a quantum entanglement, maintaining a connection with the living.",
   "type": "Concept",
-  "domain": "Philosophy and Physics",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy and Physics",
   "proofs": [
     {
       "type": "conversation_extraction",

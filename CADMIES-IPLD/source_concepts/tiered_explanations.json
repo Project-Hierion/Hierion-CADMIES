@@ -4,8 +4,8 @@
   "title": "Tiered Explanations",
   "definition": "A concept representation that includes three explanations at increasing levels of difficulty: beginner, intermediate, and expert.",
   "type": "Concept",
-  "domain": "Knowledge Representation",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Knowledge Representation",
   "proofs": [
     {
       "type": "conversation_extraction",

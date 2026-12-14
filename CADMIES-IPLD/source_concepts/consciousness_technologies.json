@@ -4,8 +4,8 @@
   "title": "Consciousness Technologies",
   "definition": "Consciousness technologies are substances or practices that alter perception, cognition, and consciousness to promote healing, self-discovery, and spiritual exploration.",
   "type": "Concept",
-  "domain": "Philosophy, Anthropology, Psychology, Science",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Anthropology, Psychology, Science",
   "proofs": [
     {
       "type": "conversation_extraction",

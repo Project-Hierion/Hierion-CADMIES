@@ -4,8 +4,8 @@
   "title": "Neuroplastic Awakening",
   "definition": "The process by which sustained mental training can physically rewire the brain and lead to a state of awakened consciousness, characterized by a shift in perception from a self-centric view to an impersonal one.",
   "type": "Concept",
-  "domain": "Neuroscience, Philosophy",
-  "subdomain": "",
+  "domain": "Neuroscience",
+  "subdomain": "Neuroscience, Philosophy",
   "proofs": [
     {
       "type": "conversation_extraction",

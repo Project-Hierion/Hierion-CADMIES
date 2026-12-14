@@ -4,8 +4,8 @@
   "title": "Mystical Art Experience",
   "definition": "The idea that looking at art can lead to a spiritual or transformative experience.",
   "type": "Concept",
-  "domain": "Art Philosophy",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Art Philosophy",
   "proofs": [
     {
       "type": "conversation_extraction",

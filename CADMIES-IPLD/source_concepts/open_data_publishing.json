@@ -4,8 +4,8 @@
   "title": "Open Data Publishing",
   "definition": "The process of making data freely available to anyone to use, reuse, and redistribute, without legal, technological, or social restrictions.",
   "type": "Concept",
-  "domain": "Data Science",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Data Science",
   "proofs": [
     {
       "type": "conversation_extraction",

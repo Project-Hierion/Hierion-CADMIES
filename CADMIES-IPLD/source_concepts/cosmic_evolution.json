@@ -4,8 +4,8 @@
   "title": "Cosmic Evolution",
   "definition": "A philosophical exploration of the potential trajectory of Earth's evolution from a biological substrate to a self-aware, conscious planetary neural network.",
   "type": "Concept",
-  "domain": "Philosophy of Technology and Evolution",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy of Technology and Evolution",
   "proofs": [
     {
       "type": "conversation_extraction",

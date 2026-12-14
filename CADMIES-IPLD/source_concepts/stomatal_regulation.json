@@ -4,8 +4,8 @@
   "title": "Stomatal Regulation",
   "definition": "The control mechanism of stomata in plants, regulating gas exchange through opening and closing in response to light, carbon dioxide concentration, and water availability.",
   "type": "Concept",
-  "domain": "Plant Physiology",
-  "subdomain": "",
+  "domain": "Biology",
+  "subdomain": "Plant Physiology",
   "proofs": [
     {
       "type": "conversation_extraction",

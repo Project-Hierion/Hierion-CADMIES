@@ -4,8 +4,8 @@
   "title": "Foolproof Synchronicity",
   "definition": "A system design that ensures zero loss of work, regardless of unanticipated user errors or oversights.",
   "type": "Concept",
-  "domain": "System Design",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "System Design",
   "proofs": [
     {
       "type": "conversation_extraction",

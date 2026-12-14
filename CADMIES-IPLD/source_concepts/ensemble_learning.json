@@ -4,8 +4,8 @@
   "title": "Ensemble Learning",
   "definition": "A machine learning approach that combines multiple models to improve performance and robustness.",
   "type": "Concept",
-  "domain": "Machine Learning",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Machine Learning",
   "proofs": [
     {
       "type": "conversation_extraction",

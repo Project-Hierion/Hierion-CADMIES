@@ -4,8 +4,8 @@
   "title": "Humor As Vehicle For Profound Truth",
   "definition": "The use of humor as a means to deliver profound and transformative insights, bypassing the defenses of the ego and the cynical modern mind.",
   "type": "Concept",
-  "domain": "Philosophy, Media, Education",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Media, Education",
   "proofs": [
     {
       "type": "conversation_extraction",

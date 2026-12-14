@@ -4,8 +4,8 @@
   "title": "Harvester Pipeline Architecture",
   "definition": "The design and structure of the CADMIES Conversation Harvester pipeline that transforms raw conversations into structured, validated, and minted concepts.",
   "type": "Concept",
-  "domain": "Artificial Intelligence, Software Engineering",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Artificial Intelligence, Software Engineering",
   "proofs": [
     {
       "type": "conversation_extraction",

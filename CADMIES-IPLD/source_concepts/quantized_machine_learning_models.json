@@ -4,8 +4,8 @@
   "title": "Quantized Machine Learning Models",
   "definition": "Machine learning models that have been compressed for efficient deployment on resource-limited devices while maintaining acceptable performance.",
   "type": "Concept",
-  "domain": "Machine Learning",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Machine Learning",
   "proofs": [
     {
       "type": "conversation_extraction",

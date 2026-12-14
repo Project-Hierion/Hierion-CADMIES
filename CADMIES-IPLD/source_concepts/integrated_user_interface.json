@@ -4,8 +4,8 @@
   "title": "Integrated User Interface",
   "definition": "A user interface that seamlessly integrates various functionalities into a cohesive and intuitive whole.",
   "type": "Concept",
-  "domain": "User Experience Design",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "User Experience Design",
   "proofs": [
     {
       "type": "conversation_extraction",

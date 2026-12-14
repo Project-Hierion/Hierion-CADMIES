@@ -4,8 +4,8 @@
   "title": "Knowledge Graph",
   "definition": "A data structure that captures the relationships between different entities in a domain of knowledge, presented as a graph.",
   "type": "Concept",
-  "domain": "Data Science",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Data Science",
   "proofs": [
     {
       "type": "conversation_extraction",

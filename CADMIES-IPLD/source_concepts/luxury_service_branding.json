@@ -4,8 +4,8 @@
   "title": "Luxury Service Branding",
   "definition": "The strategic use of visual elements, such as fonts, photography, and layout, to create a premium, elegant, and luxurious brand identity for a service.",
   "type": "Concept",
-  "domain": "Design",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Design",
   "proofs": [
     {
       "type": "conversation_extraction",

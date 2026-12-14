@@ -4,8 +4,8 @@
   "title": "Device Optimization",
   "definition": "The process of modifying a device to enhance its performance, security, and user experience by removing unnecessary components and restricting internet access.",
   "type": "Concept",
-  "domain": "Technology",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

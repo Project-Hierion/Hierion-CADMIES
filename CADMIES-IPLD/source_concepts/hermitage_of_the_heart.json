@@ -4,8 +4,8 @@
   "title": "Hermitage Of The Heart",
   "definition": "The cultivation of an inner sanctuary or spiritual refuge, through the practice of mindfulness and unconditioned awareness.",
   "type": "Concept",
-  "domain": "Philosophy, Spirituality",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Spirituality",
   "proofs": [
     {
       "type": "conversation_extraction",

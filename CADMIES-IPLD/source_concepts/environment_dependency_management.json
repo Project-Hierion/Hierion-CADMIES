@@ -4,8 +4,8 @@
   "title": "Environment Dependency Management",
   "definition": "The process of managing the dependencies that a software project relies on to run correctly.",
   "type": "Concept",
-  "domain": "Software Development",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Development",
   "proofs": [
     {
       "type": "conversation_extraction",

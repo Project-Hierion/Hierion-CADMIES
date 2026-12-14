@@ -4,8 +4,8 @@
   "title": "Art As Proposal",
   "definition": "The idea that art is a shared, communicable way of seeing and being, a proposal about how to live. By engaging with art, the viewer is agreeing to the artist's vision.",
   "type": "Concept",
-  "domain": "Aesthetics, Philosophy",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Aesthetics, Philosophy",
   "proofs": [
     {
       "type": "conversation_extraction",

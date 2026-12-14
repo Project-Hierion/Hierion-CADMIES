@@ -4,8 +4,8 @@
   "title": "Revision Documentation",
   "definition": "A systematic approach to documenting revisions or updates to datasets, making it clear what has been changed and when.",
   "type": "Concept",
-  "domain": "Data Management",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Data Management",
   "proofs": [
     {
       "type": "conversation_extraction",

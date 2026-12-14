@@ -4,8 +4,8 @@
   "title": "Decentralized Card Catalog",
   "definition": "A decentralized system for organizing and discovering data similar to a library catalog.",
   "type": "Concept",
-  "domain": "Technology",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Biomimetic Knowledge Graph Architecture",
   "definition": "A knowledge graph architecture that is inspired by biological systems, specifically the mycorrhizal network, to optimize knowledge exploration and exploitation.",
   "type": "Concept",
-  "domain": "Epistemology / Complexity Science",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Epistemology / Complexity Science",
   "proofs": [
     {
       "type": "conversation_extraction",

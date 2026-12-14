@@ -4,8 +4,8 @@
   "title": "Planetary Stress Response",
   "definition": "The global-scale manifestation of a universal principle observable across all scales of complex systems, where a significant perturbation triggers a stress response that prioritizes immediate functionality and survival at the catastrophic long-term cost of systemic simplification, biodiversity loss, and a shift to a new, less habitable state.",
   "type": "Concept",
-  "domain": "Ecology, Systems Theory",
-  "subdomain": "",
+  "domain": "Ecology",
+  "subdomain": "Ecology, Systems Theory",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Modular System Design",
   "definition": "A system design that is divided into separate, independent modules or components that can be developed, tested, and updated individually.",
   "type": "Concept",
-  "domain": "Software Engineering",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Engineering",
   "proofs": [
     {
       "type": "conversation_extraction",

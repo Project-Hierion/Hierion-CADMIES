@@ -4,8 +4,8 @@
   "title": "Sovereign Intelligence Ecosystem",
   "definition": "A system that ensures local, controlled execution, maintaining an unbreakable foundation for the AI ecosystem through isolated containers, system immutability, and application isolation.",
   "type": "Concept",
-  "domain": "System Architecture",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "System Architecture",
   "proofs": [
     {
       "type": "conversation_extraction",

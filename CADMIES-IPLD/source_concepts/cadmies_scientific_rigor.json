@@ -4,8 +4,8 @@
   "title": "Cadmies Scientific Rigor",
   "definition": "A commitment to scientific principles and practices, including documentation, structure, formatting, and testing, to ensure the creation of high-quality, reliable, and scientifically rigorous knowledge.",
   "type": "Concept",
-  "domain": "Scientific Method",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Scientific Method",
   "proofs": [
     {
       "type": "conversation_extraction",

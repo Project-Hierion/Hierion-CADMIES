@@ -4,8 +4,8 @@
   "title": "Amplified Perception",
   "definition": "The concept of enhancing or altering one's perception, particularly through technology, to amplify certain aspects or experiences.",
   "type": "Concept",
-  "domain": "Technology",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

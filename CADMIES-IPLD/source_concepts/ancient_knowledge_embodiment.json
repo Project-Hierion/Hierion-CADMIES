@@ -4,8 +4,8 @@
   "title": "Ancient Knowledge Embodiment",
   "definition": "The concept of a person who embodies and represents ancient knowledge through their being, understanding, and preservation of it.",
   "type": "Concept",
-  "domain": "Philosophy of History",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy of History",
   "proofs": [
     {
       "type": "conversation_extraction",

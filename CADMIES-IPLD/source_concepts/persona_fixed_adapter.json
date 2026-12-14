@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "human_id": "persona-fixed-adapter",
+  "human_id": "persona_fixed_adapter",
   "title": "Persona-Fixed-Adapter",
   "definition": "A fine-tuned version of the Mistral v0.3 model, addressing a repetition issue in the generated text.",
   "type": "Concept",

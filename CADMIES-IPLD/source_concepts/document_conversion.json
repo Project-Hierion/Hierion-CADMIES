@@ -4,8 +4,8 @@
   "title": "Document Conversion",
   "definition": "The process of converting documents between different formats, such as Markdown to PDF or PDF to text.",
   "type": "Concept",
-  "domain": "Information Technology",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Information Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

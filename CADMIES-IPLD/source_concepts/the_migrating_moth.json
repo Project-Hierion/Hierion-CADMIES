@@ -4,8 +4,8 @@
   "title": "The Migrating Moth",
   "definition": "A decommissioned deep-space surveyor that Elian Voss and his crew used to travel to the ice-giant Kepler-1625, following the cosmic hum.",
   "type": "Concept",
-  "domain": "Space Travel & Technology",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Space Travel & Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

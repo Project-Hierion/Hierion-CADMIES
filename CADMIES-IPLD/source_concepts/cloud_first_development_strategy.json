@@ -4,8 +4,8 @@
   "title": "Cloud First Development Strategy",
   "definition": "A development strategy that involves maintaining the primary version of the code on a cloud-based repository and pulling changes to local environments when necessary.",
   "type": "Concept",
-  "domain": "Software Development",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Development",
   "proofs": [
     {
       "type": "conversation_extraction",

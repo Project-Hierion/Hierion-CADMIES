@@ -4,8 +4,8 @@
   "title": "Persistent Interfaces",
   "definition": "The principle of designing user interfaces to persist their state across reconnections or navigations, ensuring a seamless user experience.",
   "type": "Concept",
-  "domain": "User_Experience_Design",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "User_Experience_Design",
   "proofs": [
     {
       "type": "conversation_extraction",

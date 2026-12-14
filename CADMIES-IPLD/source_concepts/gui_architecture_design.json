@@ -4,8 +4,8 @@
   "title": "Gui Architecture Design",
   "definition": "A conceptual framework for designing a graphical user interface (GUI) that involves the selection of appropriate components, structure, and navigation patterns.",
   "type": "Concept",
-  "domain": "Software Engineering",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Engineering",
   "proofs": [
     {
       "type": "conversation_extraction",

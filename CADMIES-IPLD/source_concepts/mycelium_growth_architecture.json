@@ -4,8 +4,8 @@
   "title": "Mycelium Growth Architecture",
   "definition": "The design of a modular, adaptable, and user-centric mycelium growth system that allows for both stable and enhanced experiences.",
   "type": "Concept",
-  "domain": "Software Engineering",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Engineering",
   "proofs": [
     {
       "type": "conversation_extraction",

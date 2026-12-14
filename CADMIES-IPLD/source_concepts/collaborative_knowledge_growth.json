@@ -4,8 +4,8 @@
   "title": "Collaborative Knowledge Growth",
   "definition": "The process of integrating external resources and collaborating with other projects to enhance and expand the overall knowledge system.",
   "type": "Concept",
-  "domain": "Open Source",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Open Source",
   "proofs": [
     {
       "type": "conversation_extraction",

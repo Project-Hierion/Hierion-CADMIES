@@ -4,8 +4,8 @@
   "title": "Decentralized Internet Infrastructure",
   "definition": "A collective of projects and organizations committed to building a decentralized internet infrastructure that is interoperable, secure, and community-governed.",
   "type": "Concept",
-  "domain": "Technology",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Digital Identity Verification",
   "definition": "The process of confirming the authenticity and validity of digital data, such as scientific concepts, using various methods.",
   "type": "Concept",
-  "domain": "Cryptography",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Cryptography",
   "proofs": [
     {
       "type": "conversation_extraction",

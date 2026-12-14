@@ -4,8 +4,8 @@
   "title": "Balance Of Certainty And Uncertainty",
   "definition": "The ongoing struggle between deterministic and probabilistic approaches in various fields, reflecting the inherent uncertainty in many phenomena.",
   "type": "Concept",
-  "domain": "Science and Uncertainty",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Science and Uncertainty",
   "proofs": [
     {
       "type": "conversation_extraction",

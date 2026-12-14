@@ -4,8 +4,8 @@
   "title": "Pending Cid Minting",
   "definition": "The process of minting CIDs for a collection of concepts.",
   "type": "Concept",
-  "domain": "Blockchain Technology",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Blockchain Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

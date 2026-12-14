@@ -4,8 +4,8 @@
   "title": "Knowledge System Health",
   "definition": "The overall quality and completeness of a knowledge system, measured by various factors such as the number of concepts, relationships, and unmapped concepts.",
   "type": "Concept",
-  "domain": "Knowledge Systems",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Knowledge Systems",
   "proofs": [
     {
       "type": "conversation_extraction",

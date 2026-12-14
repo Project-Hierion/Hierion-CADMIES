@@ -4,8 +4,8 @@
   "title": "Backup Tier System",
   "definition": "A data backup system that organizes backups into daily, weekly, and monthly tiers, each serving a unique purpose in data recovery and retention.",
   "type": "Concept",
-  "domain": "Software Engineering",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Engineering",
   "proofs": [
     {
       "type": "conversation_extraction",

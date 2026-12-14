@@ -4,8 +4,8 @@
   "title": "Infrastructure Sustainability Dilemma",
   "definition": "The challenge of maintaining the physical and operational infrastructure for decentralized systems without introducing centralized control points.",
   "type": "Concept",
-  "domain": "Technology",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

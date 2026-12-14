@@ -4,8 +4,8 @@
   "title": "Appropriate Tool Selection",
   "definition": "The concept that the right tool or component should be chosen based on its intended purpose and compatibility.",
   "type": "Concept",
-  "domain": "Mechanics",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Mechanics",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Knowledge Management Strategies",
   "definition": "Various strategies used to organize, retrieve, and utilize knowledge in an educational or research context.",
   "type": "Concept",
-  "domain": "Education",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Education",
   "proofs": [
     {
       "type": "conversation_extraction",

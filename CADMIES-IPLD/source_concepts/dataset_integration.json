@@ -4,8 +4,8 @@
   "title": "Dataset Integration",
   "definition": "The process of combining various datasets for more comprehensive and accurate model training.",
   "type": "Concept",
-  "domain": "Machine Learning",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Machine Learning",
   "proofs": [
     {
       "type": "conversation_extraction",

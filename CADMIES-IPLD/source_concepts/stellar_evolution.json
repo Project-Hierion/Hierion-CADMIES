@@ -4,8 +4,8 @@
   "title": "Stellar Evolution",
   "definition": "The sequence of stages through which a star undergoes significant changes in structure and composition over time, determined by the balance between gravity pulling inward and radiation pressure pushing outward.",
   "type": "Concept",
-  "domain": "Astronomy",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Astronomy",
   "proofs": [
     {
       "type": "conversation_extraction",

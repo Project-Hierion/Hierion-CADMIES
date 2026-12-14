@@ -4,8 +4,8 @@
   "title": "Gpu Acceleration For Knowledge System",
   "definition": "The use of GPU computing to enhance the performance and efficiency of a knowledge system.",
   "type": "Concept",
-  "domain": "Technology",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Technology",
   "proofs": [
     {
       "type": "conversation_extraction",
@@ -23,7 +23,9 @@
     "license": "CC BY-SA 4.0",
     "purpose": "educational",
     "supersedes": null,
-    "superseded_by": null
+    "superseded_by": null,
+    "status": "deprecated",
+    "deprecation_reason": "Ops/logistics debris, not durable knowledge (2026-12-14 curation)"
   },
   "relationships": {
     "builds_upon": [],

@@ -4,8 +4,8 @@
   "title": "Knowledge Vault Structure",
   "definition": "The organized structure of a knowledge vault, containing raw and refined information for various purposes.",
   "type": "Concept",
-  "domain": "Information Management",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Information Management",
   "proofs": [
     {
       "type": "conversation_extraction",

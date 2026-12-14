@@ -4,8 +4,8 @@
   "title": "Document Conversion Workflow",
   "definition": "A comprehensive guide for converting documents between Markdown and PDF formats, with optional conversion to plain text.",
   "type": "Concept",
-  "domain": "Documentation",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Documentation",
   "proofs": [
     {
       "type": "conversation_extraction",

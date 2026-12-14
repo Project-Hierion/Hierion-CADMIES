@@ -4,8 +4,8 @@
   "title": "Backup Optimization",
   "definition": "The concept of maximizing efficiency and effectiveness in the backup process to save time, resources, and minimize data loss.",
   "type": "Concept",
-  "domain": "Systems Administration",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Systems Administration",
   "proofs": [
     {
       "type": "conversation_extraction",

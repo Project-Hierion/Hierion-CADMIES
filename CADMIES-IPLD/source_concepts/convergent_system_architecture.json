@@ -4,8 +4,8 @@
   "title": "Convergent System Architecture",
   "definition": "A design approach that combines different methods or systems to create a cohesive whole that achieves a higher level of effectiveness or efficiency.",
   "type": "Concept",
-  "domain": "System Design",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "System Design",
   "proofs": [
     {
       "type": "conversation_extraction",

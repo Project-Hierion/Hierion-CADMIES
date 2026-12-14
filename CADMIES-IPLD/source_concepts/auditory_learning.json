@@ -4,8 +4,8 @@
   "title": "Auditory Learning",
   "definition": "A method of learning through listening, designed to absorb specialized terminology in a natural and effortless manner.",
   "type": "Concept",
-  "domain": "Education",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Education",
   "proofs": [
     {
       "type": "conversation_extraction",

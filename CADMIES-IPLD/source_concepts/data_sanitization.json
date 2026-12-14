@@ -4,8 +4,8 @@
   "title": "Data Sanitization",
   "definition": "The process of ensuring data is clean, consistent, and secure for sharing or use in a public setting.",
   "type": "Concept",
-  "domain": "Cybersecurity",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Cybersecurity",
   "proofs": [
     {
       "type": "conversation_extraction",

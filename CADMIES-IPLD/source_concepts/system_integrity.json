@@ -4,8 +4,8 @@
   "title": "System Integrity",
   "definition": "The quality and accuracy of the CADMIES knowledge system, as demonstrated by the successful execution of various tests.",
   "type": "Concept",
-  "domain": "Technology",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

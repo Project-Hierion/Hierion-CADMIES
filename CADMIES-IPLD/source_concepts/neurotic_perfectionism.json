@@ -4,8 +4,8 @@
   "title": "Neurotic Perfectionism",
   "definition": "The compulsive drive for perfection, even in the most unexpected creatures.",
   "type": "Concept",
-  "domain": "Behavior",
-  "subdomain": "",
+  "domain": "Psychology",
+  "subdomain": "Behavior",
   "proofs": [
     {
       "type": "conversation_extraction",

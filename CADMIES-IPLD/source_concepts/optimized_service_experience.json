@@ -4,8 +4,8 @@
   "title": "Optimized Service Experience",
   "definition": "The concept of designing services to be highly polished, mobile-focused, user-friendly, and with a clear call-to-action, aimed at providing the best customer experience.",
   "type": "Concept",
-  "domain": "Customer Experience",
-  "subdomain": "",
+  "domain": "Economics",
+  "subdomain": "Customer Experience",
   "proofs": [
     {
       "type": "conversation_extraction",

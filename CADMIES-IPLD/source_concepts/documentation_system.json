@@ -4,8 +4,8 @@
   "title": "Documentation System",
   "definition": "An interactive, scientific-grade documentation system that enables the creation, editing, management, and version control of technical documentation with NASA-level rigor.",
   "type": "Concept",
-  "domain": "Documentation",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Documentation",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Safety Through Isolation",
   "definition": "The strategy of working on a separate branch to prevent accidental breaks or disruptions to the main project.",
   "type": "Concept",
-  "domain": "Software Development",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Development",
   "proofs": [
     {
       "type": "conversation_extraction",

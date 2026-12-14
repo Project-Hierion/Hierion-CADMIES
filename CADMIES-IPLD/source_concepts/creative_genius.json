@@ -4,8 +4,8 @@
   "title": "Creative Genius",
   "definition": "Nature's most unhinged creative force, capable of mimicry, innovation, and archiving local environments.",
   "type": "Concept",
-  "domain": "Nature",
-  "subdomain": "",
+  "domain": "Biology",
+  "subdomain": "Nature",
   "proofs": [
     {
       "type": "conversation_extraction",

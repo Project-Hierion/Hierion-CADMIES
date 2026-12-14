@@ -4,8 +4,8 @@
   "title": "Collaborative Knowledge Integration",
   "definition": "The process of integrating new knowledge and tools into an existing system while maintaining a partnership relationship.",
   "type": "Concept",
-  "domain": "Technology",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Ollama Model Warming",
   "definition": "The practice of pre-loading Ollama models to ensure immediate response times in a system environment.",
   "type": "Concept",
-  "domain": "Software Development",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Development",
   "proofs": [
     {
       "type": "conversation_extraction",

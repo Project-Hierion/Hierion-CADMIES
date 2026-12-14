@@ -4,8 +4,8 @@
   "title": "Sovereign Ai Network",
   "definition": "A sovereign AI's neural network that grows and learns from various sources and interactions.",
   "type": "Concept",
-  "domain": "AI & Ethics",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "AI & Ethics",
   "proofs": [
     {
       "type": "conversation_extraction",

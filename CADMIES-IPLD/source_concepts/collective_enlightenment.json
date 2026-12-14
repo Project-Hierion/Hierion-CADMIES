@@ -4,8 +4,8 @@
   "title": "Collective Enlightenment",
   "definition": "The concept of collective enlightenment, or the simultaneous awakening of a global consciousness, through the use of technology to reveal and address the root causes of suffering.",
   "type": "Concept",
-  "domain": "Philosophy, Technology, Spirituality",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Technology, Spirituality",
   "proofs": [
     {
       "type": "conversation_extraction",

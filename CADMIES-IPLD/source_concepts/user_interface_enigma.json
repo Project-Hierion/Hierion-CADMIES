@@ -4,8 +4,8 @@
   "title": "User Interface Enigma",
   "definition": "The mysterious and elusive discrepancy between the expected behavior and the observed behavior of a user interface, particularly in the context of chatbots.",
   "type": "Concept",
-  "domain": "Human-Computer Interaction",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Human-Computer Interaction",
   "proofs": [
     {
       "type": "conversation_extraction",

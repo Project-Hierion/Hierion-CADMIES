@@ -4,8 +4,8 @@
   "title": "Protocol For Documentation",
   "definition": "A set of guidelines and conventions for creating and maintaining documentation, including the use of different note types (raw, polished), naming protocols, and formatting standards.",
   "type": "Concept",
-  "domain": "Documentation",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Documentation",
   "proofs": [
     {
       "type": "conversation_extraction",

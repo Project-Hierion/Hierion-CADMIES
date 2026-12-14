@@ -4,8 +4,8 @@
   "title": "Cadmies Cooperative Gardening",
   "definition": "A philosophical approach to knowledge construction, where AI and human collaborate in a structured and rigorous manner, guided by shared rules, principles, and a common goal.",
   "type": "Concept",
-  "domain": "AI-Human Collaboration",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "AI-Human Collaboration",
   "proofs": [
     {
       "type": "conversation_extraction",

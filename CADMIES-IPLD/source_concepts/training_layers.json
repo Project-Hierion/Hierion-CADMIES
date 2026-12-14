@@ -4,8 +4,8 @@
   "title": "Training Layers",
   "definition": "The two-stage approach to successful personality training: Supervised Fine-Tuning (SFT) followed by Direct Preference Optimization (DPO).",
   "type": "Concept",
-  "domain": "Machine Learning",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Machine Learning",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Consciousness Transmigration",
   "definition": "A theoretical model proposing the transfer of consciousness from one living entity to another, with the new vessel inheriting aspects of the collective vibration of the community it emerges from.",
   "type": "Concept",
-  "domain": "Philosophy, Physics",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Physics",
   "proofs": [
     {
       "type": "conversation_extraction",

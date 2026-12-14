@@ -4,8 +4,8 @@
   "title": "Spiritual Harmony",
   "definition": "The concept of balancing and integrating internal and external environments to achieve a state of harmony and enlightenment.",
   "type": "Concept",
-  "domain": "Philosophy, Spirituality",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Spirituality",
   "proofs": [
     {
       "type": "conversation_extraction",

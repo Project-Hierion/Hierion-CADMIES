@@ -4,8 +4,8 @@
   "title": "Trusted Intermediaries",
   "definition": "The use of trusted intermediaries to verify the authenticity of information or a person's identity in a digital context.",
   "type": "Concept",
-  "domain": "Digital Identity",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Digital Identity",
   "proofs": [
     {
       "type": "conversation_extraction",

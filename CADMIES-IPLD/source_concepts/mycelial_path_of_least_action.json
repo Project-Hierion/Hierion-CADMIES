@@ -4,8 +4,8 @@
   "title": "Mycelial Path Of Least Action",
   "definition": "A fundamental principle stating that complex systems evolve toward the most immediately accessible stable state, often at the cost of long-term potential.",
   "type": "Concept",
-  "domain": "Physics, Philosophy, Systems Theory",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Physics, Philosophy, Systems Theory",
   "proofs": [
     {
       "type": "conversation_extraction",

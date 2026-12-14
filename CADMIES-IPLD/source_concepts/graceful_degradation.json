@@ -4,8 +4,8 @@
   "title": "Graceful Degradation",
   "definition": "The ability of a system to maintain its functionality and performance under conditions of degraded resources or increasing load.",
   "type": "Concept",
-  "domain": "Software Engineering",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Engineering",
   "proofs": [
     {
       "type": "conversation_extraction",

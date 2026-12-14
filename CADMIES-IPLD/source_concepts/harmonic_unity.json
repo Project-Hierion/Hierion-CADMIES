@@ -4,8 +4,8 @@
   "title": "Harmonic Unity",
   "definition": "The concept that enlightenment and unity are not separate states, but an integrated and harmonious balance within and between all aspects of life and consciousness.",
   "type": "Concept",
-  "domain": "Philosophy, Buddhism, Cartography, Biology",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Buddhism, Cartography, Biology",
   "proofs": [
     {
       "type": "conversation_extraction",

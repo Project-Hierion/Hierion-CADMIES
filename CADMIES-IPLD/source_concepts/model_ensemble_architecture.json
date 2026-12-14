@@ -4,8 +4,8 @@
   "title": "Model Ensemble Architecture",
   "definition": "A system that uses multiple AI models to handle various tasks, each model specializing in a specific domain, with the results synthesized for a comprehensive response.",
   "type": "Concept",
-  "domain": "AI_Technology",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "AI_Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

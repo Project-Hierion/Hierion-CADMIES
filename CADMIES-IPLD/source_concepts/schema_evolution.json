@@ -4,8 +4,8 @@
   "title": "Schema Evolution",
   "definition": "The process by which the structure and complexity of a data schema evolve over time to better represent and model the systems and concepts it describes.",
   "type": "Concept",
-  "domain": "Data Modeling",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Data Modeling",
   "proofs": [
     {
       "type": "conversation_extraction",

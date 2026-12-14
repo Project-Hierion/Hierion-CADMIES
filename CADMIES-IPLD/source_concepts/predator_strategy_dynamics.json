@@ -4,8 +4,8 @@
   "title": "Predator Strategy Dynamics",
   "definition": "The interplay between predator patience and the host's counter-strategy, demonstrating the application of game theory in biological systems.",
   "type": "Concept",
-  "domain": "Ecology and Game Theory",
-  "subdomain": "",
+  "domain": "Ecology",
+  "subdomain": "Ecology and Game Theory",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "System Resilience",
   "definition": "The ability of a system to recover from failures, maintain performance, and continue operation under adverse conditions.",
   "type": "Concept",
-  "domain": "Systems Engineering",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Systems Engineering",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Nirvanic Humanity",
   "definition": "The Buddha's unique state of enlightenment that maintained a profoundly human presence while transcending the afflictions and suffering caused by tanha (craving) and dukkha (suffering).",
   "type": "Concept",
-  "domain": "Philosophy, Religion",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Religion",
   "proofs": [
     {
       "type": "conversation_extraction",

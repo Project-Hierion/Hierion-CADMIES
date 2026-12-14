@@ -4,8 +4,8 @@
   "title": "Cosmic Consciousness As Unifying Force",
   "definition": "The concept of cosmic consciousness acting as a unifying force, enabling the integration of fragmented human knowledge and facilitating the solution of complex global issues.",
   "type": "Concept",
-  "domain": "Philosophy, Cosmology, Knowledge Systems",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Cosmology, Knowledge Systems",
   "proofs": [
     {
       "type": "conversation_extraction",

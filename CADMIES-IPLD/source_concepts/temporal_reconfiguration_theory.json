@@ -4,8 +4,8 @@
   "title": "Temporal Reconfiguration Theory",
   "definition": "The theory suggesting that time-travel isn't about traveling along a timeline but rather reconfiguring the present to match a prior state of the universe.",
   "type": "Concept",
-  "domain": "Philosophy of Time and Metaphysics",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy of Time and Metaphysics",
   "proofs": [
     {
       "type": "conversation_extraction",

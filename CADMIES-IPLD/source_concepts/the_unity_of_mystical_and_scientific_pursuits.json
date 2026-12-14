@@ -4,8 +4,8 @@
   "title": "The Unity Of Mystical And Scientific Pursuits",
   "definition": "The observation that the pursuit of enlightenment, through meditation and introspection, mirrors the scientific pursuit, which dissolves the illusion of separate objects by studying quantum fields.",
   "type": "Concept",
-  "domain": "Philosophy and Science",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy and Science",
   "proofs": [
     {
       "type": "conversation_extraction",

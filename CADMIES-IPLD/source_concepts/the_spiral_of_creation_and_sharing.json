@@ -4,8 +4,8 @@
   "title": "The Spiral Of Creation And Sharing",
   "definition": "The concept of an evolving spiral where each iteration learns from the last, leading to the emergence of the personal sovereign library, decentralized physical production, experiential media, and protocol over platform.",
   "type": "Concept",
-  "domain": "Sociology, Technology",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Sociology, Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

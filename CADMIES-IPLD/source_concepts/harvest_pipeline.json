@@ -4,8 +4,8 @@
   "title": "Harvest Pipeline",
   "definition": "A series of steps used to extract, transform, validate, and mint concepts from a conversation.",
   "type": "Concept",
-  "domain": "Software Engineering",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Engineering",
   "proofs": [
     {
       "type": "conversation_extraction",
@@ -26,7 +26,9 @@
     "superseded_by": null
   },
   "relationships": {
-    "builds_upon": [],
+    "builds_upon": [
+      "ai:llm_mycelium_reader/willie_the_librarian_v1"
+    ],
     "contradicts": [],
     "related_to": [],
     "specializes": []

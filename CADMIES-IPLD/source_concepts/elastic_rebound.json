@@ -4,8 +4,8 @@
   "title": "Elastic Rebound",
   "definition": "The theory that earthquakes occur due to the release of stored elastic energy when tectonic plates slip along faults, as described by the theory of elastic rebound.",
   "type": "Concept",
-  "domain": "Geophysics",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Geophysics",
   "proofs": [
     {
       "type": "conversation_extraction",

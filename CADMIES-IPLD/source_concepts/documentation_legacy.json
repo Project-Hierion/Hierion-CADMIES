@@ -4,8 +4,8 @@
   "title": "Documentation Legacy",
   "definition": "The enduring impact or contribution of the documentation system to the Cosmium Angelo system and its users.",
   "type": "Concept",
-  "domain": "Documentation",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Documentation",
   "proofs": [
     {
       "type": "conversation_extraction",

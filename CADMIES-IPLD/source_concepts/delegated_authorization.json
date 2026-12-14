@@ -4,8 +4,8 @@
   "title": "Delegated Authorization",
   "definition": "A concept involving the delegation of authorization from one entity to another, with a focus on temporary, limited, and secure access.",
   "type": "Concept",
-  "domain": "Cybersecurity",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Cybersecurity",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Consciousness As Software",
   "definition": "Consciousness is a type of information or software that interacts with a compatible biological receiver to create a conscious experience.",
   "type": "Concept",
-  "domain": "Philosophy, Metaphysics, Neuroscience",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Metaphysics, Neuroscience",
   "proofs": [
     {
       "type": "conversation_extraction",

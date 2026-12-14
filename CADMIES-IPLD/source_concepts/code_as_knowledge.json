@@ -4,8 +4,8 @@
   "title": "Code As Knowledge",
   "definition": "The concept that the intricate structure and organization of code can be understood as a form of knowledge, revealing insights about the world and the universe.",
   "type": "Concept",
-  "domain": "Computer_Science",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Computer_Science",
   "proofs": [
     {
       "type": "conversation_extraction",

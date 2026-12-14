@@ -4,8 +4,8 @@
   "title": "Relationship Generation",
   "definition": "The process of identifying and establishing relationships or connections between concepts in a knowledge system.",
   "type": "Concept",
-  "domain": "Knowledge Systems",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Knowledge Systems",
   "proofs": [
     {
       "type": "conversation_extraction",

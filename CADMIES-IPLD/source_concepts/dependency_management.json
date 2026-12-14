@@ -4,8 +4,8 @@
   "title": "Dependency Management",
   "definition": "The practice of defining and managing the dependencies of a software project.",
   "type": "Concept",
-  "domain": "Software Development",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Development",
   "proofs": [
     {
       "type": "conversation_extraction",

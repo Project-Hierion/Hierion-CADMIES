@@ -4,8 +4,8 @@
   "title": "Air Gap Cryptographic Identity",
   "definition": "A system of cryptographic identity verification that operates without the need for constant internet connection, enabling secure, offline transactions and data sharing.",
   "type": "Concept",
-  "domain": "Cryptography",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Cryptography",
   "proofs": [
     {
       "type": "conversation_extraction",

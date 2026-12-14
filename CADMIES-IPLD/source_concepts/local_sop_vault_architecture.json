@@ -4,8 +4,8 @@
   "title": "Local Sop Vault Architecture",
   "definition": "The organizational structure and design principles of a local Standard Operating Procedure (SOP) vault.",
   "type": "Concept",
-  "domain": "Documentation and Knowledge Management",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Documentation and Knowledge Management",
   "proofs": [
     {
       "type": "conversation_extraction",

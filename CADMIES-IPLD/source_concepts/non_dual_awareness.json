@@ -26,9 +26,20 @@
     "superseded_by": null
   },
   "relationships": {
-    "builds_upon": [],
-    "contradicts": [],
-    "related_to": [],
+    "builds_upon": [
+      "anatta",
+      "dukkha",
+      "perceptual_transformation",
+      "neurological_selfless_rewiring",
+      "interconnected_consciousness"
+    ],
+    "contradicts": [
+      "self_illusion"
+    ],
+    "related_to": [
+      "letting_go_of_the_self",
+      "living_as_an_organism"
+    ],
     "specializes": []
   },
   "difficulty_levels": {

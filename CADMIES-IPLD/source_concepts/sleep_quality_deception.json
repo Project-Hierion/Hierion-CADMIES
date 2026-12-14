@@ -4,8 +4,8 @@
   "title": "Sleep Quality Deception",
   "definition": "The concept of using sleep quality as a cue to deceive or assess the quality of a target.",
   "type": "Concept",
-  "domain": "Philosophy and Biology",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy and Biology",
   "proofs": [
     {
       "type": "conversation_extraction",

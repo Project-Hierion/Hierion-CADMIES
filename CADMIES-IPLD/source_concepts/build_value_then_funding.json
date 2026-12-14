@@ -4,8 +4,8 @@
   "title": "Build Value Then Funding",
   "definition": "A strategy that emphasizes the importance of demonstrating the value of a project before seeking financial support.",
   "type": "Concept",
-  "domain": "Entrepreneurship",
-  "subdomain": "",
+  "domain": "Economics",
+  "subdomain": "Entrepreneurship",
   "proofs": [
     {
       "type": "conversation_extraction",

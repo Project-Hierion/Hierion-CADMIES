@@ -4,8 +4,8 @@
   "title": "Concept Boundary Challenges",
   "definition": "The issue that arises when extracting concepts from conversational data with chunk boundaries that slice through natural transitions or contexts.",
   "type": "Concept",
-  "domain": "Knowledge Extraction",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Knowledge Extraction",
   "proofs": [
     {
       "type": "conversation_extraction",

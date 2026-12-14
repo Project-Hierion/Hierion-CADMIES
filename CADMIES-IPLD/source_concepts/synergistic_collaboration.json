@@ -4,8 +4,8 @@
   "title": "Synergistic Collaboration",
   "definition": "A concept that emphasizes the power of combining diverse perspectives and skills to achieve a greater outcome than could be achieved individually.",
   "type": "Concept",
-  "domain": "Organizational Behavior",
-  "subdomain": "",
+  "domain": "Psychology",
+  "subdomain": "Organizational Behavior",
   "proofs": [
     {
       "type": "conversation_extraction",

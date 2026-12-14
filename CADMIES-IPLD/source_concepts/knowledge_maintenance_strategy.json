@@ -4,8 +4,8 @@
   "title": "Knowledge Maintenance Strategy",
   "definition": "A strategy that ensures the accuracy, relevance, and usability of a knowledge system over time.",
   "type": "Concept",
-  "domain": "Philosophy of Knowledge",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy of Knowledge",
   "proofs": [
     {
       "type": "conversation_extraction",

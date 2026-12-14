@@ -4,8 +4,8 @@
   "title": "Knowledge Graph Expansion",
   "definition": "The process of adding new relationships and concepts to an existing knowledge graph.",
   "type": "Concept",
-  "domain": "Knowledge Representation",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Knowledge Representation",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Carbon Cycle",
   "definition": "The natural movement of carbon through Earth's atmosphere, biosphere, hydrosphere, and geosphere, involving processes such as photosynthesis, respiration, decomposition, and fossil fuel combustion.",
   "type": "Concept",
-  "domain": "Earth Science",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Earth Science",
   "proofs": [
     {
       "type": "conversation_extraction",

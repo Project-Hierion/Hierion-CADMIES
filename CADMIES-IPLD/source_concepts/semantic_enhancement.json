@@ -4,8 +4,8 @@
   "title": "Semantic Enhancement",
   "definition": "The integration of semantic search into the keyword matching engine of the CADMIES mycelium reader to improve recall and accuracy of concept retrieval.",
   "type": "Concept",
-  "domain": "Software_Engineering",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software_Engineering",
   "proofs": [
     {
       "type": "conversation_extraction",

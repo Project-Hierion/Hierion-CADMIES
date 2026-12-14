@@ -4,8 +4,8 @@
   "title": "Vampire Biomechanics",
   "definition": "The study of the structural, functional, and evolutionary aspects of a vampire's physiology.",
   "type": "Concept",
-  "domain": "Bioengineering & Mythology",
-  "subdomain": "",
+  "domain": "Biology",
+  "subdomain": "Bioengineering & Mythology",
   "proofs": [
     {
       "type": "conversation_extraction",

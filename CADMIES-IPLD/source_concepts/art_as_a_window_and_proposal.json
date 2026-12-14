@@ -4,8 +4,8 @@
   "title": "Art As A Window And Proposal",
   "definition": "The idea that art is both a reflection of the artist's mind and a proposal for viewers to experience a new way of seeing the world.",
   "type": "Concept",
-  "domain": "Aesthetics",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Aesthetics",
   "proofs": [
     {
       "type": "conversation_extraction",

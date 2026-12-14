@@ -4,8 +4,8 @@
   "title": "Iterative Development",
   "definition": "The systematic approach of developing a project or product by making a series of incremental improvements and refinements.",
   "type": "Concept",
-  "domain": "Software Engineering",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Engineering",
   "proofs": [
     {
       "type": "conversation_extraction",

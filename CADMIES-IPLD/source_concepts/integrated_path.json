@@ -4,8 +4,8 @@
   "title": "Integrated Path",
   "definition": "The Eightfold Path as an interdependent and organic system, where all facets develop simultaneously to support each other.",
   "type": "Concept",
-  "domain": "Philosophy of Buddhism",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy of Buddhism",
   "proofs": [
     {
       "type": "conversation_extraction",

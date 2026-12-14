@@ -4,8 +4,8 @@
   "title": "Alternative Identity Verification",
   "definition": "Alternative methods to verify the identity of an individual, apart from ORCID, for the purpose of knowledge system authentication and validation.",
   "type": "Concept",
-  "domain": "Cybersecurity",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Cybersecurity",
   "proofs": [
     {
       "type": "conversation_extraction",

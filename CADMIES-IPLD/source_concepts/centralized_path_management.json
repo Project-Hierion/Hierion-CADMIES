@@ -4,8 +4,8 @@
   "title": "Centralized Path Management",
   "definition": "A concept that promotes efficient and error-free handling of file and directory paths within a project by using a centralized, standardized approach.",
   "type": "Concept",
-  "domain": "Software Engineering",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Engineering",
   "proofs": [
     {
       "type": "conversation_extraction",

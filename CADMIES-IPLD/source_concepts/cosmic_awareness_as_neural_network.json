@@ -4,8 +4,8 @@
   "title": "Cosmic Awareness As Neural Network",
   "definition": "The concept that the cosmic mind can be understood as a vast, interconnected neural network, where each sentient being is a unique neuron and enlightenment is a synaptic firing that adds to the universal consciousness.",
   "type": "Concept",
-  "domain": "Philosophy, Neuroscience",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Neuroscience",
   "proofs": [
     {
       "type": "conversation_extraction",

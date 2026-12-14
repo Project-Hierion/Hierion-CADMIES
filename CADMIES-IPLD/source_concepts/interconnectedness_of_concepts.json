@@ -4,8 +4,8 @@
   "title": "Interconnectedness Of Concepts",
   "definition": "The concept of how various ideas and concepts are interconnected and interdependent on each other in a complex web of relationships.",
   "type": "Concept",
-  "domain": "Philosophy of Knowledge",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy of Knowledge",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Tradeoffs In Debloating",
   "definition": "The understanding that debloating a phone or system involves a tradeoff between convenience and control, with an emphasis on privacy and understanding what runs on the device.",
   "type": "Concept",
-  "domain": "Technology",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

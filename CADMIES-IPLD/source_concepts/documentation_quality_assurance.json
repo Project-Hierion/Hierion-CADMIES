@@ -4,8 +4,8 @@
   "title": "Documentation Quality Assurance",
   "definition": "The process of ensuring the accuracy, clarity, completeness, maintainability, and usability of documentation.",
   "type": "Concept",
-  "domain": "Software Development",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Development",
   "proofs": [
     {
       "type": "conversation_extraction",

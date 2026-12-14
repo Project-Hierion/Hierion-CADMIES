@@ -4,8 +4,8 @@
   "title": "Interdisciplinary Knowledge Ecosystem",
   "definition": "A system that fosters collaboration and integration across scientific disciplines, facilitating the discovery of new insights and solutions.",
   "type": "Concept",
-  "domain": "Science and Philosophy of Science",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Science and Philosophy of Science",
   "proofs": [
     {
       "type": "conversation_extraction",

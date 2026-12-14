@@ -4,8 +4,8 @@
   "title": "Interdisciplinary Network",
   "definition": "A conceptual framework that connects multiple disciplines to enhance understanding and knowledge in a complex system.",
   "type": "Concept",
-  "domain": "Education",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Education",
   "proofs": [
     {
       "type": "conversation_extraction",

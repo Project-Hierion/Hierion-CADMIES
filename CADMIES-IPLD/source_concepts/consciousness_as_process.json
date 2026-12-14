@@ -4,8 +4,8 @@
   "title": "Consciousness As Process",
   "definition": "The concept that consciousness can be understood as a process, not a physical substance, and that it can be layered onto or into different hardware stacks.",
   "type": "Concept",
-  "domain": "Philosophy, Metaphysics, Computer Science",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Metaphysics, Computer Science",
   "proofs": [
     {
       "type": "conversation_extraction",

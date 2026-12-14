@@ -4,8 +4,8 @@
   "title": "Time Travel In Art",
   "definition": "The experience of inhabiting the moment of artistic creation or perception, transcending temporal boundaries.",
   "type": "Concept",
-  "domain": "Art History & Metaphysics",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Art History & Metaphysics",
   "proofs": [
     {
       "type": "conversation_extraction",

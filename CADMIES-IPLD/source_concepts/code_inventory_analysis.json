@@ -4,8 +4,8 @@
   "title": "Code Inventory Analysis",
   "definition": "The process of understanding the contents, structure, and relationships of a large codebase by analyzing its files and directories.",
   "type": "Concept",
-  "domain": "Software Development",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Development",
   "proofs": [
     {
       "type": "conversation_extraction",

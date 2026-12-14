@@ -4,8 +4,8 @@
   "title": "Voyager Trajectory",
   "definition": "The path of Voyager 1 as it moves through space, including its direction and angle of departure from the solar system.",
   "type": "Concept",
-  "domain": "Astronomy",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Astronomy",
   "proofs": [
     {
       "type": "conversation_extraction",

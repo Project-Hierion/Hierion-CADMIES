@@ -4,8 +4,8 @@
   "title": "Planetary Stress Dysregulation",
   "definition": "The global-scale manifestation of the Short-Term Survival Tradeoff, characterized by a dysregulated stress response triggered by anthropogenic resource depletion and pollution, which prioritizes short-term re-stabilization at the long-term cost of systemic simplification, biodiversity loss, and a shift to a new, less habitable state.",
   "type": "Concept",
-  "domain": "Planetary Science",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Planetary Science",
   "proofs": [
     {
       "type": "conversation_extraction",

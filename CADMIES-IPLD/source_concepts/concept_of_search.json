@@ -4,8 +4,8 @@
   "title": "Concept Of Search",
   "definition": "The process of discovering and organizing relevant information to answer a question or solve a problem.",
   "type": "Concept",
-  "domain": "Information_Retrieval",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Information_Retrieval",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Software Architecture Pattern",
   "definition": "A high-level structure or organization for a software application. It provides a reusable, abstract solution to a common problem in software design.",
   "type": "Concept",
-  "domain": "Software_Engineering",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software_Engineering",
   "proofs": [
     {
       "type": "conversation_extraction",

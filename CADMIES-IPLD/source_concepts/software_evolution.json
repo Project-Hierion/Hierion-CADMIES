@@ -4,8 +4,8 @@
   "title": "Software Evolution",
   "definition": "The process of a software application evolving over time through updates, upgrades, and modifications.",
   "type": "Concept",
-  "domain": "Computer_Science",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Computer_Science",
   "proofs": [
     {
       "type": "conversation_extraction",

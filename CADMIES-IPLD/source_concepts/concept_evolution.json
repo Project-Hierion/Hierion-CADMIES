@@ -4,8 +4,8 @@
   "title": "Concept Evolution",
   "definition": "The process by which concepts evolve from static, individual representations to dynamic, interactive agents, capable of exploring and understanding the world.",
   "type": "Concept",
-  "domain": "Systems Theory",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Systems Theory",
   "proofs": [
     {
       "type": "conversation_extraction",

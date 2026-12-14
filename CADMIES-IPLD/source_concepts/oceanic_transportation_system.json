@@ -4,8 +4,8 @@
   "title": "Oceanic Transportation System",
   "definition": "The interconnected system of waves and ocean currents responsible for global long-distance transport.",
   "type": "Concept",
-  "domain": "Geography, Oceanography",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Geography, Oceanography",
   "proofs": [
     {
       "type": "conversation_extraction",

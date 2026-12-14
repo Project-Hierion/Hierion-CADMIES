@@ -4,8 +4,8 @@
   "title": "Hydraulic Control Elements",
   "definition": "The components within a hydraulic system that allow the flow of hydraulic fluid to be directed and controlled, including valves, manifolds, and control valves.",
   "type": "Concept",
-  "domain": "Mechanical Engineering",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Mechanical Engineering",
   "proofs": [
     {
       "type": "conversation_extraction",

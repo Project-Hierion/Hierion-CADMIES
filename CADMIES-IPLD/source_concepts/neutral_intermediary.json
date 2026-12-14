@@ -4,8 +4,8 @@
   "title": "Neutral Intermediary",
   "definition": "A person or organization that facilitates communication and collaboration between different parties without favoring one side over the other.",
   "type": "Concept",
-  "domain": "Sociology, Law",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Sociology, Law",
   "proofs": [
     {
       "type": "conversation_extraction",

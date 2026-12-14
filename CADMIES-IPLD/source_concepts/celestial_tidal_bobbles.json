@@ -4,8 +4,8 @@
   "title": "Celestial Tidal Bobbles",
   "definition": "The oscillations caused by the gravitational interaction between a celestial body and its host system, often resulting in a combination of vertical and horizontal movements.",
   "type": "Concept",
-  "domain": "Astronomy",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Astronomy",
   "proofs": [
     {
       "type": "conversation_extraction",

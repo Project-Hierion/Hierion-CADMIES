@@ -4,8 +4,8 @@
   "title": "Neurospiritual Awakening",
   "definition": "The transformation of consciousness through the integration of spiritual and neurological insights, leading to a state of enlightenment characterized by selfless awareness and interconnectedness.",
   "type": "Concept",
-  "domain": "Philosophy, Neuroscience, Spirituality",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Neuroscience, Spirituality",
   "proofs": [
     {
       "type": "conversation_extraction",

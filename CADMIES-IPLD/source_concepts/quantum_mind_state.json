@@ -4,8 +4,8 @@
   "title": "Quantum Mind State",
   "definition": "The concept that merges the phenomena of quantum superposition and entanglement with the state of mind that experiences the world as a blurred, unified field.",
   "type": "Concept",
-  "domain": "Philosophy of Mind, Physics",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy of Mind, Physics",
   "proofs": [
     {
       "type": "conversation_extraction",

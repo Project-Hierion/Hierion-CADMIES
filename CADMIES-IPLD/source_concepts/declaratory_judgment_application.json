@@ -4,8 +4,8 @@
   "title": "Declaratory Judgment Application",
   "definition": "The practice of using a declaratory judgment action to clarify rights and obligations, as opposed to seeking damages or remedies.",
   "type": "Concept",
-  "domain": "Law",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Law",
   "proofs": [
     {
       "type": "conversation_extraction",

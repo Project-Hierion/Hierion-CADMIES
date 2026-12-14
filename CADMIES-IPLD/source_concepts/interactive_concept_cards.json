@@ -4,8 +4,8 @@
   "title": "Interactive Concept Cards",
   "definition": "A user interface design concept where individual concept cards are made clickable, enabling the user to view full concept details in a popup window when clicked.",
   "type": "Concept",
-  "domain": "Human-Computer Interaction",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Human-Computer Interaction",
   "proofs": [
     {
       "type": "conversation_extraction",

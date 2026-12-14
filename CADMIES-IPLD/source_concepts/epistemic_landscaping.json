@@ -4,8 +4,8 @@
   "title": "Epistemic Landscaping",
   "definition": "The shaping of our understanding of reality by our perceptual processes and frames.",
   "type": "Concept",
-  "domain": "Philosophy of Perception",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy of Perception",
   "proofs": [
     {
       "type": "conversation_extraction",

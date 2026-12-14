@@ -4,8 +4,8 @@
   "title": "Academic Consensus Through Verification Chain",
   "definition": "A method for reaching academic consensus by allowing multiple students to verify or refute concepts in a CADMIES knowledge system.",
   "type": "Concept",
-  "domain": "Education",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Education",
   "proofs": [
     {
       "type": "conversation_extraction",

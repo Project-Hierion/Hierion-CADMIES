@@ -4,8 +4,8 @@
   "title": "Legal Challenge Strategy",
   "definition": "A high-level strategy to challenge copyright laws through a constitutional challenge in a federal court.",
   "type": "Concept",
-  "domain": "Law",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Law",
   "proofs": [
     {
       "type": "conversation_extraction",

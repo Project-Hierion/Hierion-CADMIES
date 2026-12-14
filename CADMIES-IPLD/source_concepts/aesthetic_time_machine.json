@@ -4,8 +4,8 @@
   "title": "Aesthetic Time Machine",
   "definition": "The idea that great art functions as a 'telepathic time machine', allowing viewers to experience the moment of conception within the artist's mind.",
   "type": "Concept",
-  "domain": "Aesthetics",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Aesthetics",
   "proofs": [
     {
       "type": "conversation_extraction",

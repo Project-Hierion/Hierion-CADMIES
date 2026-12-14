@@ -4,8 +4,8 @@
   "title": "Opportunity Recognition",
   "definition": "The ability to identify and capitalize on opportunities that align with one's skills, interests, and values.",
   "type": "Concept",
-  "domain": "Career Development",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Career Development",
   "proofs": [
     {
       "type": "conversation_extraction",

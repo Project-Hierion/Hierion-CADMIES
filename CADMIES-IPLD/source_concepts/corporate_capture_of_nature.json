@@ -4,8 +4,8 @@
   "title": "Corporate Capture Of Nature",
   "definition": "The process by which corporations control and exploit natural resources for their own gain, often at the expense of the environment and public welfare.",
   "type": "Concept",
-  "domain": "Philosophy, Ethics, Social Science",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Ethics, Social Science",
   "proofs": [
     {
       "type": "conversation_extraction",

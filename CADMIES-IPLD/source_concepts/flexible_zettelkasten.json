@@ -4,8 +4,8 @@
   "title": "Flexible Zettelkasten",
   "definition": "A durable and adaptable personal knowledge management system that leverages open formats, flexible tools, and reliable backups.",
   "type": "Concept",
-  "domain": "Information Management",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Information Management",
   "proofs": [
     {
       "type": "conversation_extraction",

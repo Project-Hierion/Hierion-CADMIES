@@ -4,8 +4,8 @@
   "title": "User Interface Dependency Conflict",
   "definition": "A situation where the user interface fails to load due to conflicts or incompatibilities between JavaScript dependencies.",
   "type": "Concept",
-  "domain": "Software Development",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Development",
   "proofs": [
     {
       "type": "conversation_extraction",

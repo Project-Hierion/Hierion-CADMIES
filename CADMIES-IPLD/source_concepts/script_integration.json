@@ -4,8 +4,8 @@
   "title": "Script Integration",
   "definition": "The process of merging features and functionality from two different versions or branches of a script, ensuring compatibility and coherence between them.",
   "type": "Concept",
-  "domain": "Software Development",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Development",
   "proofs": [
     {
       "type": "conversation_extraction",

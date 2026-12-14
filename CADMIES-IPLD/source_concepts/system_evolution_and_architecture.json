@@ -4,8 +4,8 @@
   "title": "System Evolution And Architecture",
   "definition": "The exploration of a system's growth and the development of its architecture over time.",
   "type": "Concept",
-  "domain": "Systems Engineering",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Systems Engineering",
   "proofs": [
     {
       "type": "conversation_extraction",

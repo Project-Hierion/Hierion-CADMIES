@@ -4,8 +4,8 @@
   "title": "Synchronicity In Engineering",
   "definition": "The concept that the ideal engineering designs should mimic the brain's wet and interconnected nature, rather than relying on dry and hard-wired technologies.",
   "type": "Concept",
-  "domain": "Engineering",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Engineering",
   "proofs": [
     {
       "type": "conversation_extraction",

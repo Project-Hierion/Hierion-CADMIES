@@ -4,8 +4,8 @@
   "title": "Scientific Rigor Through Twin Mycelium Mirroring",
   "definition": "The principle that scientific rigor is achieved through the transparent documentation of methodology, credit to all influences, and open sharing of how knowledge grows.",
   "type": "Concept",
-  "domain": "Science and Philosophy",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Science and Philosophy",
   "proofs": [
     {
       "type": "conversation_extraction",

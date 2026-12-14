@@ -4,8 +4,8 @@
   "title": "Ebay International Shopping",
   "definition": "The concept of navigating and purchasing products on eBay across different international marketplaces.",
   "type": "Concept",
-  "domain": "E-Commerce",
-  "subdomain": "",
+  "domain": "Economics",
+  "subdomain": "E-Commerce",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Isomorphic Biochemical Failure",
   "definition": "A universal phenomenon where the deficiency of essential chemical elements leads to a disruption of fundamental biochemical processes, manifesting in predictable physical symptoms across diverse organisms.",
   "type": "Concept",
-  "domain": "Biology, Physics",
-  "subdomain": "",
+  "domain": "Biology",
+  "subdomain": "Biology, Physics",
   "proofs": [
     {
       "type": "conversation_extraction",

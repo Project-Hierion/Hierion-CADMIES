@@ -4,8 +4,8 @@
   "title": "Adaptive Learning Integration",
   "definition": "The process of integrating new knowledge into a model while minimizing the loss of old knowledge.",
   "type": "Concept",
-  "domain": "Machine Learning",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Machine Learning",
   "proofs": [
     {
       "type": "conversation_extraction",
@@ -23,7 +23,9 @@
     "license": "CC BY-SA 4.0",
     "purpose": "educational",
     "supersedes": null,
-    "superseded_by": null
+    "superseded_by": "bafyreid27v5jjjkuous6s3gku2jlmreh3qv2ors2ln27uouhnkw7r737cq",
+    "status": "superseded",
+    "deprecation_reason": "Merged into adaptive_learning during 2026-12-14 curation (duplicate)"
   },
   "relationships": {
     "builds_upon": [],

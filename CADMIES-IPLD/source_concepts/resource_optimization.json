@@ -4,8 +4,8 @@
   "title": "Resource Optimization",
   "definition": "The strategic allocation and management of resources to achieve the best results under certain constraints.",
   "type": "Concept",
-  "domain": "Management",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Management",
   "proofs": [
     {
       "type": "conversation_extraction",

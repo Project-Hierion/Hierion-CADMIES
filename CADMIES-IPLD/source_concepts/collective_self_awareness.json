@@ -4,8 +4,8 @@
   "title": "Collective Self Awareness",
   "definition": "The collective understanding of a system's inherent nature, patterns, and interactions.",
   "type": "Concept",
-  "domain": "Philosophy, Systems Theory, Sociology",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Systems Theory, Sociology",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Cosmic Exhalation",
   "definition": "A metaphor for cosmic processes of expansion, release, and energy flow, symbolizing the initial expansion of the universe, star life cycles, and fundamental fields.",
   "type": "Concept",
-  "domain": "Physics, Cosmology, Poetry",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Physics, Cosmology, Poetry",
   "proofs": [
     {
       "type": "conversation_extraction",

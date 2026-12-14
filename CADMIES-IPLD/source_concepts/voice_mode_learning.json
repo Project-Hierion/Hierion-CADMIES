@@ -4,8 +4,8 @@
   "title": "Voice Mode Learning",
   "definition": "Using voice-enabled AI to engage in active learning during daily activities like driving or walking.",
   "type": "Concept",
-  "domain": "Education",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Education",
   "proofs": [
     {
       "type": "conversation_extraction",

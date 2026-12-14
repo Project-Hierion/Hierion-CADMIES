@@ -4,8 +4,8 @@
   "title": "Iterative Development Process",
   "definition": "A development process that involves continuous testing, feedback, and refinement to incrementally improve a product or system.",
   "type": "Concept",
-  "domain": "Software Development",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Development",
   "proofs": [
     {
       "type": "conversation_extraction",

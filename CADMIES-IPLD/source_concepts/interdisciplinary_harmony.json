@@ -4,8 +4,8 @@
   "title": "Interdisciplinary Harmony",
   "definition": "The integration and collaboration of concepts and insights from different scientific disciplines to generate innovative and comprehensive understanding.",
   "type": "Concept",
-  "domain": "Multidisciplinary",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Multidisciplinary",
   "proofs": [
     {
       "type": "conversation_extraction",

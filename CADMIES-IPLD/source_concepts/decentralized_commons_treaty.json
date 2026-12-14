@@ -4,8 +4,8 @@
   "title": "Decentralized Commons Treaty",
   "definition": "An agreement between key stakeholders in decentralized infrastructure, focusing on standardization and mutual trust, to ensure interoperability, security, and reliability.",
   "type": "Concept",
-  "domain": "Technology",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

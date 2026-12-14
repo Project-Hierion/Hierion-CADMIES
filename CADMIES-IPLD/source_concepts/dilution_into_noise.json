@@ -4,8 +4,8 @@
   "title": "Dilution Into Noise",
   "definition": "The process by which meaningful information becomes indistinguishable from background noise through entropy, leading to loss of information.",
   "type": "Concept",
-  "domain": "Information Theory",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Information Theory",
   "proofs": [
     {
       "type": "conversation_extraction",

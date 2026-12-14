@@ -4,8 +4,8 @@
   "title": "Awakening Shift",
   "definition": "The transformative experience where the Buddha realized the illusory nature of self and the interdependent arising of all phenomena.",
   "type": "Concept",
-  "domain": "Philosophy, Spirituality",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Spirituality",
   "proofs": [
     {
       "type": "conversation_extraction",

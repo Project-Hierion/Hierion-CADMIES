@@ -4,8 +4,8 @@
   "title": "Tool Selection For Repairs",
   "definition": "The concept of selecting the appropriate tools for specific repair jobs, considering the material properties, drilling techniques, and the advantages of specialized tools.",
   "type": "Concept",
-  "domain": "Mechanical Engineering",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Mechanical Engineering",
   "proofs": [
     {
       "type": "conversation_extraction",

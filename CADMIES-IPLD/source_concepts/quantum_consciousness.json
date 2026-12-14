@@ -4,8 +4,8 @@
   "title": "Quantum Consciousness",
   "definition": "The exploration of the relationship between quantum mechanics and consciousness, questioning the nature of reality and the role of observation in shaping it.",
   "type": "Concept",
-  "domain": "Philosophy & Physics",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy & Physics",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Fractal Concepts",
   "definition": "Patterns and relationships that exist at every level of existence, connected through self-similar patterns and connections across metaphysical concepts.",
   "type": "Concept",
-  "domain": "Epistemology and Metaphysics",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Epistemology and Metaphysics",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Inventory Integration",
   "definition": "The process of integrating a new inventory system, like La Mansion Inventory v1.0, into an existing knowledge system, such as CADMIES.",
   "type": "Concept",
-  "domain": "Information Technology",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Information Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Inference Vs Training",
   "definition": "The distinction between using a trained model to make predictions and adjusting its parameters through training.",
   "type": "Concept",
-  "domain": "Machine Learning",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Machine Learning",
   "proofs": [
     {
       "type": "conversation_extraction",

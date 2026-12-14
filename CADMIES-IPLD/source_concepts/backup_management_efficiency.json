@@ -4,8 +4,8 @@
   "title": "Backup Management Efficiency",
   "definition": "The concept of optimizing the functionality and usability of a backup system to enhance user experience and ensure data integrity.",
   "type": "Concept",
-  "domain": "Information Technology",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Information Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

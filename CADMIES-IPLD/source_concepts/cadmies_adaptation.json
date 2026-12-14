@@ -4,8 +4,8 @@
   "title": "Cadmies Adaptation",
   "definition": "The process of fine-tuning a language model to specialize its knowledge in the CADMIES knowledge base.",
   "type": "Concept",
-  "domain": "Machine Learning",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Machine Learning",
   "proofs": [
     {
       "type": "conversation_extraction",

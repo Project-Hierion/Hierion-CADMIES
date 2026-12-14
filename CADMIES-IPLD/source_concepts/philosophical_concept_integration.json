@@ -4,8 +4,8 @@
   "title": "Philosophical Concept Integration",
   "definition": "The process of integrating philosophical concepts into a local system using Rust to orchestrate Python tools, with a focus on usability and scalability.",
   "type": "Concept",
-  "domain": "Philosophy & Technology",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy & Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

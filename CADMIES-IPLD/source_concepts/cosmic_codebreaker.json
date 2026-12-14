@@ -4,8 +4,8 @@
   "title": "Cosmic Codebreaker",
   "definition": "A conceptual framework that suggests understanding patterns at one scale can illuminate all others, potentially revolutionizing our comprehension of reality.",
   "type": "Concept",
-  "domain": "Philosophy, Science",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Science",
   "proofs": [
     {
       "type": "conversation_extraction",

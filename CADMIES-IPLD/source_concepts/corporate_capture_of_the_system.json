@@ -4,8 +4,8 @@
   "title": "Corporate Capture Of The System",
   "definition": "The process by which corporations influence and manipulate political and regulatory institutions to serve their own interests at the expense of the public good.",
   "type": "Concept",
-  "domain": "Political Science, Corporate Law",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Political Science, Corporate Law",
   "proofs": [
     {
       "type": "conversation_extraction",

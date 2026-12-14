@@ -4,8 +4,8 @@
   "title": "Frictionless Collaboration",
   "definition": "A model where the barrier to entry for contributing to a project is minimized, allowing for a more inclusive and dynamic environment.",
   "type": "Concept",
-  "domain": "Organizational Behavior",
-  "subdomain": "",
+  "domain": "Psychology",
+  "subdomain": "Organizational Behavior",
   "proofs": [
     {
       "type": "conversation_extraction",

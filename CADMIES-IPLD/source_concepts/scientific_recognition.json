@@ -4,8 +4,8 @@
   "title": "Scientific Recognition",
   "definition": "The acknowledgment and credit given to significant contributors in the scientific community.",
   "type": "Concept",
-  "domain": "Academia",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Academia",
   "proofs": [
     {
       "type": "conversation_extraction",

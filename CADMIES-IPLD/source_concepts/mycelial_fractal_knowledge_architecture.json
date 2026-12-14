@@ -4,8 +4,8 @@
   "title": "Mycelial Fractal Knowledge Architecture",
   "definition": "The fractal geometry of mycorrhizal networks as an optimal model for decentralized knowledge graphs, characterized by self-similar branching across scales and balanced exploration-exploitation.",
   "type": "Concept",
-  "domain": "Epistemology/Complexity Science",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Epistemology/Complexity Science",
   "proofs": [
     {
       "type": "conversation_extraction",

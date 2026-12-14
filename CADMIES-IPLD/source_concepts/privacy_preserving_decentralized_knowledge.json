@@ -4,8 +4,8 @@
   "title": "Privacy Preserving Decentralized Knowledge",
   "definition": "A system that enables decentralized knowledge sharing while preserving privacy through directory-level visibility and capability-based access.",
   "type": "Concept",
-  "domain": "Distributed Systems",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Distributed Systems",
   "proofs": [
     {
       "type": "conversation_extraction",

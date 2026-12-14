@@ -4,8 +4,8 @@
   "title": "Human Impact On Earths System",
   "definition": "The observation that human actions significantly impact Earth's complex systems, and the need for a comprehensive understanding of these interactions.",
   "type": "Concept",
-  "domain": "Philosophy, Ecology",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Ecology",
   "proofs": [
     {
       "type": "conversation_extraction",

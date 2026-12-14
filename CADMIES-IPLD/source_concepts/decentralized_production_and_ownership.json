@@ -4,8 +4,8 @@
   "title": "Decentralized Production And Ownership",
   "definition": "A philosophical concept that advocates for the decentralization of production and ownership, emphasizing localism, resilience, and the elimination of gatekeepers.",
   "type": "Concept",
-  "domain": "Philosophy of Production",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy of Production",
   "proofs": [
     {
       "type": "conversation_extraction",

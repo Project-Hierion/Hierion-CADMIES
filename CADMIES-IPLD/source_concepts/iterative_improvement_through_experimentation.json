@@ -4,8 +4,8 @@
   "title": "Iterative Improvement Through Experimentation",
   "definition": "The concept of learning and improving by conducting experiments, analyzing results, and iterating on solutions.",
   "type": "Concept",
-  "domain": "Research and Development",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Research and Development",
   "proofs": [
     {
       "type": "conversation_extraction",

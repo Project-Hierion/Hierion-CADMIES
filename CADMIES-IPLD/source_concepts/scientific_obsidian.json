@@ -4,8 +4,8 @@
   "title": "Scientific Obsidian",
   "definition": "A documentation system for scientific research using Obsidian, a knowledge base that works on top of a local folder of plain text Markdown files.",
   "type": "Concept",
-  "domain": "Scientific Research",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Scientific Research",
   "proofs": [
     {
       "type": "conversation_extraction",

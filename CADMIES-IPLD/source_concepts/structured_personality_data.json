@@ -4,8 +4,8 @@
   "title": "Structured Personality Data",
   "definition": "The importance of structuring personality data in a way that allows the model to learn operational dimensions such as identity, tone, thinking patterns, emotional expression boundaries, and knowledge scope.",
   "type": "Concept",
-  "domain": "Machine Learning",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Machine Learning",
   "proofs": [
     {
       "type": "conversation_extraction",

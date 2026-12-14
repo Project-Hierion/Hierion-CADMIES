@@ -4,8 +4,8 @@
   "title": "Valid Relationship Filtering",
   "definition": "The process of identifying and filtering out invalid relationships in a network.",
   "type": "Concept",
-  "domain": "Software Engineering",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Engineering",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Modular Ai Animation",
   "definition": "The approach of utilizing a suite of AI tools to create a cohesive and comprehensive animated short film.",
   "type": "Concept",
-  "domain": "Animation",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Animation",
   "proofs": [
     {
       "type": "conversation_extraction",

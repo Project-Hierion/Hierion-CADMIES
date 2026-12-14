@@ -4,8 +4,8 @@
   "title": "Collective Knowledge System",
   "definition": "A knowledge system that facilitates interdisciplinary collaboration, promotes the free flow of information, and harnesses AI to synthesize insights.",
   "type": "Concept",
-  "domain": "Interdisciplinary Research",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Interdisciplinary Research",
   "proofs": [
     {
       "type": "conversation_extraction",

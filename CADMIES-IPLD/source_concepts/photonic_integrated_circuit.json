@@ -4,8 +4,8 @@
   "title": "Photonic Integrated Circuit",
   "definition": "A solid-state optical routing block that directs, splits, and attenuates light without moving parts, utilizing internal, machined-like pathways to manage light flow.",
   "type": "Concept",
-  "domain": "Photonics",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Photonics",
   "proofs": [
     {
       "type": "conversation_extraction",

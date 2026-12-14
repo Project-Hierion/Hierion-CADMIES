@@ -4,8 +4,8 @@
   "title": "Photonic Manifold Design",
   "definition": "A unique design approach in LiDAR technology that leverages photonic manifolds for precision, dynamic range, and color accuracy in signal processing.",
   "type": "Concept",
-  "domain": "Photonics & Optics",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Photonics & Optics",
   "proofs": [
     {
       "type": "conversation_extraction",

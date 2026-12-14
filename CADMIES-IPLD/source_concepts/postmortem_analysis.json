@@ -4,8 +4,8 @@
   "title": "Postmortem Analysis",
   "definition": "A thorough examination of a failed model's performance to identify and address its shortcomings for future improvements.",
   "type": "Concept",
-  "domain": "Machine Learning",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Machine Learning",
   "proofs": [
     {
       "type": "conversation_extraction",

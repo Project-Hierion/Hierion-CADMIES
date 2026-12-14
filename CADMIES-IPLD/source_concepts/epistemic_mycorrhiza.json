@@ -4,8 +4,8 @@
   "title": "Epistemic Mycorrhiza",
   "definition": "A symbiotic relationship between a knowledge system and its users, where the system guides and nurtures user growth, providing context and learning opportunities.",
   "type": "Concept",
-  "domain": "SystemsTheory",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "SystemsTheory",
   "proofs": [
     {
       "type": "conversation_extraction",

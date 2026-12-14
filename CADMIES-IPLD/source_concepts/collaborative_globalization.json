@@ -4,8 +4,8 @@
   "title": "Collaborative Globalization",
   "definition": "The concept of expanding and enhancing a system's accessibility and functionality through collaboration with external developers, with a focus on making it globally accessible.",
   "type": "Concept",
-  "domain": "Technology",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

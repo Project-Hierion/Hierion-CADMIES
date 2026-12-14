@@ -4,8 +4,8 @@
   "title": "Symbiotic Relationship",
   "definition": "A concept exploring the nature of interconnected relationships, where each party benefits from the other.",
   "type": "Concept",
-  "domain": "Sociology, Technology",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Sociology, Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

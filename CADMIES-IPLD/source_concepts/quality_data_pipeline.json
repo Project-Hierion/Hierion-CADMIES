@@ -4,8 +4,8 @@
   "title": "Quality Data Pipeline",
   "definition": "A structured process that ensures data integrity, reliability, and utility in a machine learning model training pipeline.",
   "type": "Concept",
-  "domain": "Machine Learning",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Machine Learning",
   "proofs": [
     {
       "type": "conversation_extraction",

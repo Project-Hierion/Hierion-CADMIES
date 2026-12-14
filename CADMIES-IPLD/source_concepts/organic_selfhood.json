@@ -4,8 +4,8 @@
   "title": "Organic Selfhood",
   "definition": "The understanding that an individual is a part of a larger ecosystem, playing a role in the cycling of nutrients and the growth of life.",
   "type": "Concept",
-  "domain": "Philosophy of Biology",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy of Biology",
   "proofs": [
     {
       "type": "conversation_extraction",

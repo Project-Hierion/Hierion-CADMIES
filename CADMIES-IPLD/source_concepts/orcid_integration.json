@@ -4,8 +4,8 @@
   "title": "Orcid Integration",
   "definition": "The integration of ORCID (Open Researcher and Contributor ID) into a system to enable verification of user identities and enhance trust in knowledge contributions.",
   "type": "Concept",
-  "domain": "Information Technology",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Information Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Trust Through Verification",
   "definition": "The process of establishing trust in a system through verification of identity and claims.",
   "type": "Concept",
-  "domain": "Cybersecurity",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Cybersecurity",
   "proofs": [
     {
       "type": "conversation_extraction",

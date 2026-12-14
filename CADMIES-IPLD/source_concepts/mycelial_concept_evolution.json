@@ -4,8 +4,8 @@
   "title": "Mycelial Concept Evolution",
   "definition": "The process where a concept in CADMIES undergoes iterative enrichment from multiple gardeners, creating a version chain where each subsequent version supersedes the previous one.",
   "type": "Concept",
-  "domain": "CADMIES_Methodology",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "CADMIES_Methodology",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Autonomous System Failure",
   "definition": "A concept that encapsulates the idea of a system, in this case ORCID, failing to operate independently as expected due to an error or issue.",
   "type": "Concept",
-  "domain": "Technology",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

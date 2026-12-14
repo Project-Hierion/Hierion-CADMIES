@@ -4,8 +4,8 @@
   "title": "Liability Allocation",
   "definition": "The distribution of responsibility for financial loss or harm, especially in a legal or business context.",
   "type": "Concept",
-  "domain": "Law and Business",
-  "subdomain": "",
+  "domain": "Economics",
+  "subdomain": "Law and Business",
   "proofs": [
     {
       "type": "conversation_extraction",

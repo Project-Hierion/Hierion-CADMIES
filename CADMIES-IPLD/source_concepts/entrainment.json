@@ -4,8 +4,8 @@
   "title": "Entrainment",
   "definition": "The process by which two or more systems come to vibrate in harmony.",
   "type": "Concept",
-  "domain": "Physics and Music",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Physics and Music",
   "proofs": [
     {
       "type": "conversation_extraction",

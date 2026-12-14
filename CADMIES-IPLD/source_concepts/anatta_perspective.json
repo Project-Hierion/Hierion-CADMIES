@@ -4,8 +4,8 @@
   "title": "Anatta Perspective",
   "definition": "The Buddhist understanding of 'not-self,' emphasizing that an individual's identity is transient and composed of interdependent parts, rather than a permanent entity.",
   "type": "Concept",
-  "domain": "Religion & Philosophy",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Religion & Philosophy",
   "proofs": [
     {
       "type": "conversation_extraction",

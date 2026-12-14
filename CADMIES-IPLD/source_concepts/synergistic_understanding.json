@@ -4,8 +4,8 @@
   "title": "Synergistic Understanding",
   "definition": "The concept of gaining new insights by merging disciplines and combining unique perspectives, leading to a synergy greater than the sum of their individual contributions.",
   "type": "Concept",
-  "domain": "Interdisciplinary Science",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Interdisciplinary Science",
   "proofs": [
     {
       "type": "conversation_extraction",

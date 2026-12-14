@@ -4,8 +4,8 @@
   "title": "Integrated Intelligent Architecture",
   "definition": "The integration of AI technologies into a broader intelligent system that leverages the unique capabilities of each technology.",
   "type": "Concept",
-  "domain": "Artificial Intelligence, Software Architecture",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Artificial Intelligence, Software Architecture",
   "proofs": [
     {
       "type": "conversation_extraction",

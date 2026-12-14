@@ -4,8 +4,8 @@
   "title": "Autonomous Concept Mining",
   "definition": "The process of discovering, extracting, and integrating new concepts from various data sources without human intervention.",
   "type": "Concept",
-  "domain": "Computer_Science",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Computer_Science",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Technical Frustration Paradox",
   "definition": "The paradoxical experience of struggling with basic tasks due to environmental factors while attempting to engage in complex, abstract conversations.",
   "type": "Concept",
-  "domain": "Technology and Human Interaction",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Technology and Human Interaction",
   "proofs": [
     {
       "type": "conversation_extraction",

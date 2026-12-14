@@ -4,8 +4,8 @@
   "title": "Obsidian Sop Architecture",
   "definition": "The structured layout and navigation principles of a standard operating procedure (SOP) vault in Obsidian, focusing on organization and ease of use.",
   "type": "Concept",
-  "domain": "Technology",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

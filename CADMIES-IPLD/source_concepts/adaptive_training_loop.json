@@ -4,8 +4,8 @@
   "title": "Adaptive Training Loop",
   "definition": "A continuous iterative process that optimizes a model by adapting to new data, evaluating performance, and refining the model based on the results.",
   "type": "Concept",
-  "domain": "Machine Learning",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Machine Learning",
   "proofs": [
     {
       "type": "conversation_extraction",

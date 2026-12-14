@@ -4,8 +4,8 @@
   "title": "Impact Of Social Dynamics",
   "definition": "The role of social contexts and interactions in shaping understanding, decision-making, and the evolution of knowledge in various disciplines.",
   "type": "Concept",
-  "domain": "Sociology of Science",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Sociology of Science",
   "proofs": [
     {
       "type": "conversation_extraction",

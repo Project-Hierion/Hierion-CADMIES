@@ -4,8 +4,8 @@
   "title": "Ai Collaboration",
   "definition": "The utilization of artificial intelligence technologies for the development and enhancement of collaborative knowledge systems.",
   "type": "Concept",
-  "domain": "Technology",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

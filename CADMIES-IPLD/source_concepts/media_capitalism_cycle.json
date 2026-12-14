@@ -4,8 +4,8 @@
   "title": "Media Capitalism Cycle",
   "definition": "The recurring cycle of media distribution and consumption, from physical scarcity to digital gold rush to streaming rent-seeking trap and back to physical.",
   "type": "Concept",
-  "domain": "Sociology and Economics",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Sociology and Economics",
   "proofs": [
     {
       "type": "conversation_extraction",

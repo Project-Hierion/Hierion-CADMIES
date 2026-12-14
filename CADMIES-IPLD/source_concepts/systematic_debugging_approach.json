@@ -4,8 +4,8 @@
   "title": "Systematic Debugging Approach",
   "definition": "A structured and systematic approach to identify and resolve bugs and issues in a project, following a logical order to ensure complete fixes and reducing the likelihood of reintroducing errors.",
   "type": "Concept",
-  "domain": "Software Development",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Development",
   "proofs": [
     {
       "type": "conversation_extraction",
@@ -23,7 +23,9 @@
     "license": "CC BY-SA 4.0",
     "purpose": "educational",
     "supersedes": null,
-    "superseded_by": null
+    "superseded_by": null,
+    "status": "deprecated",
+    "deprecation_reason": "Ops/logistics debris, not durable knowledge (2026-12-14 curation)"
   },
   "relationships": {
     "builds_upon": [],

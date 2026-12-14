@@ -4,8 +4,8 @@
   "title": "Nutrient Deficiency Symbiosis",
   "definition": "A concept exploring the shared symptoms and effects of nutrient deficiencies in plants and humans, highlighting the symbiotic relationship between the biological worlds.",
   "type": "Concept",
-  "domain": "Biology, Physiology",
-  "subdomain": "",
+  "domain": "Biology",
+  "subdomain": "Biology, Physiology",
   "proofs": [
     {
       "type": "conversation_extraction",

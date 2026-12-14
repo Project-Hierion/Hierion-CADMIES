@@ -4,8 +4,8 @@
   "title": "Multifunctional Smart Opener",
   "definition": "An enhanced garage door opener with multiple advanced features for convenience, security, and stealth, incorporating technology for charging, communication, and data storage.",
   "type": "Concept",
-  "domain": "Engineering",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Engineering",
   "proofs": [
     {
       "type": "conversation_extraction",

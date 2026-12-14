@@ -4,8 +4,8 @@
   "title": "Containerized Development And Deployment",
   "definition": "A software development and deployment method that uses containers to ensure consistency, portability, and scalability.",
   "type": "Concept",
-  "domain": "Software Development",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Development",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Decentralized Knowledge Transfer",
   "definition": "The concept of transferring knowledge from centralized repositories to decentralized networks, enabling discoverability and resilience.",
   "type": "Concept",
-  "domain": "Technology",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

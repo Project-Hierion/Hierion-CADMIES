@@ -4,8 +4,8 @@
   "title": "Vr Ego",
   "definition": "The concept of the ego as a purposefully designed virtual reality feature intended to enhance the universe's self-awareness and exploration.",
   "type": "Concept",
-  "domain": "Philosophy of Consciousness",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy of Consciousness",
   "proofs": [
     {
       "type": "conversation_extraction",

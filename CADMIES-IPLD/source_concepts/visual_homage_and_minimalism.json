@@ -4,8 +4,8 @@
   "title": "Visual Homage And Minimalism",
   "definition": "The art of creating a meaningful symbolic representation while minimizing unnecessary text and visual clutter.",
   "type": "Concept",
-  "domain": "Design",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Design",
   "proofs": [
     {
       "type": "conversation_extraction",

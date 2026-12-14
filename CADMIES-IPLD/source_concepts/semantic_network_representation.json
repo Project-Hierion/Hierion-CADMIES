@@ -4,8 +4,8 @@
   "title": "Semantic Network Representation",
   "definition": "A graphical representation of a system of concepts, their relationships, and their attributes, often used to visualize complex interconnected ideas.",
   "type": "Concept",
-  "domain": "Information Science",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Information Science",
   "proofs": [
     {
       "type": "conversation_extraction",

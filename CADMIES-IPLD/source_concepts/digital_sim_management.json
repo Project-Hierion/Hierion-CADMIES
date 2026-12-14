@@ -4,8 +4,8 @@
   "title": "Digital Sim Management",
   "definition": "The process of handling eSIM profiles during a factory reset on a Samsung device.",
   "type": "Concept",
-  "domain": "Technology",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Rag System",
   "definition": "An AI system that understands the semantic meaning behind a query, enabling it to surface relevant notes even if none of them contain those precise words.",
   "type": "Concept",
-  "domain": "Technology",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

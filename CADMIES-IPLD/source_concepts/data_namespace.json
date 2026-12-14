@@ -4,8 +4,8 @@
   "title": "Data Namespace",
   "definition": "A unique identifier that organizes and separates data within a decentralized network.",
   "type": "Concept",
-  "domain": "Data Science",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Data Science",
   "proofs": [
     {
       "type": "conversation_extraction",

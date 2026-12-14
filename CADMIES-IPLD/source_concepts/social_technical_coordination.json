@@ -4,8 +4,8 @@
   "title": "Social Technical Coordination",
   "definition": "The process of aligning the interests and actions of different social and technical actors to achieve a shared goal.",
   "type": "Concept",
-  "domain": "Sociology and Technology",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Sociology and Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

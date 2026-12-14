@@ -4,8 +4,8 @@
   "title": "Data Retention Strategy",
   "definition": "A policy that determines how long data is kept and managed over time.",
   "type": "Concept",
-  "domain": "Information Technology",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Information Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

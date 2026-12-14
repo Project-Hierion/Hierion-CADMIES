@@ -4,8 +4,8 @@
   "title": "Symbiotic Development",
   "definition": "The concept of utilizing an existing resource or project for further development rather than starting fresh.",
   "type": "Concept",
-  "domain": "Software Development",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Development",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Cadmies Interface Design",
   "definition": "The architectural design of the CADMIES graphical interface that facilitates interaction with the CADMIES IPLD philosophical concept system.",
   "type": "Concept",
-  "domain": "Software Engineering",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Engineering",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Plate Tectonics And Earthquakes",
   "definition": "The movement of Earth's lithospheric plates and the subsequent formation of continents, oceans, mountains, earthquakes, and volcanoes, which has fundamental implications for geology and seismology.",
   "type": "Concept",
-  "domain": "Geology, Physics",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Geology, Physics",
   "proofs": [
     {
       "type": "conversation_extraction",

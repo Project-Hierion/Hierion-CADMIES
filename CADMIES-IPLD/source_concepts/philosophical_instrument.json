@@ -4,8 +4,8 @@
   "title": "Philosophical Instrument",
   "definition": "A tool or system that serves a philosophical purpose, combining functional utility with deeper philosophical insights.",
   "type": "Concept",
-  "domain": "Philosophy and Technology",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy and Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

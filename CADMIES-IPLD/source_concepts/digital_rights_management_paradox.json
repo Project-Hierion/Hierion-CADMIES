@@ -4,8 +4,8 @@
   "title": "Digital Rights Management Paradox",
   "definition": "The paradoxical situation where the act of legally owning digital media requires violating copyright laws due to digital rights management techniques.",
   "type": "Concept",
-  "domain": "Law and Technology",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Law and Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

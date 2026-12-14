@@ -4,8 +4,8 @@
   "title": "Humor As A Veil Of Truth",
   "definition": "The concept that humor and pop culture serve as Trojan horses, smuggling profound truth past the defenses of the ego and the cynical mind.",
   "type": "Concept",
-  "domain": "Philosophy and Pop Culture",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy and Pop Culture",
   "proofs": [
     {
       "type": "conversation_extraction",

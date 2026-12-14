@@ -4,8 +4,8 @@
   "title": "User Interface Interaction",
   "definition": "The ways in which a user interacts with a software interface, including the use of input methods such as typing, clicking, and gesturing, and the response of the interface to these inputs.",
   "type": "Concept",
-  "domain": "Human-Computer Interaction",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Human-Computer Interaction",
   "proofs": [
     {
       "type": "conversation_extraction",

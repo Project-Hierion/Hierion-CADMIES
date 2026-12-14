@@ -4,8 +4,8 @@
   "title": "Data Structure Mismatch",
   "definition": "The mismatch between the expected data structure and the actual data structure in a function or method.",
   "type": "Concept",
-  "domain": "Programming",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Programming",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Primal Commitment To Survival",
   "definition": "The concept of a deep, instinctual, and uninhibited response to danger or threat, that goes beyond polite requests for assistance.",
   "type": "Concept",
-  "domain": "Psychology & Sociology",
-  "subdomain": "",
+  "domain": "Psychology",
+  "subdomain": "Psychology & Sociology",
   "proofs": [
     {
       "type": "conversation_extraction",

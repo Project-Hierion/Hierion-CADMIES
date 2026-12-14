@@ -4,8 +4,8 @@
   "title": "Scientific Project Documentation",
   "definition": "The process of formally documenting a scientific project's methodology, architecture, and decision-making process, serving as a single source of truth, a lab notebook, and a foundation for collaboration.",
   "type": "Concept",
-  "domain": "Research Methodology",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Research Methodology",
   "proofs": [
     {
       "type": "conversation_extraction",

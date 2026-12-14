@@ -4,8 +4,8 @@
   "title": "Gui Backup Architecture",
   "definition": "The design and structure of a graphical user interface (GUI) for managing and executing backup operations.",
   "type": "Concept",
-  "domain": "Software Engineering",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Engineering",
   "proofs": [
     {
       "type": "conversation_extraction",

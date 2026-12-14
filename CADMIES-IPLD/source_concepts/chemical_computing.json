@@ -4,8 +4,8 @@
   "title": "Chemical Computing",
   "definition": "A novel computing paradigm that utilizes chemical reactions and substances to perform computations, storage, and communication, thereby integrating computation with data in a seamless manner.",
   "type": "Concept",
-  "domain": "Chemistry & Physics",
-  "subdomain": "",
+  "domain": "Chemistry",
+  "subdomain": "Chemistry & Physics",
   "proofs": [
     {
       "type": "conversation_extraction",

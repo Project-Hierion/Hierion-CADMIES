@@ -4,8 +4,8 @@
   "title": "Philosophical Bridge",
   "definition": "The philosophical bridge is a concept that represents the role of the LLM in connecting CADMIES's internal knowledge structure with the wider world of science and philosophy.",
   "type": "Concept",
-  "domain": "Philosophy, AI, Knowledge Representation",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, AI, Knowledge Representation",
   "proofs": [
     {
       "type": "conversation_extraction",

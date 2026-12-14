@@ -4,8 +4,8 @@
   "title": "User Interface Consistency",
   "definition": "The coherence and logical flow of elements in a user interface, ensuring clarity and ease of use.",
   "type": "Concept",
-  "domain": "Human-Computer Interaction",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Human-Computer Interaction",
   "proofs": [
     {
       "type": "conversation_extraction",

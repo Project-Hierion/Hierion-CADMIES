@@ -4,8 +4,8 @@
   "title": "Cloud Development Environment",
   "definition": "The practice of using cloud-based tools and platforms for coding, development, testing, and other software engineering activities, as opposed to using a local machine.",
   "type": "Concept",
-  "domain": "Software Engineering",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Engineering",
   "proofs": [
     {
       "type": "conversation_extraction",

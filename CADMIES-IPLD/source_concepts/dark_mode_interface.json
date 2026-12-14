@@ -4,8 +4,8 @@
   "title": "Dark Mode Interface",
   "definition": "A user interface design that has a dark background, often with light or bright text and icons for better contrast and visibility, especially in low-light conditions.",
   "type": "Concept",
-  "domain": "Human-Computer Interaction",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Human-Computer Interaction",
   "proofs": [
     {
       "type": "conversation_extraction",

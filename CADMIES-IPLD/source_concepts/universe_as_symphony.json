@@ -4,8 +4,8 @@
   "title": "Universe As Symphony",
   "definition": "The idea that the universe follows a harmonious pattern, with celestial bodies and fundamental forces creating a symphony of vibrations.",
   "type": "Concept",
-  "domain": "Physics, Cosmology, Poetry",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Physics, Cosmology, Poetry",
   "proofs": [
     {
       "type": "conversation_extraction",

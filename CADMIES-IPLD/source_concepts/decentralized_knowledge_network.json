@@ -4,8 +4,8 @@
   "title": "Decentralized Knowledge Network",
   "definition": "A conceptual framework that combines distributed storage and search to create a network of interconnected knowledge nodes.",
   "type": "Concept",
-  "domain": "Technology",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

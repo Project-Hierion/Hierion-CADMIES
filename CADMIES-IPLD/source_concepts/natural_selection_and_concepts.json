@@ -4,8 +4,8 @@
   "title": "Natural Selection And Concepts",
   "definition": "The exploration of how natural selection, as a key concept in evolutionary biology, connects and relates to other concepts in the mycelium.",
   "type": "Concept",
-  "domain": "Biology, Philosophy, Epistemology",
-  "subdomain": "",
+  "domain": "Biology",
+  "subdomain": "Biology, Philosophy, Epistemology",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Somatic Mantra",
   "definition": "A resonant, sustained sound that represents a conscious model of the cosmos, symbolizing Big Bang, Expansion, Heat Death, and Dissolution back into the quantum field.",
   "type": "Concept",
-  "domain": "Philosophy, Yoga",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Yoga",
   "proofs": [
     {
       "type": "conversation_extraction",

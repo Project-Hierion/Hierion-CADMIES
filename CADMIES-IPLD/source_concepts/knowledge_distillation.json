@@ -4,8 +4,8 @@
   "title": "Knowledge Distillation",
   "definition": "The process of extracting, preserving, and sharing the underlying patterns and relationships from data, separate from the raw data itself, to enable reproducibility, verification, and extension of insights.",
   "type": "Concept",
-  "domain": "Interdisciplinary",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Interdisciplinary",
   "proofs": [
     {
       "type": "conversation_extraction",

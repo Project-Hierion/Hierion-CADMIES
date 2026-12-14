@@ -4,8 +4,8 @@
   "title": "Web Presentation Evolution",
   "definition": "The concept of the continuous evolution and improvement of a website's visual presentation.",
   "type": "Concept",
-  "domain": "Design",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Design",
   "proofs": [
     {
       "type": "conversation_extraction",

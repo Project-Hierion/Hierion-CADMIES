@@ -4,8 +4,8 @@
   "title": "The End Of Suffering",
   "definition": "The concept of eliminating or mitigating the root cause of suffering, ignorance, through the development of a global mind and technology.",
   "type": "Concept",
-  "domain": "Philosophy, Technology, Spirituality",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Technology, Spirituality",
   "proofs": [
     {
       "type": "conversation_extraction",

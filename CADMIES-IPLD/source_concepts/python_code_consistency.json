@@ -4,8 +4,8 @@
   "title": "Python Code Consistency",
   "definition": "The concept of ensuring consistency in Python code through versioning and proper import conventions.",
   "type": "Concept",
-  "domain": "Software Development",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Development",
   "proofs": [
     {
       "type": "conversation_extraction",

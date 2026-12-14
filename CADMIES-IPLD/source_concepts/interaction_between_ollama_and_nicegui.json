@@ -4,8 +4,8 @@
   "title": "Interaction Between Ollama And Nicegui",
   "definition": "The relationship between the Ollama language model server and the NiceGUI framework, including potential issues and solutions.",
   "type": "Concept",
-  "domain": "Software Engineering",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Engineering",
   "proofs": [
     {
       "type": "conversation_extraction",

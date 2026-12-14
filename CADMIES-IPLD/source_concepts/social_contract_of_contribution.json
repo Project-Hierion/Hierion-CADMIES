@@ -4,8 +4,8 @@
   "title": "Social Contract Of Contribution",
   "definition": "The unspoken agreement between project maintainers and contributors in open source: contributions are public and will be attributed, and contributors expect their work to be recognized.",
   "type": "Concept",
-  "domain": "Social Science",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Social Science",
   "proofs": [
     {
       "type": "conversation_extraction",

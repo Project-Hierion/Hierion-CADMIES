@@ -4,8 +4,8 @@
   "title": "Open Source Ecosystem",
   "definition": "The concept of an open-source ecosystem that leverages a free library to build a user community, and then offers premium services to meet the needs of that community.",
   "type": "Concept",
-  "domain": "Software Development",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Development",
   "proofs": [
     {
       "type": "conversation_extraction",

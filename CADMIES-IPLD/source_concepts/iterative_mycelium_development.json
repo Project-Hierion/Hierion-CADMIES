@@ -4,8 +4,8 @@
   "title": "Iterative Mycelium Development",
   "definition": "The process of improving a system through incremental changes and updates.",
   "type": "Concept",
-  "domain": "Software Development",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Development",
   "proofs": [
     {
       "type": "conversation_extraction",

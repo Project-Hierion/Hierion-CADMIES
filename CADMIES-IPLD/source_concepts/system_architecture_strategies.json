@@ -4,8 +4,8 @@
   "title": "System Architecture Strategies",
   "definition": "Diverse strategies employed in system design to ensure reliability, integrity, and security.",
   "type": "Concept",
-  "domain": "Systems Design",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Systems Design",
   "proofs": [
     {
       "type": "conversation_extraction",

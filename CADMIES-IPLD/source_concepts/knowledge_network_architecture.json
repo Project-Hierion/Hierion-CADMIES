@@ -4,8 +4,8 @@
   "title": "Knowledge Network Architecture",
   "definition": "The organizational structure that enables the interconnection and mutual learning of knowledge nodes within a system.",
   "type": "Concept",
-  "domain": "Philosophy, Knowledge Management",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Knowledge Management",
   "proofs": [
     {
       "type": "conversation_extraction",

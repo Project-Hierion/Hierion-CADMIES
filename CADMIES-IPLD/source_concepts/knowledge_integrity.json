@@ -4,8 +4,8 @@
   "title": "Knowledge Integrity",
   "definition": "The concept that the same knowledge always produces the same unique and verifiable identifier, ensuring data consistency and trustworthiness in a knowledge system.",
   "type": "Concept",
-  "domain": "Knowledge Systems",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Knowledge Systems",
   "proofs": [
     {
       "type": "conversation_extraction",

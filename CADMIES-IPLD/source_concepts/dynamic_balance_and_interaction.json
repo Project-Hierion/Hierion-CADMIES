@@ -4,8 +4,8 @@
   "title": "Dynamic Balance And Interaction",
   "definition": "The concept of dynamic balance and interaction highlights the interplay of forces, systems, and processes in maintaining equilibrium and enabling change.",
   "type": "Concept",
-  "domain": "Natural Sciences",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Natural Sciences",
   "proofs": [
     {
       "type": "conversation_extraction",

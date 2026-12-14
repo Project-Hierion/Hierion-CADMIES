@@ -4,8 +4,8 @@
   "title": "Mycelium Reference Clarity",
   "definition": "The concept of improving clarity in the mycelium knowledge system for unminted references.",
   "type": "Concept",
-  "domain": "Philosophy of Knowledge",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy of Knowledge",
   "proofs": [
     {
       "type": "conversation_extraction",

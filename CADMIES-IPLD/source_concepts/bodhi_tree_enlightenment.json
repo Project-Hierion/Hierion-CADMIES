@@ -4,8 +4,8 @@
   "title": "Bodhi Tree Enlightenment",
   "definition": "The profound, transformative realization under the Bodhi Tree that led to Buddha's Enlightenment and understanding of the Four Noble Truths.",
   "type": "Concept",
-  "domain": "Philosophy, Religion",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Religion",
   "proofs": [
     {
       "type": "conversation_extraction",

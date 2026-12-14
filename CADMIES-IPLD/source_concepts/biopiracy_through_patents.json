@@ -4,8 +4,8 @@
   "title": "Biopiracy Through Patents",
   "definition": "The use of patent law to control biological resources and restrict their use, sharing, and reproduction, often with devastating consequences for nature and communities.",
   "type": "Concept",
-  "domain": "Law and Ethics",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Law and Ethics",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Secure Local Development Practices",
   "definition": "The practices and guidelines that ensure secure and private development processes, especially when dealing with sensitive information.",
   "type": "Concept",
-  "domain": "Software Development",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Development",
   "proofs": [
     {
       "type": "conversation_extraction",

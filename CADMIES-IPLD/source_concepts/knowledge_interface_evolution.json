@@ -4,8 +4,8 @@
   "title": "Knowledge Interface Evolution",
   "definition": "The process by which a knowledge system transforms into a more functional and interactive interface, enhancing user experience and knowledge acquisition.",
   "type": "Concept",
-  "domain": "Technology",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

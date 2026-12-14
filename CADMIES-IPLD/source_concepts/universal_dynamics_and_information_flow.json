@@ -4,8 +4,8 @@
   "title": "Universal Dynamics And Information Flow",
   "definition": "The concept that the same formalisms of 'dynamics' and 'information flow' can be applied across all scales, from quantum to ecological.",
   "type": "Concept",
-  "domain": "Physics and Biology",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Physics and Biology",
   "proofs": [
     {
       "type": "conversation_extraction",

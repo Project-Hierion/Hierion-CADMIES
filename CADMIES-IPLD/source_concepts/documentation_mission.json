@@ -4,8 +4,8 @@
   "title": "Documentation Mission",
   "definition": "The purpose or goal of the documentation system, which is to preserve wisdom, enable excellence, and ensure continuity.",
   "type": "Concept",
-  "domain": "Documentation",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Documentation",
   "proofs": [
     {
       "type": "conversation_extraction",

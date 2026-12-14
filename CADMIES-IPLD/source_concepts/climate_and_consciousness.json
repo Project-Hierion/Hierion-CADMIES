@@ -4,8 +4,8 @@
   "title": "Climate And Consciousness",
   "definition": "The connection between the state of our planet's climate and human consciousness, particularly in relation to the recognition and mitigation of climate change.",
   "type": "Concept",
-  "domain": "Environmental Science and Philosophy",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Environmental Science and Philosophy",
   "proofs": [
     {
       "type": "conversation_extraction",

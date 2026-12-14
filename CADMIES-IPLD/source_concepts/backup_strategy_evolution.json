@@ -4,8 +4,8 @@
   "title": "Backup Strategy Evolution",
   "definition": "The development and improvement of a system's backup strategy over time, including daily, weekly, and monthly backup routines.",
   "type": "Concept",
-  "domain": "Information Technology",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Information Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Digital Rights And Star Trek Teleportation",
   "definition": "The exploration of the 'move, don't copy' argument in digital rights and its comparison to Star Trek's teleportation technology.",
   "type": "Concept",
-  "domain": "Law and Technology",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Law and Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

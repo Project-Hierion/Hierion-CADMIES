@@ -4,8 +4,8 @@
   "title": "Modular Application Design",
   "definition": "A software design approach that decomposes an application into separate, interchangeable components or modules, each with a distinct functionality.",
   "type": "Concept",
-  "domain": "Software Engineering",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Engineering",
   "proofs": [
     {
       "type": "conversation_extraction",

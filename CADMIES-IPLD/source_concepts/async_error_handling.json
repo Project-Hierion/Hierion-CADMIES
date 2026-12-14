@@ -4,8 +4,8 @@
   "title": "Async Error Handling",
   "definition": "The concept of asynchronous error handling in the context of a chat interface that uses a language learning model (LLM) with a long generation time.",
   "type": "Concept",
-  "domain": "Software Engineering",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Engineering",
   "proofs": [
     {
       "type": "conversation_extraction",

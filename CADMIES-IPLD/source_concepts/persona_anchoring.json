@@ -4,8 +4,8 @@
   "title": "Persona Anchoring",
   "definition": "The process of anchoring a machine learning model's generated responses to a specific persona during fine-tuning.",
   "type": "Concept",
-  "domain": "AI Ethics",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "AI Ethics",
   "proofs": [
     {
       "type": "conversation_extraction",

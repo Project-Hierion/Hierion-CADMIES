@@ -4,8 +4,8 @@
   "title": "Multi Tab Interface",
   "definition": "A user interface design with multiple tabs or pages that can be switched between, allowing for separate yet integrated functionality.",
   "type": "Concept",
-  "domain": "User Experience",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "User Experience",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Seasonal Cycles In Astronomy",
   "definition": "A misconception in astronomy about the relationship between Earth's distance from the sun and the seasons.",
   "type": "Concept",
-  "domain": "Astronomy",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Astronomy",
   "proofs": [
     {
       "type": "conversation_extraction",

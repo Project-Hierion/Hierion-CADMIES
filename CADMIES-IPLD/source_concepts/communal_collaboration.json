@@ -4,8 +4,8 @@
   "title": "Communal Collaboration",
   "definition": "The concept of leveraging a collective effort to achieve a common goal, utilizing the unique skills and resources of each individual within a community.",
   "type": "Concept",
-  "domain": "Organizational Behavior",
-  "subdomain": "",
+  "domain": "Psychology",
+  "subdomain": "Organizational Behavior",
   "proofs": [
     {
       "type": "conversation_extraction",

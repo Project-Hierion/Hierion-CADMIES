@@ -4,8 +4,8 @@
   "title": "Systemic Interdependence",
   "definition": "The relationship between various components in a system such that the functioning of each component relies on the functioning of other components.",
   "type": "Concept",
-  "domain": "Systems Design",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Systems Design",
   "proofs": [
     {
       "type": "conversation_extraction",

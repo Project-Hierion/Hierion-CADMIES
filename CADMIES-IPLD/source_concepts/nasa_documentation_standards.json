@@ -4,8 +4,8 @@
   "title": "Nasa Documentation Standards",
   "definition": "A set of guidelines and rules for creating scientific documentation that adheres to NASA standards.",
   "type": "Concept",
-  "domain": "Documentation",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Documentation",
   "proofs": [
     {
       "type": "conversation_extraction",

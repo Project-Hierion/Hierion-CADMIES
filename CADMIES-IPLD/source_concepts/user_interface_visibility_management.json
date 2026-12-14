@@ -4,8 +4,8 @@
   "title": "User Interface Visibility Management",
   "definition": "The process of managing the visibility of different elements in a user interface to improve user experience and functionality.",
   "type": "Concept",
-  "domain": "User Experience Design",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "User Experience Design",
   "proofs": [
     {
       "type": "conversation_extraction",

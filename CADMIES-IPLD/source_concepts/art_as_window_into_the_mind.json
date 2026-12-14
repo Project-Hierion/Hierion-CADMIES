@@ -4,8 +4,8 @@
   "title": "Art As Window Into The Mind",
   "definition": "The idea that art is a reflection of the artist's vision, thoughts, and mental processes, providing insights into their unique way of seeing the world.",
   "type": "Concept",
-  "domain": "Aesthetics",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Aesthetics",
   "proofs": [
     {
       "type": "conversation_extraction",

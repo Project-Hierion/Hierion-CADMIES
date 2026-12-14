@@ -4,8 +4,8 @@
   "title": "Entanglement Paradox",
   "definition": "The paradoxical nature of quantum entanglement, where particles become correlated and can instantaneously affect each other regardless of distance.",
   "type": "Concept",
-  "domain": "Quantum Mechanics",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Quantum Mechanics",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Quality Assurance In Documentation",
   "definition": "The practice of ensuring documentation is accurate, complete, and up-to-date through a systematic process of review and testing.",
   "type": "Concept",
-  "domain": "Documentation",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Documentation",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Content Addressed Conversation",
   "definition": "The concept of representing an entire conversation as a single Content Identifier (CID) in a Merkle Directed Acyclic Graph (DAG) structure, allowing for efficient and secure data storage and retrieval.",
   "type": "Concept",
-  "domain": "Distributed Systems",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Distributed Systems",
   "proofs": [
     {
       "type": "conversation_extraction",

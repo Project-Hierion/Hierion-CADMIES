@@ -4,8 +4,8 @@
   "title": "Log Parsing Robustness",
   "definition": "The ability of a system to correctly and consistently parse log files, even when the format changes or logs are malformed.",
   "type": "Concept",
-  "domain": "Software Engineering",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Engineering",
   "proofs": [
     {
       "type": "conversation_extraction",

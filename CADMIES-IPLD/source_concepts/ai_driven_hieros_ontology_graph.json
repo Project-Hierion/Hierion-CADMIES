@@ -4,8 +4,8 @@
   "title": "Ai Driven Hieros Ontology Graph",
   "definition": "A massive, collaboratively built and maintained Hieros Ontology Graph (HOG) powered by AI to create a universal translator for scientific concepts.",
   "type": "Concept",
-  "domain": "Artificial Intelligence, Science",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Artificial Intelligence, Science",
   "proofs": [
     {
       "type": "conversation_extraction",

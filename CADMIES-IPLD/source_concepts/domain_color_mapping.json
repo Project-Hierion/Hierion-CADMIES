@@ -4,8 +4,8 @@
   "title": "Domain Color Mapping",
   "definition": "A systematic mapping of different domains to unique and visually distinguishable colors.",
   "type": "Concept",
-  "domain": "Design",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Design",
   "proofs": [
     {
       "type": "conversation_extraction",

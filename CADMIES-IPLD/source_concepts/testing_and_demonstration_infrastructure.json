@@ -4,8 +4,8 @@
   "title": "Testing And Demonstration Infrastructure",
   "definition": "The infrastructure used to test and demonstrate a system's functionality in a controlled environment.",
   "type": "Concept",
-  "domain": "Software Development",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Development",
   "proofs": [
     {
       "type": "conversation_extraction",

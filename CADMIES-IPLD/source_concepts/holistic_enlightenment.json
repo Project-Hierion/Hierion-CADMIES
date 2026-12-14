@@ -4,8 +4,8 @@
   "title": "Holistic Enlightenment",
   "definition": "The idea that enlightenment is not just a cognitive event but an integrated state of being, where all aspects of one's life are in harmony.",
   "type": "Concept",
-  "domain": "Philosophy of Buddhism",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy of Buddhism",
   "proofs": [
     {
       "type": "conversation_extraction",

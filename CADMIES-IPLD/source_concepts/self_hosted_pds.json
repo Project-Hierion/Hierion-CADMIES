@@ -4,8 +4,8 @@
   "title": "Self Hosted Pds",
   "definition": "The decision to self-host a Personal Data Store (PDS) for the Project Hierion, aligned with open-source values and ensuring full control.",
   "type": "Concept",
-  "domain": "Infrastructure",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Infrastructure",
   "proofs": [
     {
       "type": "conversation_extraction",

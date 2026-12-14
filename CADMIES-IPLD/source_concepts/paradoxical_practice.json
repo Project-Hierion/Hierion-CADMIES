@@ -4,8 +4,8 @@
   "title": "Paradoxical Practice",
   "definition": "The principle that practicing cessation while consuming can be a paradox that resolves in the doing, allowing for direct insight into the nature of craving.",
   "type": "Concept",
-  "domain": "Buddhist Philosophy",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Buddhist Philosophy",
   "proofs": [
     {
       "type": "conversation_extraction",

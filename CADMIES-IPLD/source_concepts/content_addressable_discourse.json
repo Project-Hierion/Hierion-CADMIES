@@ -4,8 +4,8 @@
   "title": "Content Addressable Discourse",
   "definition": "The concept of content-addressable discourse, where concepts are identified and accessed through their unique content or semantic meaning, rather than arbitrary labels or identifiers.",
   "type": "Concept",
-  "domain": "Information_Science",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Information_Science",
   "proofs": [
     {
       "type": "conversation_extraction",

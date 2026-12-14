@@ -4,8 +4,8 @@
   "title": "Digital Sovereignty",
   "definition": "The ability and right to independently control and manage one's digital identity, data, and devices.",
   "type": "Concept",
-  "domain": "Technology and Philosophy",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Technology and Philosophy",
   "proofs": [
     {
       "type": "conversation_extraction",

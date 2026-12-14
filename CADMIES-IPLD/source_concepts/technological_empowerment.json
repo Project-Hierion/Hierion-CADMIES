@@ -4,8 +4,8 @@
   "title": "Technological Empowerment",
   "definition": "The concept of individuals reclaiming control over their data and technology, creating alternatives to corporate monopolies.",
   "type": "Concept",
-  "domain": "Social and Technology",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Social and Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Optimal Model Usage",
   "definition": "The strategy of selecting and utilizing AI models based on their size, complexity, and intended role, considering available hardware resources and task requirements.",
   "type": "Concept",
-  "domain": "Artificial_Intelligence",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Artificial_Intelligence",
   "proofs": [
     {
       "type": "conversation_extraction",

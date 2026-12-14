@@ -4,8 +4,8 @@
   "title": "Digital Intelligence Assisted Evolution",
   "definition": "The concept of human evolution, powered and accelerated by digital intelligence and technology.",
   "type": "Concept",
-  "domain": "Philosophy and Technology",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy and Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

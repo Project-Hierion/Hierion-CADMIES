@@ -4,8 +4,8 @@
   "title": "User Interface Organization",
   "definition": "The method of organizing the components of a user interface to enhance usability and user experience.",
   "type": "Concept",
-  "domain": "Human-Computer Interaction",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Human-Computer Interaction",
   "proofs": [
     {
       "type": "conversation_extraction",

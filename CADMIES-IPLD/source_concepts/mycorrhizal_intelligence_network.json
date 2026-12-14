@@ -4,8 +4,8 @@
   "title": "Mycorrhizal Intelligence Network",
   "definition": "A decentralized knowledge management system that stores and interconnects verifiable scientific and philosophical concepts using a content-addressed system based on biological mycorrhizal networks.",
   "type": "Concept",
-  "domain": "Information Science",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Information Science",
   "proofs": [
     {
       "type": "conversation_extraction",

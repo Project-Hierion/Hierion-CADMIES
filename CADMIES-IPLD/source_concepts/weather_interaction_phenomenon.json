@@ -4,8 +4,8 @@
   "title": "Weather Interaction Phenomenon",
   "definition": "A unique weather phenomenon resulting from the interaction between Pacific and Canadian atmospheric systems affecting Texas.",
   "type": "Concept",
-  "domain": "Meteorology",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Meteorology",
   "proofs": [
     {
       "type": "conversation_extraction",

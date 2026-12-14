@@ -4,8 +4,8 @@
   "title": "User Experience Design",
   "definition": "The process of enhancing user satisfaction and ease of use through the creation of user interfaces and user experiences.",
   "type": "Concept",
-  "domain": "Design",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Design",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Async Callback Support",
   "definition": "The ability of a system to handle asynchronous callbacks in its event-driven architecture.",
   "type": "Concept",
-  "domain": "Software_Engineering",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software_Engineering",
   "proofs": [
     {
       "type": "conversation_extraction",

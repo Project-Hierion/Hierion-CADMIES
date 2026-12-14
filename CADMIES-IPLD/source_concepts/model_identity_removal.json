@@ -4,8 +4,8 @@
   "title": "Model Identity Removal",
   "definition": "The process of surgically removing the identity of a language model, allowing it to be used as a generic model without any personal bias or specific personality.",
   "type": "Concept",
-  "domain": "Machine Learning",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Machine Learning",
   "proofs": [
     {
       "type": "conversation_extraction",

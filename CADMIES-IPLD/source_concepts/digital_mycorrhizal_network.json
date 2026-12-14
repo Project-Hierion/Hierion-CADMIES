@@ -4,8 +4,8 @@
   "title": "Digital Mycorrhizal Network",
   "definition": "A digital representation of a mycorrhizal network where 'concepts' are nodes and their relationships form the edges.",
   "type": "Concept",
-  "domain": "Artificial Intelligence, Computer Science",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Artificial Intelligence, Computer Science",
   "proofs": [
     {
       "type": "conversation_extraction",

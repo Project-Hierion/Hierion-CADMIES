@@ -4,8 +4,8 @@
   "title": "Legal Strategy For Digital Media",
   "definition": "A coherent and principled legal strategy to challenge the fundamental injustice of digital copyright law, focusing on the use of Declaratory Judgment.",
   "type": "Concept",
-  "domain": "Law",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Law",
   "proofs": [
     {
       "type": "conversation_extraction",

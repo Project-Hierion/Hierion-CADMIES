@@ -4,8 +4,8 @@
   "title": "Emergent Patterns In Complex Systems",
   "definition": "The observation that complex patterns and behaviors emerge from the interactions of simpler components within a system.",
   "type": "Concept",
-  "domain": "Complex Systems",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Complex Systems",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Resonant Pitch",
   "definition": "The specific pitch or frequency that aligns with the fundamental vibration of existence, allowing for attunement and transformation.",
   "type": "Concept",
-  "domain": "Physics, Music, Spirituality",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Physics, Music, Spirituality",
   "proofs": [
     {
       "type": "conversation_extraction",

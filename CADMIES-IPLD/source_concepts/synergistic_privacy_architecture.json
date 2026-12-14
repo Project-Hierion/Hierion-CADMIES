@@ -4,8 +4,8 @@
   "title": "Synergistic Privacy Architecture",
   "definition": "A privacy architecture that leverages directory-level visibility, plausible deniability, and capability-based access to enhance data security and user control.",
   "type": "Concept",
-  "domain": "Cybersecurity",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Cybersecurity",
   "proofs": [
     {
       "type": "conversation_extraction",

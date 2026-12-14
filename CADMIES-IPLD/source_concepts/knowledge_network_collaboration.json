@@ -4,8 +4,8 @@
   "title": "Knowledge Network Collaboration",
   "definition": "The concept of collaborative knowledge sharing and production within a network, as exemplified by Project Hierion's relationship with the Matadisco decentralized data discovery network.",
   "type": "Concept",
-  "domain": "Collaboration",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Collaboration",
   "proofs": [
     {
       "type": "conversation_extraction",

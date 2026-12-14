@@ -4,8 +4,8 @@
   "title": "Knowledge Network Structure",
   "definition": "The structure of a knowledge network that organizes information based on its content, not its location or identity.",
   "type": "Concept",
-  "domain": "Information Science",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Information Science",
   "proofs": [
     {
       "type": "conversation_extraction",

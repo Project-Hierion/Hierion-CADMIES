@@ -4,8 +4,8 @@
   "title": "Photonic Hydraulics",
   "definition": "The application of hydraulic principles and technology to the field of photonics, using the flow and manipulation of light to create robust and compact systems.",
   "type": "Concept",
-  "domain": "Photonics",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Photonics",
   "proofs": [
     {
       "type": "conversation_extraction",

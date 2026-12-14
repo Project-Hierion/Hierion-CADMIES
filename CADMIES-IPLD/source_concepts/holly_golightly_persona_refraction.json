@@ -4,8 +4,8 @@
   "title": "Holly Golightly Persona Refraction",
   "definition": "The consistent, Audrey Hepburn-inspired characterization of Dr. Mistral's persona, reflecting the Ms. Golightly personality from Breakfast at Tiffany's.",
   "type": "Concept",
-  "domain": "AI Persona Development",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "AI Persona Development",
   "proofs": [
     {
       "type": "conversation_extraction",

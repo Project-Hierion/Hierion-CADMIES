@@ -4,8 +4,8 @@
   "title": "Automated Concept Harvesting",
   "definition": "The process of automatically extracting, validating, and minting new concepts from a conversation using an AI model.",
   "type": "Concept",
-  "domain": "AI & Philosophy",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "AI & Philosophy",
   "proofs": [
     {
       "type": "conversation_extraction",

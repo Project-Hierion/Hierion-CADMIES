@@ -4,8 +4,8 @@
   "title": "Resonant Biosphere",
   "definition": "The concept of the Earth's biosphere, including all living organisms, acting as a resonant system, influenced and influencing cosmic resonances to evolve complex life and consciousness.",
   "type": "Concept",
-  "domain": "Biology & Cosmology",
-  "subdomain": "",
+  "domain": "Biology",
+  "subdomain": "Biology & Cosmology",
   "proofs": [
     {
       "type": "conversation_extraction",

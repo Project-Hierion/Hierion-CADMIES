@@ -4,8 +4,8 @@
   "title": "Version Mismatch",
   "definition": "A situation where the installed version and saved version of a software library or package differ, leading to compatibility issues.",
   "type": "Concept",
-  "domain": "Software Engineering",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Engineering",
   "proofs": [
     {
       "type": "conversation_extraction",

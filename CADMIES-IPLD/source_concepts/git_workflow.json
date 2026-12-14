@@ -4,8 +4,8 @@
   "title": "Git Workflow",
   "definition": "A series of steps and commands used to interact with a Git repository and manage changes to the codebase.",
   "type": "Concept",
-  "domain": "Software Development",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Development",
   "proofs": [
     {
       "type": "conversation_extraction",

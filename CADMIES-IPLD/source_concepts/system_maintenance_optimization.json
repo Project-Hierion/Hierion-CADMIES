@@ -4,8 +4,8 @@
   "title": "System Maintenance Optimization",
   "definition": "The process of enhancing the efficiency and reliability of a system through regular maintenance and optimization techniques.",
   "type": "Concept",
-  "domain": "Software Engineering",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Engineering",
   "proofs": [
     {
       "type": "conversation_extraction",

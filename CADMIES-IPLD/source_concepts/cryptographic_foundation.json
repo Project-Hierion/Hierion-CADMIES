@@ -4,8 +4,8 @@
   "title": "Cryptographic Foundation",
   "definition": "The use of cryptography to establish a permanent and verifiable foundation for a digital system, ensuring its security, integrity, and authenticity.",
   "type": "Concept",
-  "domain": "Cryptography",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Cryptography",
   "proofs": [
     {
       "type": "conversation_extraction",

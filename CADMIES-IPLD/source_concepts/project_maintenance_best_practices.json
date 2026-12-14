@@ -4,8 +4,8 @@
   "title": "Project Maintenance Best Practices",
   "definition": "The optimal strategies and techniques to keep a project well-organized, functional, and up-to-date.",
   "type": "Concept",
-  "domain": "Software Development",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Development",
   "proofs": [
     {
       "type": "conversation_extraction",

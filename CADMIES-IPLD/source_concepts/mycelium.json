@@ -4,8 +4,8 @@
   "title": "Mycelium",
   "definition": "A living and digital network that connects concepts, ideas, and tools, growing and evolving like a biological mycelium.",
   "type": "Concept",
-  "domain": "Computer Science & Biology",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Computer Science & Biology",
   "proofs": [
     {
       "type": "conversation_extraction",

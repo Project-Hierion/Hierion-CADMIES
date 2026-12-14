@@ -4,8 +4,8 @@
   "title": "Minimalist User Interface",
   "definition": "A user interface design approach that emphasizes simplicity, clarity, and functionality, often utilizing a clean, uncluttered layout.",
   "type": "Concept",
-  "domain": "Human-Computer Interaction",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Human-Computer Interaction",
   "proofs": [
     {
       "type": "conversation_extraction",

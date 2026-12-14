@@ -4,8 +4,8 @@
   "title": "Git Ignored Concept Sync",
   "definition": "The process of ensuring that all blocks in a blockstore are properly synchronized between different systems, especially when some files are ignored by Git.",
   "type": "Concept",
-  "domain": "Version Control",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Version Control",
   "proofs": [
     {
       "type": "conversation_extraction",

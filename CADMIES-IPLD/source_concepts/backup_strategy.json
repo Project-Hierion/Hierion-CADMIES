@@ -4,8 +4,8 @@
   "title": "Backup Strategy",
   "definition": "A plan to protect and restore data. It encompasses frequency, retention, and error handling.",
   "type": "Concept",
-  "domain": "Systems Administration",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Systems Administration",
   "proofs": [
     {
       "type": "conversation_extraction",

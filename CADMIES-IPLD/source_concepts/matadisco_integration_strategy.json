@@ -4,8 +4,8 @@
   "title": "Matadisco Integration Strategy",
   "definition": "A structured approach to integrate datasets and concepts into Matadisco, focusing on authentication, publishing strategy, and rate limit handling.",
   "type": "Concept",
-  "domain": "Information Technology",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Information Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

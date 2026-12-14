@@ -4,8 +4,8 @@
   "title": "Ocean As Physical Display",
   "definition": "The ocean is a physical manifestation of cosmic forces, acting as a diaphragm, holographic interface, and sympathetic resonator for the universe's vibrations.",
   "type": "Concept",
-  "domain": "Physics, Oceanography, Poetry",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Physics, Oceanography, Poetry",
   "proofs": [
     {
       "type": "conversation_extraction",

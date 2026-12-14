@@ -4,8 +4,8 @@
   "title": "Incognito Buddha",
   "definition": "A fully enlightened individual who lives among ordinary people without being recognized as such.",
   "type": "Concept",
-  "domain": "Religion & Spirituality",
-  "subdomain": "",
+  "domain": "Spirituality",
+  "subdomain": "Religion & Spirituality",
   "proofs": [
     {
       "type": "conversation_extraction",

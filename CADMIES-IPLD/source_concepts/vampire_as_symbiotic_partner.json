@@ -4,8 +4,8 @@
   "title": "Vampire As Symbiotic Partner",
   "definition": "The perspective that a vampire and its host form a symbiotic relationship, with the vampire providing benefits to the host over time.",
   "type": "Concept",
-  "domain": "Biology & Mythology",
-  "subdomain": "",
+  "domain": "Biology",
+  "subdomain": "Biology & Mythology",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Compassionate Warrior",
   "definition": "The ideal of meeting frustrations and irritations with fearless, gentle attention instead of suppression or aggression.",
   "type": "Concept",
-  "domain": "Psychology/Philosophy",
-  "subdomain": "",
+  "domain": "Psychology",
+  "subdomain": "Psychology/Philosophy",
   "proofs": [
     {
       "type": "conversation_extraction",

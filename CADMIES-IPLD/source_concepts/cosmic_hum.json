@@ -4,8 +4,8 @@
   "title": "Cosmic Hum",
   "definition": "A low-frequency, constant vibration perceived by Elian Voss in his titanium-alloy femur, which he discovers is a structured pattern of gravitational waves that functions as an interstellar navigation chart.",
   "type": "Concept",
-  "domain": "Physics, Astronomy",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Physics, Astronomy",
   "proofs": [
     {
       "type": "conversation_extraction",

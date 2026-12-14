@@ -4,8 +4,8 @@
   "title": "Digital Experience Copyright",
   "definition": "A challenge to the traditional copyright regime that argues digital experiences should be regulated differently than physical objects.",
   "type": "Concept",
-  "domain": "Law and Technology",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Law and Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

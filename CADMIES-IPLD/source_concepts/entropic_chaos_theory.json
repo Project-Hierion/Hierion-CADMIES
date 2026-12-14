@@ -4,8 +4,8 @@
   "title": "Entropic Chaos Theory",
   "definition": "A theoretical perspective that explores the relationship between consciousness, psychedelic experiences, and the shift from order to maximum disorder in the brain, with insights drawn from system entropy, neural cascades, and the collapse of the ego.",
   "type": "Concept",
-  "domain": "Philosophy of Mind and Consciousness",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy of Mind and Consciousness",
   "proofs": [
     {
       "type": "conversation_extraction",

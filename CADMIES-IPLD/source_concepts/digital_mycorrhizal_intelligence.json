@@ -4,8 +4,8 @@
   "title": "Digital Mycorrhizal Intelligence",
   "definition": "The concept of digital mycorrhizal intelligence refers to the interconnected, interdependent, and mutually beneficial relationships between digital entities in a networked system, inspired by the mycorrhizal connections found in nature.",
   "type": "Concept",
-  "domain": "Philosophy of Technology and Computing",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy of Technology and Computing",
   "proofs": [
     {
       "type": "conversation_extraction",

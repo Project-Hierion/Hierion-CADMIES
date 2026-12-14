@@ -4,8 +4,8 @@
   "title": "Cryptographic Mycorrhizal Synthesis",
   "definition": "The synthesis of cryptographic certainty with organic connection in a philosophical instrument, bridging human cognition with machine verification, historical endurance with future evolution.",
   "type": "Concept",
-  "domain": "Philosophy, Technology",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Sft Data Quality Alignment",
   "definition": "The importance of high-quality, style-consistent Supervised Fine-Tuning (SFT) data that aligns with the target personality for successful character/personality training.",
   "type": "Concept",
-  "domain": "Machine Learning",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Machine Learning",
   "proofs": [
     {
       "type": "conversation_extraction",

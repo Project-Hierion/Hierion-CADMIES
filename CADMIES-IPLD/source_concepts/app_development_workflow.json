@@ -4,8 +4,8 @@
   "title": "App Development Workflow",
   "definition": "The series of steps and processes used to create, test, and distribute a software application.",
   "type": "Concept",
-  "domain": "Software Development",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Development",
   "proofs": [
     {
       "type": "conversation_extraction",

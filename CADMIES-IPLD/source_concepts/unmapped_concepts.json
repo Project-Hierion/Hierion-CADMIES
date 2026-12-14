@@ -4,8 +4,8 @@
   "title": "Unmapped Concepts",
   "definition": "Concepts in a knowledge system that have not been connected to other concepts via relationships.",
   "type": "Concept",
-  "domain": "Knowledge Systems",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Knowledge Systems",
   "proofs": [
     {
       "type": "conversation_extraction",

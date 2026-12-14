@@ -4,8 +4,8 @@
   "title": "Interactivity In Visualizations",
   "definition": "The concept of enhancing visualizations through interactive elements to provide more context and understanding to users.",
   "type": "Concept",
-  "domain": "Design",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Design",
   "proofs": [
     {
       "type": "conversation_extraction",

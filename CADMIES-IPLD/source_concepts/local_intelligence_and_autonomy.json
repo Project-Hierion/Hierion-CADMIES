@@ -4,8 +4,8 @@
   "title": "Local Intelligence And Autonomy",
   "definition": "The concept of utilizing local computation resources to enable intelligence and autonomy in a system, such as Willie the Librarian, without relying on external cloud services.",
   "type": "Concept",
-  "domain": "Artificial Intelligence, Computing",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Artificial Intelligence, Computing",
   "proofs": [
     {
       "type": "conversation_extraction",

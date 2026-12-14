@@ -4,8 +4,8 @@
   "title": "Courageous Connection",
   "definition": "The drive of an enlightened individual to connect and communicate their insights, breaking the traditional solitary nature of Paccekabuddhas.",
   "type": "Concept",
-  "domain": "Philosophy, Spirituality",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Spirituality",
   "proofs": [
     {
       "type": "conversation_extraction",

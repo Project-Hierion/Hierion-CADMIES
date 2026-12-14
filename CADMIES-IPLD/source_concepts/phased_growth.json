@@ -4,8 +4,8 @@
   "title": "Phased Growth",
   "definition": "The structured and progressive development of a system over distinct phases.",
   "type": "Concept",
-  "domain": "Systems Design",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Systems Design",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Fedora Silverblue Containerization",
   "definition": "An immutable operating system that utilizes containerization for development tooling.",
   "type": "Concept",
-  "domain": "Operating Systems",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Operating Systems",
   "proofs": [
     {
       "type": "conversation_extraction",

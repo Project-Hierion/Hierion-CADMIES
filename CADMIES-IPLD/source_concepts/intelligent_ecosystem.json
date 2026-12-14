@@ -4,8 +4,8 @@
   "title": "Intelligent Ecosystem",
   "definition": "A system of interconnected, intelligent components that can evolve, adapt, and distribute information.",
   "type": "Concept",
-  "domain": "Technology",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

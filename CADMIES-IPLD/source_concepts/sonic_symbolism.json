@@ -4,8 +4,8 @@
   "title": "Sonic Symbolism",
   "definition": "The use of sound to symbolically represent or connect with universal concepts, processes, or experiences.",
   "type": "Concept",
-  "domain": "Philosophy, Music, Spirituality",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Music, Spirituality",
   "proofs": [
     {
       "type": "conversation_extraction",

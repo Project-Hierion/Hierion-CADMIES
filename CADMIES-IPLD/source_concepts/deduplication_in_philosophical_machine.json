@@ -4,8 +4,8 @@
   "title": "Deduplication In Philosophical Machine",
   "definition": "The process of eliminating duplicate or near-duplicate concepts before they are minted into a philosophical machine.",
   "type": "Concept",
-  "domain": "Philosophy and Machine Learning",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy and Machine Learning",
   "proofs": [
     {
       "type": "conversation_extraction",

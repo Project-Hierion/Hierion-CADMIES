@@ -4,8 +4,8 @@
   "title": "Concept Interpretation Methodology",
   "definition": "The process of interpreting and extracting high-level concepts from text data, prioritizing quality over quantity, and preferring unified philosophical concepts over granular pieces.",
   "type": "Concept",
-  "domain": "Artificial Intelligence, Philosophy",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Artificial Intelligence, Philosophy",
   "proofs": [
     {
       "type": "conversation_extraction",

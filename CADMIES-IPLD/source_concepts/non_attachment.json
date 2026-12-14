@@ -4,8 +4,8 @@
   "title": "Non Attachment",
   "definition": "The practice of letting go of attachment to experiences, emotions, or objects, allowing for a more liberated relationship with them.",
   "type": "Concept",
-  "domain": "Buddhist Philosophy",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Buddhist Philosophy",
   "proofs": [
     {
       "type": "conversation_extraction",

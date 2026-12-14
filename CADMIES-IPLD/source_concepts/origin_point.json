@@ -4,8 +4,8 @@
   "title": "Origin Point",
   "definition": "The starting point or source of something, such as the beginning of a map, cosmic journey, or even existence itself.",
   "type": "Concept",
-  "domain": "Cosmology & Cartography",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Cosmology & Cartography",
   "proofs": [
     {
       "type": "conversation_extraction",

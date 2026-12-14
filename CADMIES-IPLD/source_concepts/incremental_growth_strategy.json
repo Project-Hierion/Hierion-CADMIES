@@ -4,8 +4,8 @@
   "title": "Incremental Growth Strategy",
   "definition": "A strategy for knowledge system development that involves making incremental improvements and additions over time, rather than attempting to complete a project in one large step.",
   "type": "Concept",
-  "domain": "Systems Design",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Systems Design",
   "proofs": [
     {
       "type": "conversation_extraction",

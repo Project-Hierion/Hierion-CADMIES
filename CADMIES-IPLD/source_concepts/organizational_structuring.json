@@ -4,8 +4,8 @@
   "title": "Organizational Structuring",
   "definition": "The process of organizing datasets into clear sections or categories based on specific criteria, such as date of release, type of content, or language.",
   "type": "Concept",
-  "domain": "Data Management",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Data Management",
   "proofs": [
     {
       "type": "conversation_extraction",

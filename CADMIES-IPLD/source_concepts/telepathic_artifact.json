@@ -4,8 +4,8 @@
   "title": "Telepathic Artifact",
   "definition": "A concept that explains how art can transport viewers into the psychological state of the artist during the creation process.",
   "type": "Concept",
-  "domain": "Art_History",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Art_History",
   "proofs": [
     {
       "type": "conversation_extraction",

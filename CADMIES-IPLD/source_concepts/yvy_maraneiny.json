@@ -4,8 +4,8 @@
   "title": "Yvy Maraneiny",
   "definition": "The Guarani concept of the Land Without Evil, a paradise believed to exist geographically that was sought by migrations, transforming the Guarani culture and spiritual practice.",
   "type": "Concept",
-  "domain": "Anthropology, Philosophy",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Anthropology, Philosophy",
   "proofs": [
     {
       "type": "conversation_extraction",

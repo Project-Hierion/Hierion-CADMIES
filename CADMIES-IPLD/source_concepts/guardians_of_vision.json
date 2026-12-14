@@ -4,8 +4,8 @@
   "title": "Guardians Of Vision",
   "definition": "A system of stewardship designed to perpetuate a project's core values, resilient to human fallibility and aligned with its mission.",
   "type": "Concept",
-  "domain": "Organizational Governance",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Organizational Governance",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Greenhouse Effect And Climate Change",
   "definition": "The warming of Earth's surface due to the trapping of heat by atmospheric gases, leading to climate change.",
   "type": "Concept",
-  "domain": "Climate Science",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Climate Science",
   "proofs": [
     {
       "type": "conversation_extraction",

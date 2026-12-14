@@ -4,8 +4,8 @@
   "title": "Note Taking Philosophy",
   "definition": "A philosophical perspective on note-taking practices, with a focus on maintaining a fluid and interconnected network of knowledge.",
   "type": "Concept",
-  "domain": "Information Science",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Information Science",
   "proofs": [
     {
       "type": "conversation_extraction",

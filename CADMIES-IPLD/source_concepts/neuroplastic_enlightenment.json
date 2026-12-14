@@ -4,8 +4,8 @@
   "title": "Neuroplastic Enlightenment",
   "definition": "The transformation of the brain through consistent practice of the Eightfold Path leading to the realization of Nibb\u0101na.",
   "type": "Concept",
-  "domain": "Philosophy, Neuroscience",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Neuroscience",
   "proofs": [
     {
       "type": "conversation_extraction",

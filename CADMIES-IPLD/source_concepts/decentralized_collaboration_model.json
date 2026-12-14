@@ -4,8 +4,8 @@
   "title": "Decentralized Collaboration Model",
   "definition": "A model of collaboration in a decentralized environment that leverages the benefits of a coordination point without central control.",
   "type": "Concept",
-  "domain": "Organizational Theory",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Organizational Theory",
   "proofs": [
     {
       "type": "conversation_extraction",

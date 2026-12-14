@@ -4,8 +4,8 @@
   "title": "Three Tier Difficulty Levels",
   "definition": "A structured approach to explain a concept in three different levels of complexity, from beginner to expert.",
   "type": "Concept",
-  "domain": "Education",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Education",
   "proofs": [
     {
       "type": "conversation_extraction",

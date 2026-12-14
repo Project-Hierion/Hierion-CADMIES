@@ -4,8 +4,8 @@
   "title": "Async Programming Lifecycle",
   "definition": "The process of creating, executing, and managing asynchronous operations in a program, including exception handling and task cancellation.",
   "type": "Concept",
-  "domain": "Programming",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Programming",
   "proofs": [
     {
       "type": "conversation_extraction",

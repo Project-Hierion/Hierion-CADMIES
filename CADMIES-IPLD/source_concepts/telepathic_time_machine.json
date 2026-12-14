@@ -4,8 +4,8 @@
   "title": "Telepathic Time Machine",
   "definition": "A philosophical interpretation of great art as a telepathic connection to the moment of its conception, transcending time and creating an immortal experience shared between artist and viewer.",
   "type": "Concept",
-  "domain": "Art & Aesthetics",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Art & Aesthetics",
   "proofs": [
     {
       "type": "conversation_extraction",

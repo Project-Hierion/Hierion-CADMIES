@@ -4,8 +4,8 @@
   "title": "Resilient Knowledge Network",
   "definition": "A robust system of interconnected knowledge sources, built on principles of self-sufficiency, integrity, and organic growth.",
   "type": "Concept",
-  "domain": "Philosophy of Knowledge and Technology",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy of Knowledge and Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

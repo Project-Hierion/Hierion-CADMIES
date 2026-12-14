@@ -4,8 +4,8 @@
   "title": "Async Callbacks",
   "definition": "The ability for asynchronous functions to be called directly in a callback context without explicit handling of asyncio tasks.",
   "type": "Concept",
-  "domain": "Software_Engineering",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software_Engineering",
   "proofs": [
     {
       "type": "conversation_extraction",

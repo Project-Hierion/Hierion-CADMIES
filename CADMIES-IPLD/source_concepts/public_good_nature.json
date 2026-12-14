@@ -4,8 +4,8 @@
   "title": "Public Good Nature",
   "definition": "The nature of a resource that is both non-excludable and non-rivalrous, with benefits that are enjoyed by all and not easily captured by market forces.",
   "type": "Concept",
-  "domain": "Philosophy, Economics",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Economics",
   "proofs": [
     {
       "type": "conversation_extraction",

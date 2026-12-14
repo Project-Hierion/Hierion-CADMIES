@@ -4,8 +4,8 @@
   "title": "Continual Merging Strategy",
   "definition": "A strategy for combining LoRAs (Layer-wise Adaptive Quantization) to avoid catastrophic forgetting by merging them sequentially instead of stacking them.",
   "type": "Concept",
-  "domain": "Machine Learning",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Machine Learning",
   "proofs": [
     {
       "type": "conversation_extraction",

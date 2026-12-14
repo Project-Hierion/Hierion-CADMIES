@@ -4,8 +4,8 @@
   "title": "Version Compatibility Challenges",
   "definition": "The concept of challenges that arise when using different versions of a software package due to breaking changes.",
   "type": "Concept",
-  "domain": "Software Development",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Development",
   "proofs": [
     {
       "type": "conversation_extraction",

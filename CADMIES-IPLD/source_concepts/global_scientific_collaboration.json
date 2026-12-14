@@ -4,8 +4,8 @@
   "title": "Global Scientific Collaboration",
   "definition": "The concept of facilitating scientific collaboration on a global scale, addressing potential legal and political risks to ensure the project's success and ethical conduct.",
   "type": "Concept",
-  "domain": "Social Sciences",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Social Sciences",
   "proofs": [
     {
       "type": "conversation_extraction",

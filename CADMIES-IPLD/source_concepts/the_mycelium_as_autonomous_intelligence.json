@@ -4,8 +4,8 @@
   "title": "The Mycelium As Autonomous Intelligence",
   "definition": "The philosophical concept that the mycelium, a network of interconnected fungal filaments, can exhibit autonomous intelligence and agency.",
   "type": "Concept",
-  "domain": "Philosophy of Biology, Artificial Intelligence",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy of Biology, Artificial Intelligence",
   "proofs": [
     {
       "type": "conversation_extraction",

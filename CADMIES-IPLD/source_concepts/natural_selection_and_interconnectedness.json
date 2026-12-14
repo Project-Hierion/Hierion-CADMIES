@@ -4,8 +4,8 @@
   "title": "Natural Selection And Interconnectedness",
   "definition": "Natural selection as a biological process and its connections to other concepts in the field of consciousness and the universe.",
   "type": "Concept",
-  "domain": "Biology & Philosophy",
-  "subdomain": "",
+  "domain": "Biology",
+  "subdomain": "Biology & Philosophy",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Ui Element Management",
   "definition": "The organization and manipulation of user interface elements in a software application.",
   "type": "Concept",
-  "domain": "Software Development",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Development",
   "proofs": [
     {
       "type": "conversation_extraction",

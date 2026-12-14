@@ -4,8 +4,8 @@
   "title": "Hierarchical Learning",
   "definition": "A conceptual model that breaks down complex tasks into simpler, more manageable subtasks, each addressed by a different layer or module of the learning system.",
   "type": "Concept",
-  "domain": "Machine Learning",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Machine Learning",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Digital Movement Argument",
   "definition": "The legal argument that digital file transfer does not constitute copying if the original file is destroyed in the process.",
   "type": "Concept",
-  "domain": "Legal Theory and Philosophy",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Legal Theory and Philosophy",
   "proofs": [
     {
       "type": "conversation_extraction",

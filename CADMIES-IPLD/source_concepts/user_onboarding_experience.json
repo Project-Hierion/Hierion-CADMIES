@@ -4,8 +4,8 @@
   "title": "User Onboarding Experience",
   "definition": "The overall experience new users have when interacting with CADMIES, from installation to initial use.",
   "type": "Concept",
-  "domain": "User Experience Design",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "User Experience Design",
   "proofs": [
     {
       "type": "conversation_extraction",

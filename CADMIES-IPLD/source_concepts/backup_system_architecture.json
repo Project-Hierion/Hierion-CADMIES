@@ -4,8 +4,8 @@
   "title": "Backup System Architecture",
   "definition": "The conceptual structure of a multi-tiered backup system with a centralized configuration, two sources, and a state management system.",
   "type": "Concept",
-  "domain": "Computing",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Computing",
   "proofs": [
     {
       "type": "conversation_extraction",

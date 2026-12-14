@@ -4,8 +4,8 @@
   "title": "Preference Pair Generation",
   "definition": "The process of creating a dataset consisting of preference pairs (a chosen response and rejected responses) for training a language model, focusing on minimizing drifts in the generated responses.",
   "type": "Concept",
-  "domain": "Machine Learning",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Machine Learning",
   "proofs": [
     {
       "type": "conversation_extraction",

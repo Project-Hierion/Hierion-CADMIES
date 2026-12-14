@@ -4,8 +4,8 @@
   "title": "Instruction Following Datasets Diversity",
   "definition": "The variety of instruction-following datasets used in the field of machine learning for training and evaluating language models.",
   "type": "Concept",
-  "domain": "Machine Learning",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Machine Learning",
   "proofs": [
     {
       "type": "conversation_extraction",

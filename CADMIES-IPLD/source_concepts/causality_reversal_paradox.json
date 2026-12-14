@@ -4,8 +4,8 @@
   "title": "Causality Reversal Paradox",
   "definition": "The concept that the ordinary relationship between cause and effect breaks down in extreme environments, such as near black holes, potentially leading to paradoxes and the blurring of our understanding of reality.",
   "type": "Concept",
-  "domain": "Philosophy & Physics",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy & Physics",
   "proofs": [
     {
       "type": "conversation_extraction",

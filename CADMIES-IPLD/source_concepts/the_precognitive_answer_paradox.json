@@ -4,8 +4,8 @@
   "title": "The Precognitive Answer Paradox",
   "definition": "The phenomenon where two knowledge nodes are connected in a way that the answer exists before the question is consciously recognized.",
   "type": "Concept",
-  "domain": "Philosophy of Knowledge",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy of Knowledge",
   "proofs": [
     {
       "type": "conversation_extraction",

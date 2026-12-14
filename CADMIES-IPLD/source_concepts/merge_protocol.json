@@ -4,8 +4,8 @@
   "title": "Merge Protocol",
   "definition": "The safe procedure for combining multiple LoRA adapters into the base model to create a deployable GGUF.",
   "type": "Concept",
-  "domain": "Machine Learning",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Machine Learning",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Holistic Sonic Alchemy",
   "definition": "The transformative power of AUM as a deep, slow, resonant sound that re-tunes the body and mind from dissonance to resonance.",
   "type": "Concept",
-  "domain": "Philosophy of Sound",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy of Sound",
   "proofs": [
     {
       "type": "conversation_extraction",

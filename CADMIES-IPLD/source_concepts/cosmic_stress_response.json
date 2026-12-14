@@ -4,8 +4,8 @@
   "title": "Cosmic Stress Response",
   "definition": "The universal pattern of physical systems under chronic, extreme stress that leads to a sacrifice of long-term complexity and potential for a short-term survival fix.",
   "type": "Concept",
-  "domain": "Astronomy",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Astronomy",
   "proofs": [
     {
       "type": "conversation_extraction",

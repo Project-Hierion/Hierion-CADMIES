@@ -4,8 +4,8 @@
   "title": "Resonance As Foundation",
   "definition": "The concept that the fundamental structure of the universe and all its manifestations can be explained through the principle of resonance.",
   "type": "Concept",
-  "domain": "Physics and Metaphysics",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Physics and Metaphysics",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Vault Organization",
   "definition": "The systematic structure and categorization of information within the Scientific Obsidian Vault, including the creation of folders and notes for different types of content.",
   "type": "Concept",
-  "domain": "Information Management",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Information Management",
   "proofs": [
     {
       "type": "conversation_extraction",

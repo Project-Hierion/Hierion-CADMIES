@@ -4,8 +4,8 @@
   "title": "Dynamic Knowledge Representation",
   "definition": "The concept of representing and updating knowledge in a dynamic and adaptive manner, rather than statically embedding it.",
   "type": "Concept",
-  "domain": "Knowledge Representation",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Knowledge Representation",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Neuroplasticity As Spiritual Fulcrum",
   "definition": "The transformative power of neuroplasticity in reshaping the brain and thereby enabling spiritual awakening or enlightenment.",
   "type": "Concept",
-  "domain": "Philosophy, Neuroscience, Spirituality",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Neuroscience, Spirituality",
   "proofs": [
     {
       "type": "conversation_extraction",

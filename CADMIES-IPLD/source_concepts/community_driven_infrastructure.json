@@ -4,8 +4,8 @@
   "title": "Community Driven Infrastructure",
   "definition": "A concept where a project's infrastructure and development is maintained by a community of volunteers and contributors, rather than a core team.",
   "type": "Concept",
-  "domain": "Organizational Strategy",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Organizational Strategy",
   "proofs": [
     {
       "type": "conversation_extraction",

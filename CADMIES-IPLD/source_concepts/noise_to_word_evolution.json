@@ -4,8 +4,8 @@
   "title": "Noise To Word Evolution",
   "definition": "The evolution of sacred sounds from raw noise to meaningful words through cultural and personal interpretation.",
   "type": "Concept",
-  "domain": "Philosophy, Linguistics, Spirituality",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Linguistics, Spirituality",
   "proofs": [
     {
       "type": "conversation_extraction",

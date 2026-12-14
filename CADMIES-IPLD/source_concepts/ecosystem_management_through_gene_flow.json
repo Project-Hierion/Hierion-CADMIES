@@ -4,8 +4,8 @@
   "title": "Ecosystem Management Through Gene Flow",
   "definition": "The intentional cultivation of a diverse ecosystem to promote genetic health and robustness in its inhabitants.",
   "type": "Concept",
-  "domain": "Ecology, Genetics",
-  "subdomain": "",
+  "domain": "Ecology",
+  "subdomain": "Ecology, Genetics",
   "proofs": [
     {
       "type": "conversation_extraction",

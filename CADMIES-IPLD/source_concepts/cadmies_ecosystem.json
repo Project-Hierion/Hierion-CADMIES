@@ -4,8 +4,8 @@
   "title": "Cadmies Ecosystem",
   "definition": "The interconnected system of technologies and methodologies developed and utilized within the CADMIES knowledge system.",
   "type": "Concept",
-  "domain": "Technology",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

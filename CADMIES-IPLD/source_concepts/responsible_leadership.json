@@ -4,8 +4,8 @@
   "title": "Responsible Leadership",
   "definition": "The concept of having a leader who exhibits integrity, compassion for the Earth and its inhabitants, and a commitment to utilizing scientific knowledge for the betterment of life on Earth.",
   "type": "Concept",
-  "domain": "Leadership",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Leadership",
   "proofs": [
     {
       "type": "conversation_extraction",

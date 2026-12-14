@@ -4,8 +4,8 @@
   "title": "Curated Dataset Management",
   "definition": "The practice of organizing, maintaining, and presenting datasets in a structured and user-friendly manner to facilitate their discovery and usage.",
   "type": "Concept",
-  "domain": "Data Management",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Data Management",
   "proofs": [
     {
       "type": "conversation_extraction",

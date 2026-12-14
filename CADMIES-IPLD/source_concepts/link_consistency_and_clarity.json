@@ -4,8 +4,8 @@
   "title": "Link Consistency And Clarity",
   "definition": "The practice of maintaining a consistent and clear representation of links across different sections of a concept, with clear distinctions between resolved and unresolved links.",
   "type": "Concept",
-  "domain": "Software Development",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Development",
   "proofs": [
     {
       "type": "conversation_extraction",

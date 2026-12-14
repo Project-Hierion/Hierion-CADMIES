@@ -4,8 +4,8 @@
   "title": "Decentralized Knowledge Base",
   "definition": "A distributed and resilient knowledge base that leverages multiple nodes for various functions, ensuring data safety, accessibility, and functionality.",
   "type": "Concept",
-  "domain": "Technology",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

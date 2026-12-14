@@ -4,8 +4,8 @@
   "title": "Educational Integrity",
   "definition": "The practice of ensuring that the educational process is honest, accurate, and beneficial for all students and stakeholders.",
   "type": "Concept",
-  "domain": "Education",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Education",
   "proofs": [
     {
       "type": "conversation_extraction",

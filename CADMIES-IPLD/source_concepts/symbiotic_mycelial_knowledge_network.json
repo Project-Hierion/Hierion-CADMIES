@@ -4,8 +4,8 @@
   "title": "Symbiotic Mycelial Knowledge Network",
   "definition": "A knowledge network that operates on the principles of mycelial networks in nature, promoting symbiosis, intelligence, resilience, and the emergence of new insights.",
   "type": "Concept",
-  "domain": "Computer Science, Ecology, Philosophy",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Computer Science, Ecology, Philosophy",
   "proofs": [
     {
       "type": "conversation_extraction",

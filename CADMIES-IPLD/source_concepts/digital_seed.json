@@ -4,7 +4,7 @@
   "title": "Digital Seed",
   "definition": "The founding concept of the CADMIES mycelium: a single content-addressed unit of knowledge, planted to grow an interconnected ecosystem of understanding. Every concept in the library descends from this original encoding.",
   "type": "CoreConcept",
-  "domain": "Hierion",
+  "domain": "Philosophy",
   "subdomain": "Genesis",
   "proofs": [
     {
@@ -33,8 +33,8 @@
   },
   "difficulty_levels": {
     "beginner": "The first seed planted in the garden of knowledge. Everything else grew from here.",
-    "intermediate": "A digital seed is a unit of knowledge encoded so its address derives from its content — the same idea always lands at the same place, no matter who plants it or when.",
-    "expert": "Content-addressed genesis: the seed's meaning persists independent of its CID. The original block was lost with its blockstore, yet the concept survived through its source and lore — proof that knowledge, not its address, is what the mycelium preserves."
+    "intermediate": "A digital seed is a unit of knowledge encoded so its address derives from its content \u2014 the same idea always lands at the same place, no matter who plants it or when.",
+    "expert": "Content-addressed genesis: the seed's meaning persists independent of its CID. The original block was lost with its blockstore, yet the concept survived through its source and lore \u2014 proof that knowledge, not its address, is what the mycelium preserves."
   },
   "learning_path": {
     "prerequisites": [],

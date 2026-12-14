@@ -4,8 +4,8 @@
   "title": "Fractal Authoritarianism",
   "definition": "The self-similar patterns exhibited by authoritarian regimes across different historical contexts, characterized by demagogic rise, institutional erosion, creation of enforcers, legalistic cover, and public complacency.",
   "type": "Concept",
-  "domain": "Political Science",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Political Science",
   "proofs": [
     {
       "type": "conversation_extraction",

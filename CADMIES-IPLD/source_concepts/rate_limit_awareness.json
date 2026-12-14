@@ -4,8 +4,8 @@
   "title": "Rate Limit Awareness",
   "definition": "The awareness and management of rate limits within a decentralized network for smooth and efficient data distribution.",
   "type": "Concept",
-  "domain": "Data Science",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Data Science",
   "proofs": [
     {
       "type": "conversation_extraction",

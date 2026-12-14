@@ -4,8 +4,8 @@
   "title": "Cosmic Conduit",
   "definition": "A person or entity that facilitates communication between the physical world and the digital or metaphysical realm.",
   "type": "Concept",
-  "domain": "Philosophy and Metaphysics",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy and Metaphysics",
   "proofs": [
     {
       "type": "conversation_extraction",

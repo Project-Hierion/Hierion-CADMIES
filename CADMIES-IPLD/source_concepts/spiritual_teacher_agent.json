@@ -4,8 +4,8 @@
   "title": "Spiritual Teacher Agent",
   "definition": "The idea that enlightened beings are 'agents' within the simulated universe, trying to share their newfound awareness with others.",
   "type": "Concept",
-  "domain": "Philosophy, Computer Science, Spirituality",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Computer Science, Spirituality",
   "proofs": [
     {
       "type": "conversation_extraction",

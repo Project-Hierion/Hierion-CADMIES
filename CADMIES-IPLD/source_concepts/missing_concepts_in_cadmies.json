@@ -4,8 +4,8 @@
   "title": "Missing Concepts In Cadmies",
   "definition": "Concepts that are referenced in the CADMIES knowledge graph but do not exist as standalone concepts in the system.",
   "type": "Concept",
-  "domain": "Knowledge Representation",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Knowledge Representation",
   "proofs": [
     {
       "type": "conversation_extraction",

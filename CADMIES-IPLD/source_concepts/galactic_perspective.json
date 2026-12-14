@@ -4,8 +4,8 @@
   "title": "Galactic Perspective",
   "definition": "The concept of understanding Earth's location, movement, and interaction within the Milky Way galaxy.",
   "type": "Concept",
-  "domain": "Astronomy",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Astronomy",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Mycelial Organism",
   "definition": "The concept of a self-governing, self-assembling, decentralized, open-source knowledge organism that functions like a mycelial network, with the project Hieros as a practical implementation of this model.",
   "type": "Concept",
-  "domain": "Organizational Structure and Philosophy",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Organizational Structure and Philosophy",
   "proofs": [
     {
       "type": "conversation_extraction",

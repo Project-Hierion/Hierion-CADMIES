@@ -4,8 +4,8 @@
   "title": "Atmospheric Chaos Theory",
   "definition": "The concept that the Earth's atmosphere's chaotic movements and interactions of air masses can lead to significant weather patterns and phenomena.",
   "type": "Concept",
-  "domain": "Meteorology",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Meteorology",
   "proofs": [
     {
       "type": "conversation_extraction",

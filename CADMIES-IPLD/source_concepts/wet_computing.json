@@ -4,8 +4,8 @@
   "title": "Wet Computing",
   "definition": "A computing paradigm that mimics the brain's use of a fluid, chemical medium for information processing, allowing for adaptability, context-sensitivity, and energy efficiency.",
   "type": "Concept",
-  "domain": "Artificial Intelligence, Physics",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Artificial Intelligence, Physics",
   "proofs": [
     {
       "type": "conversation_extraction",

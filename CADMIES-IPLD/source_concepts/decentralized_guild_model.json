@@ -4,8 +4,8 @@
   "title": "Decentralized Guild Model",
   "definition": "A model for organizing a project based on a tiered system of volunteer roles, with increased responsibility and recognition, and using blockchain for transparency and accountability.",
   "type": "Concept",
-  "domain": "Organizational Management",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Organizational Management",
   "proofs": [
     {
       "type": "conversation_extraction",

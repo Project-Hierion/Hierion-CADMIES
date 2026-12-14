@@ -4,8 +4,8 @@
   "title": "Ai Animation Suite",
   "definition": "The use of a suite of AI tools to create animated short films.",
   "type": "Concept",
-  "domain": "Animation",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Animation",
   "proofs": [
     {
       "type": "conversation_extraction",

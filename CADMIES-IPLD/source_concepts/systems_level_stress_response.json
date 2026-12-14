@@ -4,8 +4,8 @@
   "title": "Systems Level Stress Response",
   "definition": "A conserved systems-level response where chronic stress leads to dysregulation of critical systems, increasing vulnerability to minor perturbations.",
   "type": "Concept",
-  "domain": "Physiology & Systems Theory",
-  "subdomain": "",
+  "domain": "Biology",
+  "subdomain": "Physiology & Systems Theory",
   "proofs": [
     {
       "type": "conversation_extraction",

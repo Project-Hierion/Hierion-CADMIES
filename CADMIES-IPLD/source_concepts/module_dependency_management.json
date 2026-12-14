@@ -4,8 +4,8 @@
   "title": "Module Dependency Management",
   "definition": "The process of managing and resolving dependencies for software projects, ensuring all necessary libraries and modules are installed and accessible.",
   "type": "Concept",
-  "domain": "Software Development",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Development",
   "proofs": [
     {
       "type": "conversation_extraction",

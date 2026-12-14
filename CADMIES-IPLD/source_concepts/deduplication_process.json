@@ -4,8 +4,8 @@
   "title": "Deduplication Process",
   "definition": "The process of identifying and removing duplicate or similar concepts from a list.",
   "type": "Concept",
-  "domain": "Data Science",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Data Science",
   "proofs": [
     {
       "type": "conversation_extraction",

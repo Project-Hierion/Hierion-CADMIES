@@ -4,8 +4,8 @@
   "title": "Knowledge Integration Framework",
   "definition": "A system that integrates scientific data across disciplines, enabling multi-scale analysis and discovery.",
   "type": "Concept",
-  "domain": "Science and Technology",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Science and Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

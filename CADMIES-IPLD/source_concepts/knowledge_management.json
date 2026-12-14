@@ -4,8 +4,8 @@
   "title": "Knowledge Management",
   "definition": "The process of creating, organizing, and sharing knowledge in a systematic and efficient manner.",
   "type": "Concept",
-  "domain": "Information Science",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Information Science",
   "proofs": [
     {
       "type": "conversation_extraction",

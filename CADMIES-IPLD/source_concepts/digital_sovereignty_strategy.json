@@ -4,8 +4,8 @@
   "title": "Digital Sovereignty Strategy",
   "definition": "A comprehensive approach to reclaiming control over digital devices and online privacy, focusing on disabling tracking, data harvesting, and unnecessary apps.",
   "type": "Concept",
-  "domain": "Digital Rights",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Digital Rights",
   "proofs": [
     {
       "type": "conversation_extraction",

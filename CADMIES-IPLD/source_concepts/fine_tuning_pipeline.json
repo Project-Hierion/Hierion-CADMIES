@@ -4,8 +4,8 @@
   "title": "Fine Tuning Pipeline",
   "definition": "The process of adapting a large language model (LLM) to a specific task or domain, consisting of dataset preparation, cloud GPU rental, LoRA training, GGUF export, and local deployment.",
   "type": "Concept",
-  "domain": "Machine Learning",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Machine Learning",
   "proofs": [
     {
       "type": "conversation_extraction",

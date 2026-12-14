@@ -4,8 +4,8 @@
   "title": "Metric Vs Imperial Thread Standard",
   "definition": "The contrast between metric thread standards, such as M6 x 1.0, and imperial thread standards, such as 1/4-20 UNC, which are incompatible and not interchangeable.",
   "type": "Concept",
-  "domain": "Mechanical Engineering",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Mechanical Engineering",
   "proofs": [
     {
       "type": "conversation_extraction",

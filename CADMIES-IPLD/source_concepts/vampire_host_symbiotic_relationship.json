@@ -4,8 +4,8 @@
   "title": "Vampire Host Symbiotic Relationship",
   "definition": "The complex and dynamic interdependence between a vampire and its host, characterized by mutual adaptation, negotiation, and strategic management over time.",
   "type": "Concept",
-  "domain": "Epistemology, Philosophy, Physics",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Epistemology, Philosophy, Physics",
   "proofs": [
     {
       "type": "conversation_extraction",

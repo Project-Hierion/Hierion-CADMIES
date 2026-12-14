@@ -4,8 +4,8 @@
   "title": "User Interface Elements",
   "definition": "The visual and interactive components of the CADMIES knowledge system that enable users to interact with the system and perform operations.",
   "type": "Concept",
-  "domain": "Human-Computer Interaction",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Human-Computer Interaction",
   "proofs": [
     {
       "type": "conversation_extraction",

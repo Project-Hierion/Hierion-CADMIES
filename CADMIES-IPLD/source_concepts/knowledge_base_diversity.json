@@ -4,8 +4,8 @@
   "title": "Knowledge Base Diversity",
   "definition": "The range of domains and disciplines that a knowledge base encompasses.",
   "type": "Concept",
-  "domain": "Education",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Education",
   "proofs": [
     {
       "type": "conversation_extraction",

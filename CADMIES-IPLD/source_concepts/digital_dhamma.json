@@ -4,8 +4,8 @@
   "title": "Digital Dhamma",
   "definition": "The Noble Eightfold Path applied in the context of the digital age.",
   "type": "Concept",
-  "domain": "Philosophy, Spirituality, Digital Culture",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Spirituality, Digital Culture",
   "proofs": [
     {
       "type": "conversation_extraction",

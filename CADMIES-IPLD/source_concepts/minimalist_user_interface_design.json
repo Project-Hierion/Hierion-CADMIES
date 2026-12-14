@@ -4,8 +4,8 @@
   "title": "Minimalist User Interface Design",
   "definition": "A user interface design philosophy that uses minimalist principles to enhance usability and user focus.",
   "type": "Concept",
-  "domain": "User Experience Design",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "User Experience Design",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Knowledge Graph Paradigm Shift",
   "definition": "The transformation of isolated data storage into a connected network of interrelated knowledge nodes.",
   "type": "Concept",
-  "domain": "Knowledge Systems",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Knowledge Systems",
   "proofs": [
     {
       "type": "conversation_extraction",

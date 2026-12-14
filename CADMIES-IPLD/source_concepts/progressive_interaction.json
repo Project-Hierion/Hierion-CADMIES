@@ -4,8 +4,8 @@
   "title": "Progressive Interaction",
   "definition": "A design approach that loads and displays data incrementally based on user interaction, to improve performance and user experience.",
   "type": "Concept",
-  "domain": "User Interface Design",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "User Interface Design",
   "proofs": [
     {
       "type": "conversation_extraction",

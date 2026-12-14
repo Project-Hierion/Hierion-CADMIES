@@ -4,8 +4,8 @@
   "title": "Ethical Knowledge Sharing",
   "definition": "The concept of sharing knowledge in an ethical and responsible manner, upholding the principles of the AGPLv3 with Commons Clause license.",
   "type": "Concept",
-  "domain": "Philosophy of Knowledge",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy of Knowledge",
   "proofs": [
     {
       "type": "conversation_extraction",

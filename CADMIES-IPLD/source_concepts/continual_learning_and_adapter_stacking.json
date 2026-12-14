@@ -4,8 +4,8 @@
   "title": "Continual Learning And Adapter Stacking",
   "definition": "The art of training and fine-tuning machine learning models to continuously learn and adapt to new tasks without forgetting previously learned information, especially in the context of stacking or merging multiple adapters.",
   "type": "Concept",
-  "domain": "Machine Learning",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Machine Learning",
   "proofs": [
     {
       "type": "conversation_extraction",

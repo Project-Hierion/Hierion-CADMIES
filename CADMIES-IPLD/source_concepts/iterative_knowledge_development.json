@@ -4,8 +4,8 @@
   "title": "Iterative Knowledge Development",
   "definition": "The concept of evolving knowledge through a series of iterative updates and refinements, rather than attempting to create a perfect version of the whole from the start.",
   "type": "Concept",
-  "domain": "Software Development",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Development",
   "proofs": [
     {
       "type": "conversation_extraction",

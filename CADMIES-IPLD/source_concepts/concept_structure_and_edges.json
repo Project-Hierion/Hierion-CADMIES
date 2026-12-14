@@ -4,8 +4,8 @@
   "title": "Concept Structure And Edges",
   "definition": "Understanding the structural organization and connection management of knowledge units within the CADMIES knowledge system.",
   "type": "Concept",
-  "domain": "Philosophy of Knowledge",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy of Knowledge",
   "proofs": [
     {
       "type": "conversation_extraction",

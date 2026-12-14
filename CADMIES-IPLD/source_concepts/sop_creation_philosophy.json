@@ -4,8 +4,8 @@
   "title": "Sop Creation Philosophy",
   "definition": "The philosophy and methodology behind the creation of Standard Operating Procedures (SOPs) that ensure clarity, completeness, and accessibility.",
   "type": "Concept",
-  "domain": "Organizational Structure",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Organizational Structure",
   "proofs": [
     {
       "type": "conversation_extraction",

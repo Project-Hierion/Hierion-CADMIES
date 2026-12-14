@@ -4,8 +4,8 @@
   "title": "Python Package Structure",
   "definition": "The organization of a Python project into a package, including the use of __init__.py, setup.py or pyproject.toml, and metadata.",
   "type": "Concept",
-  "domain": "Software Engineering",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Engineering",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Codespace Ipld System",
   "definition": "The concept of using Codespace for setting up, running, testing, and debugging an IPLD system.",
   "type": "Concept",
-  "domain": "Software Development",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Development",
   "proofs": [
     {
       "type": "conversation_extraction",

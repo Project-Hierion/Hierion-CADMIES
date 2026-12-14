@@ -4,8 +4,8 @@
   "title": "The Finding Out Dynamics",
   "definition": "The concept of experiencing significant consequences for a decision, ranging from personal to cosmic in scale.",
   "type": "Concept",
-  "domain": "Psychology and Metaphysics",
-  "subdomain": "",
+  "domain": "Psychology",
+  "subdomain": "Psychology and Metaphysics",
   "proofs": [
     {
       "type": "conversation_extraction",

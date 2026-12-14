@@ -4,8 +4,8 @@
   "title": "Alien Perception",
   "definition": "The unnerving ability of Cartograph, a stray cat on Elian's ship, to perceive and react to human activities and intentions in ways that suggest high-level intelligence or extraterrestrial origin.",
   "type": "Concept",
-  "domain": "Xenopsychology",
-  "subdomain": "",
+  "domain": "Psychology",
+  "subdomain": "Xenopsychology",
   "proofs": [
     {
       "type": "conversation_extraction",

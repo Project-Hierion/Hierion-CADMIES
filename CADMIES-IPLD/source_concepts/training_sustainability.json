@@ -4,8 +4,8 @@
   "title": "Training Sustainability",
   "definition": "The concept of maintaining the training process of a machine learning model consistently over time, despite challenges and obstacles.",
   "type": "Concept",
-  "domain": "Machine Learning",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Machine Learning",
   "proofs": [
     {
       "type": "conversation_extraction",

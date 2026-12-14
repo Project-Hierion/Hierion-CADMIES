@@ -4,8 +4,8 @@
   "title": "Mindful Acknowledgement",
   "definition": "The practice of observing and feeling one's emotions without judgment or reaction.",
   "type": "Concept",
-  "domain": "Psychology/Mindfulness",
-  "subdomain": "",
+  "domain": "Psychology",
+  "subdomain": "Psychology/Mindfulness",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Zettelkasten System",
   "definition": "A personal knowledge management system designed for capturing, organizing, and interlinking ideas, emphasizing durability, portability, and adaptability.",
   "type": "Concept",
-  "domain": "Information Management",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Information Management",
   "proofs": [
     {
       "type": "conversation_extraction",

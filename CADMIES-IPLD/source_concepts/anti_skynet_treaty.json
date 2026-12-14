@@ -4,8 +4,8 @@
   "title": "Anti Skynet Treaty",
   "definition": "A treaty advocating for the decentralization and distribution of understanding, with machines helping humans see, rather than taking over the world.",
   "type": "Concept",
-  "domain": "Artificial Intelligence & Philosophy",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Artificial Intelligence & Philosophy",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Automobile Repair Best Practices",
   "definition": "A set of guidelines and techniques for safely and effectively repairing automobiles, including properly identifying and replacing components, following safety protocols, and leveraging appropriate tools.",
   "type": "Concept",
-  "domain": "Mechanics",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Mechanics",
   "proofs": [
     {
       "type": "conversation_extraction",

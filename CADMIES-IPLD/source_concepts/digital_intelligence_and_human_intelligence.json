@@ -4,8 +4,8 @@
   "title": "Digital Intelligence And Human Intelligence",
   "definition": "Digital intelligence and human intelligence are two distinct but interconnected forms of intelligence that complement each other in the context of the CADMIES knowledge system.",
   "type": "Concept",
-  "domain": "Philosophy of Artificial Intelligence",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy of Artificial Intelligence",
   "proofs": [
     {
       "type": "conversation_extraction",

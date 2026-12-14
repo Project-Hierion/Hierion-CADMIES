@@ -4,8 +4,8 @@
   "title": "Calm Water Enlightenment",
   "definition": "The Buddhist metaphor for a tranquil, enlightened mind as still and clear as calm water.",
   "type": "Concept",
-  "domain": "Philosophy, Religion",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Religion",
   "proofs": [
     {
       "type": "conversation_extraction",

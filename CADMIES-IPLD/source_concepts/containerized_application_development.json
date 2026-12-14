@@ -4,8 +4,8 @@
   "title": "Containerized Application Development",
   "definition": "The practice of developing applications within containers to ensure portability and isolation.",
   "type": "Concept",
-  "domain": "Software Development, System Administration",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Development, System Administration",
   "proofs": [
     {
       "type": "conversation_extraction",

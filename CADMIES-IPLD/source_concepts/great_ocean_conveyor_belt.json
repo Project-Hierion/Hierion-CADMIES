@@ -4,8 +4,8 @@
   "title": "Great Ocean Conveyor Belt",
   "definition": "The global thermohaline circulation, a continuous movement of seawater driven by temperature and salinity gradients.",
   "type": "Concept",
-  "domain": "Oceanography",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Oceanography",
   "proofs": [
     {
       "type": "conversation_extraction",

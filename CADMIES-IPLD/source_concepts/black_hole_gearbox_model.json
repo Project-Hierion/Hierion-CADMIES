@@ -4,8 +4,8 @@
   "title": "Black Hole Gearbox Model",
   "definition": "A metaphorical concept representing a black hole as a cosmic gearbox, with the singularity as the high-torque, low-RPM engine and warped spacetime as the intervening gears.",
   "type": "Concept",
-  "domain": "Astronomy",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Astronomy",
   "proofs": [
     {
       "type": "conversation_extraction",

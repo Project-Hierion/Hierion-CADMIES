@@ -4,8 +4,8 @@
   "title": "Responsive User Interface",
   "definition": "An interface that builds content live and provides an ongoing user experience as data is processed and received.",
   "type": "Concept",
-  "domain": "User Interface Design",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "User Interface Design",
   "proofs": [
     {
       "type": "conversation_extraction",

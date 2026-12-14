@@ -4,8 +4,8 @@
   "title": "Branch Misalignment",
   "definition": "A discrepancy between the state of the local repository and the remote repository, causing a difference in the branches.",
   "type": "Concept",
-  "domain": "Software Development",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Development",
   "proofs": [
     {
       "type": "conversation_extraction",

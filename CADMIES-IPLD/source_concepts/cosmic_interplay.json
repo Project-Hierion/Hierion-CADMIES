@@ -4,8 +4,8 @@
   "title": "Cosmic Interplay",
   "definition": "The dynamic, multifaceted relationship between the universe, the cosmic medium, life forms, and consciousness.",
   "type": "Concept",
-  "domain": "Philosophy, Physics, Metaphysics",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Physics, Metaphysics",
   "proofs": [
     {
       "type": "conversation_extraction",

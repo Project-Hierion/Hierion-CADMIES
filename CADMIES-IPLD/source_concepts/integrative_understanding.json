@@ -4,8 +4,8 @@
   "title": "Integrative Understanding",
   "definition": "A state of comprehensive understanding where the observer and the observed are not separate, but interconnected and interdependent.",
   "type": "Concept",
-  "domain": "Philosophy and Cognitive Science",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy and Cognitive Science",
   "proofs": [
     {
       "type": "conversation_extraction",

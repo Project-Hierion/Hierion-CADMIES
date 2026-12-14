@@ -4,8 +4,8 @@
   "title": "Climate Change Impact",
   "definition": "The far-reaching effects of global warming on ecosystems, weather patterns, and human societies.",
   "type": "Concept",
-  "domain": "Climate Science",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Climate Science",
   "proofs": [
     {
       "type": "conversation_extraction",

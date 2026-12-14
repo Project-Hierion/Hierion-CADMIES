@@ -4,8 +4,8 @@
   "title": "Perceived Reality",
   "definition": "The subjective interpretation and understanding of reality through artistic perspective.",
   "type": "Concept",
-  "domain": "Art History & Philosophy",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Art History & Philosophy",
   "proofs": [
     {
       "type": "conversation_extraction",

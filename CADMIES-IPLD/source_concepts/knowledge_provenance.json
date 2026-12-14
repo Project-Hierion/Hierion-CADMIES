@@ -4,8 +4,8 @@
   "title": "Knowledge Provenance",
   "definition": "The documentation of the people, entities, and resources involved in producing, capturing, or influencing knowledge.",
   "type": "Concept",
-  "domain": "Information Science",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Information Science",
   "proofs": [
     {
       "type": "conversation_extraction",

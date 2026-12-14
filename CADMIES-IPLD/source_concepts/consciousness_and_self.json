@@ -4,8 +4,8 @@
   "title": "Consciousness And Self",
   "definition": "Explores the relationship between consciousness, self-awareness, and the psychedelic state, highlighting the paradoxical nature of heightened consciousness without a stable self.",
   "type": "Concept",
-  "domain": "Philosophy and Psychology",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy and Psychology",
   "proofs": [
     {
       "type": "conversation_extraction",

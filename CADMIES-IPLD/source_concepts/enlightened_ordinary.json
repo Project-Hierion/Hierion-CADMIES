@@ -4,8 +4,8 @@
   "title": "Enlightened Ordinary",
   "definition": "The attainment and embodiment of enlightenment in everyday, ordinary life.",
   "type": "Concept",
-  "domain": "Philosophy, Spirituality",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Spirituality",
   "proofs": [
     {
       "type": "conversation_extraction",

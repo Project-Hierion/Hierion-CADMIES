@@ -4,8 +4,8 @@
   "title": "Fractal Political Collapse",
   "definition": "The hypothesis that there exist repeating patterns of social and political collapse into authoritarianism across different scales and time periods.",
   "type": "Concept",
-  "domain": "Politics, Sociology, Philosophy",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Politics, Sociology, Philosophy",
   "proofs": [
     {
       "type": "conversation_extraction",

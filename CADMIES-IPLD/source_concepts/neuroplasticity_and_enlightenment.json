@@ -4,8 +4,8 @@
   "title": "Neuroplasticity And Enlightenment",
   "definition": "The idea that the reorganization of the human nervous system through meditation and mindfulness practices leads to a stable, functional state of enlightenment.",
   "type": "Concept",
-  "domain": "Neuroscience, Philosophy",
-  "subdomain": "",
+  "domain": "Neuroscience",
+  "subdomain": "Neuroscience, Philosophy",
   "proofs": [
     {
       "type": "conversation_extraction",
@@ -28,7 +28,9 @@
   "relationships": {
     "builds_upon": [],
     "contradicts": [],
-    "related_to": [],
+    "related_to": [
+      "neuroplasticity"
+    ],
     "specializes": []
   },
   "difficulty_levels": {

@@ -4,8 +4,8 @@
   "title": "Internal Symphony Of Silence",
   "definition": "The experience of heightened auditory sensitivity and the perception of internal sounds in extreme quiet, revealing the rhythmic 'sound' of one's own biology.",
   "type": "Concept",
-  "domain": "Perception & Neuroscience",
-  "subdomain": "",
+  "domain": "Neuroscience",
+  "subdomain": "Perception & Neuroscience",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Backup Strategy Design",
   "definition": "The strategic design of a backup system, focusing on optimizing resources and minimizing interference with normal system operations.",
   "type": "Concept",
-  "domain": "Systems Administration",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Systems Administration",
   "proofs": [
     {
       "type": "conversation_extraction",

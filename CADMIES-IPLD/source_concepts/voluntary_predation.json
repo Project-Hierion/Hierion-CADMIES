@@ -4,8 +4,8 @@
   "title": "Voluntary Predation",
   "definition": "A unique class of predator-prey interaction, characterized by voluntary provisioning within an involuntary relationship.",
   "type": "Concept",
-  "domain": "Ethology",
-  "subdomain": "",
+  "domain": "Biology",
+  "subdomain": "Ethology",
   "proofs": [
     {
       "type": "conversation_extraction",

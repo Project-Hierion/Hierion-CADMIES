@@ -4,8 +4,8 @@
   "title": "Empowerment Of The Little Guy",
   "definition": "The notion that individuals can challenge and overcome corporate and political dominance through collective action and resilience, enabling them to create their own safe spaces and shield themselves from data extraction.",
   "type": "Concept",
-  "domain": "Sociology, Philosophy",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Sociology, Philosophy",
   "proofs": [
     {
       "type": "conversation_extraction",

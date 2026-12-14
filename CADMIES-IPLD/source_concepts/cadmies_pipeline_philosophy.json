@@ -4,8 +4,8 @@
   "title": "Cadmies Pipeline Philosophy",
   "definition": "A cohesive approach to data processing and knowledge extraction, emphasizing rigor, data cleanliness, and the interconnected nature of every phase.",
   "type": "Concept",
-  "domain": "Data Science",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Data Science",
   "proofs": [
     {
       "type": "conversation_extraction",

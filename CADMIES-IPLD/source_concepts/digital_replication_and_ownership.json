@@ -4,8 +4,8 @@
   "title": "Digital Replication And Ownership",
   "definition": "The exploration of the legal implications of digital replication and its relationship to ownership of original works.",
   "type": "Concept",
-  "domain": "Law and Technology",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Law and Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

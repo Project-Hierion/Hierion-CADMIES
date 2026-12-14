@@ -4,8 +4,8 @@
   "title": "Climate Change Implications",
   "definition": "The effects and consequences of global climate change on the environment, ecosystems, and human societies.",
   "type": "Concept",
-  "domain": "Climate Science",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Climate Science",
   "proofs": [
     {
       "type": "conversation_extraction",

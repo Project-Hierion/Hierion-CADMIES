@@ -4,8 +4,8 @@
   "title": "Iterative Improvement Cycle",
   "definition": "A cycle of steps designed to gradually improve and refine a system over time, through the integration of new data and feedback.",
   "type": "Concept",
-  "domain": "Machine Learning",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Machine Learning",
   "proofs": [
     {
       "type": "conversation_extraction",

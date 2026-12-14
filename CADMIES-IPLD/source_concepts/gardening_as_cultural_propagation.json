@@ -4,8 +4,8 @@
   "title": "Gardening As Cultural Propagation",
   "definition": "The idea that gardening is not only a horticultural activity but also a means of propagating positive social change by creating enabling conditions for others.",
   "type": "Concept",
-  "domain": "Philosophy of Biology",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy of Biology",
   "proofs": [
     {
       "type": "conversation_extraction",

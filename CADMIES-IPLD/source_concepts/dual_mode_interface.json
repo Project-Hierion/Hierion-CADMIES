@@ -4,8 +4,8 @@
   "title": "Dual Mode Interface",
   "definition": "The concept of providing two interaction modes (SCIENTIFIC and CASUAL) in a knowledge system for users with different levels of expertise and preferences.",
   "type": "Concept",
-  "domain": "User Interface Design",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "User Interface Design",
   "proofs": [
     {
       "type": "conversation_extraction",

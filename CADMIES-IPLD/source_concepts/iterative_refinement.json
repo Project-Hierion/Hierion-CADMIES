@@ -27,7 +27,8 @@
   },
   "relationships": {
     "builds_upon": [
-      "ai:llm_mycelium_reader/willie_the_librarian_v1"
+      "ai:llm_mycelium_reader/willie_the_librarian_v1",
+      "craving_tanha_cycle"
     ],
     "contradicts": [],
     "related_to": [],

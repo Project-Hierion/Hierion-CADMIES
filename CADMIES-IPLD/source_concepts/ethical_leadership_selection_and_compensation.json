@@ -4,8 +4,8 @@
   "title": "Ethical Leadership Selection And Compensation",
   "definition": "The process of selecting ethical leaders for a project and the compensation model that aligns with their sacred role.",
   "type": "Concept",
-  "domain": "Philosophy, Governance",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Governance",
   "proofs": [
     {
       "type": "conversation_extraction",

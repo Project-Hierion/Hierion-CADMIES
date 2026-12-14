@@ -23,7 +23,9 @@
     "license": "CC BY-SA 4.0",
     "purpose": "educational",
     "supersedes": null,
-    "superseded_by": null
+    "superseded_by": "bafyreieeexyc6cwv445zqfdav5orag64wuwf5slhvijvvdkdzwhyh2cvdq",
+    "status": "superseded",
+    "deprecation_reason": "Merged into content_addressed_knowledge during 2026-12-14 curation (duplicate)"
   },
   "relationships": {
     "builds_upon": [],

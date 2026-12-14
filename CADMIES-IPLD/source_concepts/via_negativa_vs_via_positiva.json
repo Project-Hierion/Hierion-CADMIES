@@ -4,8 +4,8 @@
   "title": "Via Negativa Vs Via Positiva",
   "definition": "Two distinct yet convergent paths to self-realization: subtracting (via negativa) or adding (via positiva), each leading to the dissolution of the ego.",
   "type": "Concept",
-  "domain": "Philosophy, Spirituality",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Spirituality",
   "proofs": [
     {
       "type": "conversation_extraction",

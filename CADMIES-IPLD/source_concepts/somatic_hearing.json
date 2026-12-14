@@ -4,8 +4,8 @@
   "title": "Somatic Hearing",
   "definition": "The brain's ability to perceive rhythm, vibration, and pattern as a meaningful category of experience through the entire somatic self, without relying on auditory channels.",
   "type": "Concept",
-  "domain": "Neuroscience, Perception",
-  "subdomain": "",
+  "domain": "Neuroscience",
+  "subdomain": "Neuroscience, Perception",
   "proofs": [
     {
       "type": "conversation_extraction",

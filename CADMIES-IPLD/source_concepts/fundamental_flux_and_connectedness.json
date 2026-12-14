@@ -4,8 +4,8 @@
   "title": "Fundamental Flux And Connectedness",
   "definition": "The concept that everything in the universe, including ourselves, is made up of fundamental processes that are dynamic, interconnected, and intrinsically strange.",
   "type": "Concept",
-  "domain": "Philosophy and Physics",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy and Physics",
   "proofs": [
     {
       "type": "conversation_extraction",

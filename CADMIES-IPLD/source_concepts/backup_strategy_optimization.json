@@ -4,8 +4,8 @@
   "title": "Backup Strategy Optimization",
   "definition": "The concept of optimizing the strategy for a backup system to improve efficiency and reliability.",
   "type": "Concept",
-  "domain": "System Administration",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "System Administration",
   "proofs": [
     {
       "type": "conversation_extraction",

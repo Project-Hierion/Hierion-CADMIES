@@ -4,8 +4,8 @@
   "title": "Mundane Insights In Physics",
   "definition": "The realization that profound insights in physics can emerge from everyday observations and mundane analogies, breaking the assumption that complex physics concepts can only be understood through advanced mathematical equations.",
   "type": "Concept",
-  "domain": "Philosophy_of_Science",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy_of_Science",
   "proofs": [
     {
       "type": "conversation_extraction",

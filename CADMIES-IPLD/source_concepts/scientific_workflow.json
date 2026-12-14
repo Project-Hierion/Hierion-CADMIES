@@ -4,8 +4,8 @@
   "title": "Scientific Workflow",
   "definition": "The process of creating, editing, validating, and publishing scientific concepts, while maintaining a link between their casual and scientific versions.",
   "type": "Concept",
-  "domain": "Education",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Education",
   "proofs": [
     {
       "type": "conversation_extraction",

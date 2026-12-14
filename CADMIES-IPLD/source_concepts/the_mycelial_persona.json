@@ -4,8 +4,8 @@
   "title": "The Mycelial Persona",
   "definition": "The mycelial persona is a philosophical construct that represents a character's identity as interconnected and dynamic, reflecting the relationships and connections within a system, rather than individual traits or characteristics.",
   "type": "Concept",
-  "domain": "Personality Psychology, AI Development",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Personality Psychology, AI Development",
   "proofs": [
     {
       "type": "conversation_extraction",

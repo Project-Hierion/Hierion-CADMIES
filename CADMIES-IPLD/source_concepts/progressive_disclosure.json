@@ -4,8 +4,8 @@
   "title": "Progressive Disclosure",
   "definition": "A design principle that gradually reveals more complex or detailed information as the user interacts with or expresses interest in it.",
   "type": "Concept",
-  "domain": "User Interface Design",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "User Interface Design",
   "proofs": [
     {
       "type": "conversation_extraction",

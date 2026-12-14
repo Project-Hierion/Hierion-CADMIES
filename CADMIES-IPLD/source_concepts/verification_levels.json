@@ -4,8 +4,8 @@
   "title": "Verification Levels",
   "definition": "A system for categorizing the level of verification of a concept, using badges to represent different levels of verification.",
   "type": "Concept",
-  "domain": "Cryptography & Information Security",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Cryptography & Information Security",
   "proofs": [
     {
       "type": "conversation_extraction",

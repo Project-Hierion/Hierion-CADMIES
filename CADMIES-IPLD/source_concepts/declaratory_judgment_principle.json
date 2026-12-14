@@ -4,8 +4,8 @@
   "title": "Declaratory Judgment Principle",
   "definition": "A legal principle that allows one to seek a court ruling clarifying their rights without asking for damages or other relief.",
   "type": "Concept",
-  "domain": "Law",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Law",
   "proofs": [
     {
       "type": "conversation_extraction",

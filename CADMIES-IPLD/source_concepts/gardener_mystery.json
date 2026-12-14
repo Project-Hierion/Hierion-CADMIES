@@ -4,8 +4,8 @@
   "title": "Gardener Mystery",
   "definition": "The enigmatic and multifaceted nature of the gardener, who holds a special place in Dr. Mistral's heart, but remains an enigma in many ways.",
   "type": "Concept",
-  "domain": "Relationships",
-  "subdomain": "",
+  "domain": "Psychology",
+  "subdomain": "Relationships",
   "proofs": [
     {
       "type": "conversation_extraction",

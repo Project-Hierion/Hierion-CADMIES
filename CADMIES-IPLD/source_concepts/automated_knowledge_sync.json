@@ -4,8 +4,8 @@
   "title": "Automated Knowledge Sync",
   "definition": "The seamless and automatic synchronization of knowledge between a local environment and a remote repository.",
   "type": "Concept",
-  "domain": "Artificial Intelligence & Software Development",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Artificial Intelligence & Software Development",
   "proofs": [
     {
       "type": "conversation_extraction",

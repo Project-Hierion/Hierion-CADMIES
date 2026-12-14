@@ -4,8 +4,8 @@
   "title": "Data Cleanliness",
   "definition": "Ensuring the data used in AI models is clean, normalized, and well-structured, to improve the performance and reliability of the models.",
   "type": "Concept",
-  "domain": "Data Science",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Data Science",
   "proofs": [
     {
       "type": "conversation_extraction",

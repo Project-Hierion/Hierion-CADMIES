@@ -4,8 +4,8 @@
   "title": "Signature Ride",
   "definition": "The concept of simulating a thrill ride based on a person's signature, incorporating various elements such as pen color, dots, and lines.",
   "type": "Concept",
-  "domain": "Creativity and Technology",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Creativity and Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

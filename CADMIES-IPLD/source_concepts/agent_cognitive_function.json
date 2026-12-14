@@ -4,8 +4,8 @@
   "title": "Agent Cognitive Function",
   "definition": "A concept that outlines the cognitive functions an AgentNode can perform, such as pattern recognition, logical inference, data processing, and memory storage.",
   "type": "Concept",
-  "domain": "Cybernetics",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Cybernetics",
   "proofs": [
     {
       "type": "conversation_extraction",

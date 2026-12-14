@@ -4,8 +4,8 @@
   "title": "Lexical Limitation",
   "definition": "The limitation in relevance-based keyword matching that arises from differences in lexical representation between disciplines, such as the use of Sanskrit terms in Buddhist philosophy versus English in popular culture.",
   "type": "Concept",
-  "domain": "Information_Retrieval",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Information_Retrieval",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Decentralized Autonomous Science Initiative",
   "definition": "A global, open-source, and decentralized scientific network that leverages advanced technologies to foster cross-disciplinary collaboration and knowledge sharing, aiming to solve complex problems across various scientific domains.",
   "type": "Concept",
-  "domain": "Science and Technology",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Science and Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

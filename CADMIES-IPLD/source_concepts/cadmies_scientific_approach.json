@@ -4,8 +4,8 @@
   "title": "Cadmies Scientific Approach",
   "definition": "A commitment to adhering to scientific rigor in all aspects of CADMIES, from documentation to testing and analysis.",
   "type": "Concept",
-  "domain": "Research",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Research",
   "proofs": [
     {
       "type": "conversation_extraction",

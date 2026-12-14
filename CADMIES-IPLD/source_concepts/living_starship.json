@@ -4,8 +4,8 @@
   "title": "Living Starship",
   "definition": "A sentient, biological spacecraft capable of folding space-time.",
   "type": "Concept",
-  "domain": "Astronomy & Interstellar Travel",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Astronomy & Interstellar Travel",
   "proofs": [
     {
       "type": "conversation_extraction",

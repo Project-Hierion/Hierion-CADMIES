@@ -4,8 +4,8 @@
   "title": "Repo Foundation",
   "definition": "The essential structure and setup of a repository, serving as the foundation for all project-related work.",
   "type": "Concept",
-  "domain": "Software Engineering",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Engineering",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Model Symbiosis",
   "definition": "The collaborative interaction and utilization of multiple AI models in a synergistic and interdependent manner to achieve complex tasks more effectively than any single model could alone.",
   "type": "Concept",
-  "domain": "Artificial_Intelligence",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Artificial_Intelligence",
   "proofs": [
     {
       "type": "conversation_extraction",

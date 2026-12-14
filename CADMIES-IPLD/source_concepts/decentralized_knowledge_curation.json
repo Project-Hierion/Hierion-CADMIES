@@ -4,8 +4,8 @@
   "title": "Decentralized Knowledge Curation",
   "definition": "A system that allows users to own and govern their data, curate specific subsets of the world's knowledge, and publish and discover data in a peer-to-peer network.",
   "type": "Concept",
-  "domain": "Technology",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

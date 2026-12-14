@@ -4,8 +4,8 @@
   "title": "Collaborative Knowledge Sharing",
   "definition": "The concept of working together, exchanging resources, and gaining mutual benefits through collaboration and knowledge sharing.",
   "type": "Concept",
-  "domain": "Sociology, Economics",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Sociology, Economics",
   "proofs": [
     {
       "type": "conversation_extraction",

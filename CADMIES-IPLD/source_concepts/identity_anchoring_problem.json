@@ -4,8 +4,8 @@
   "title": "Identity Anchoring Problem",
   "definition": "The challenge of anchoring a large language model's learning to its intended identity.",
   "type": "Concept",
-  "domain": "AI Ethics",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "AI Ethics",
   "proofs": [
     {
       "type": "conversation_extraction",

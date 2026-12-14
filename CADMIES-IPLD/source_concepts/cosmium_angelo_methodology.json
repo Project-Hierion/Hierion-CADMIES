@@ -4,8 +4,8 @@
   "title": "Cosmium Angelo Methodology",
   "definition": "A methodological approach to the design, development, and maintenance of complex systems, focusing on digital forensics, root cause analysis, legacy recovery, and validation protocols.",
   "type": "Concept",
-  "domain": "Systems Engineering",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Systems Engineering",
   "proofs": [
     {
       "type": "conversation_extraction",

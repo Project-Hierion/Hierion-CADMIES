@@ -4,8 +4,8 @@
   "title": "Unauthorized File Access In Backup",
   "definition": "The inability of the backup system to access certain files or directories due to insufficient permissions.",
   "type": "Concept",
-  "domain": "System Administration",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "System Administration",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Content Conversion",
   "definition": "The process of converting data from one format to another, such as PDF to Markdown, for improved organization and workflow integration.",
   "type": "Concept",
-  "domain": "Technology",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

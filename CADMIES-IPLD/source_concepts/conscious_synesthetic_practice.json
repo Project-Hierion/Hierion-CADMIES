@@ -4,8 +4,8 @@
   "title": "Conscious Synesthetic Practice",
   "definition": "A deliberate, intentional approach to developing synesthetic consciousness.",
   "type": "Concept",
-  "domain": "Perception & Cognition",
-  "subdomain": "",
+  "domain": "Neuroscience",
+  "subdomain": "Perception & Cognition",
   "proofs": [
     {
       "type": "conversation_extraction",

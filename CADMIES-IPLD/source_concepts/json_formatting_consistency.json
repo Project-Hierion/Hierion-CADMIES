@@ -4,8 +4,8 @@
   "title": "Json Formatting Consistency",
   "definition": "The principle that the formatting and layout of a JSON object does not affect its content or semantic meaning.",
   "type": "Concept",
-  "domain": "Testing",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Testing",
   "proofs": [
     {
       "type": "conversation_extraction",

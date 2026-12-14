@@ -4,8 +4,8 @@
   "title": "Digital Augmentation Of Capabilities",
   "definition": "The enhancement of existing capabilities through the integration of digital technologies or services.",
   "type": "Concept",
-  "domain": "Technology",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

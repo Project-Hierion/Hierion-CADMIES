@@ -4,8 +4,8 @@
   "title": "Orphan Edge Cleanup",
   "definition": "A phase in the infrastructure status which involves identifying and resolving unconnected edges, or orphan edges, in the data structure.",
   "type": "Concept",
-  "domain": "Data Science",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Data Science",
   "proofs": [
     {
       "type": "conversation_extraction",

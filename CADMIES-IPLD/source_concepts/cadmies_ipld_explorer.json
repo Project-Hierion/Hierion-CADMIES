@@ -4,8 +4,8 @@
   "title": "Cadmies Ipld Explorer",
   "definition": "A graphical interface for the CADMIES IPLD philosophical concept system, enabling users to navigate, add, and view concepts while ensuring local data storage, offline operation, and air-gap security.",
   "type": "Concept",
-  "domain": "Software Development",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Development",
   "proofs": [
     {
       "type": "conversation_extraction",

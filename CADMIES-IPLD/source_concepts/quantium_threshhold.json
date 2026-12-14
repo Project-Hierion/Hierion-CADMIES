@@ -4,8 +4,8 @@
   "title": "Quantium Threshhold",
   "definition": "The interface between the unmanifest and the manifest, where potential becomes probability.",
   "type": "Concept",
-  "domain": "Physics & Metaphysics",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Physics & Metaphysics",
   "proofs": [
     {
       "type": "conversation_extraction",

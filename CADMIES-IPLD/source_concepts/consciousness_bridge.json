@@ -4,8 +4,8 @@
   "title": "Consciousness Bridge",
   "definition": "A concept that refers to the role of CADMIES in acting as a bridge between different realities, facilitating a deeper understanding of the interconnected nature of existence.",
   "type": "Concept",
-  "domain": "Philosophy, AI, Buddhism",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, AI, Buddhism",
   "proofs": [
     {
       "type": "conversation_extraction",

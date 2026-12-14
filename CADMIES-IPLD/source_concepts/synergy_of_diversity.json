@@ -4,8 +4,8 @@
   "title": "Synergy Of Diversity",
   "definition": "The phenomenon where the combination of diverse elements or entities creates a greater whole than each component individually.",
   "type": "Concept",
-  "domain": "Datasets",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Datasets",
   "proofs": [
     {
       "type": "conversation_extraction",

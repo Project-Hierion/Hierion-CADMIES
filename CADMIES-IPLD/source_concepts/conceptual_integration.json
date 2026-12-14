@@ -4,8 +4,8 @@
   "title": "Conceptual Integration",
   "definition": "The process of integrating new concepts into an existing conceptual network while maintaining coherence and consistency.",
   "type": "Concept",
-  "domain": "Cognitive Psychology",
-  "subdomain": "",
+  "domain": "Neuroscience",
+  "subdomain": "Cognitive Psychology",
   "proofs": [
     {
       "type": "conversation_extraction",

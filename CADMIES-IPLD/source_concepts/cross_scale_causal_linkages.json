@@ -4,8 +4,8 @@
   "title": "Cross Scale Causal Linkages",
   "definition": "The bidirectional influence between the dynamics at different levels of a system, from the quantum scale to the organismic scale, resulting in the emergence of new properties and behaviors.",
   "type": "Concept",
-  "domain": "Physics, Biology",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Physics, Biology",
   "proofs": [
     {
       "type": "conversation_extraction",

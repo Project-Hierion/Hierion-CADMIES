@@ -4,8 +4,8 @@
   "title": "System Optimization And Maintenance",
   "definition": "The process of improving the performance, efficiency, and reliability of a system through regular maintenance and optimization techniques.",
   "type": "Concept",
-  "domain": "Information Technology",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Information Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

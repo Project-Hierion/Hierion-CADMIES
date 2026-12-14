@@ -4,8 +4,8 @@
   "title": "Middle Way Of Practice",
   "definition": "A balanced approach to spiritual practice that emphasizes the temporary use of conceptual tools, while encouraging their eventual release and return to direct experience.",
   "type": "Concept",
-  "domain": "Philosophy, Spirituality",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Spirituality",
   "proofs": [
     {
       "type": "conversation_extraction",

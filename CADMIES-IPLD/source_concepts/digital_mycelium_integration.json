@@ -4,8 +4,8 @@
   "title": "Digital Mycelium Integration",
   "definition": "The concept of integrating digital systems into a networked, interconnected whole, akin to a mycelial network in biology.",
   "type": "Concept",
-  "domain": "Technology",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

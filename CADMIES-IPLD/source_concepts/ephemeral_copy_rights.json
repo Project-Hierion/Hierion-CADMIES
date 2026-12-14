@@ -4,8 +4,8 @@
   "title": "Ephemeral Copy Rights",
   "definition": "A concept exploring the nature of rights over transient or ephemeral copies in the context of digital media distribution.",
   "type": "Concept",
-  "domain": "Law and Technology",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Law and Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

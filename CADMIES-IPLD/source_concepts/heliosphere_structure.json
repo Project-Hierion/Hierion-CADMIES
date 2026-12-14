@@ -4,8 +4,8 @@
   "title": "Heliosphere Structure",
   "definition": "The structure of the heliosphere, the space influenced by our Sun, characterized by the interplay between solar wind and interstellar wind.",
   "type": "Concept",
-  "domain": "Astronomy and Physics",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Astronomy and Physics",
   "proofs": [
     {
       "type": "conversation_extraction",

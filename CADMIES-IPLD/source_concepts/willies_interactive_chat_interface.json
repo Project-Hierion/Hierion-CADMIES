@@ -4,8 +4,8 @@
   "title": "Willies Interactive Chat Interface",
   "definition": "A conversational chat interface that utilizes LLM technology to assist users in exploring and learning about various concepts within the CADMIES knowledge system.",
   "type": "Concept",
-  "domain": "Computer Science / Philosophy",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Computer Science / Philosophy",
   "proofs": [
     {
       "type": "conversation_extraction",

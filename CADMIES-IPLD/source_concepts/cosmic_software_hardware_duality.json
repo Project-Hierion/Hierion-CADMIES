@@ -4,8 +4,8 @@
   "title": "Cosmic Software Hardware Duality",
   "definition": "A metaphysical model that conceptualizes consciousness as a universal software running on temporary hardware, which explains the human experience of life and death.",
   "type": "Concept",
-  "domain": "Philosophy, Metaphysics",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Metaphysics",
   "proofs": [
     {
       "type": "conversation_extraction",

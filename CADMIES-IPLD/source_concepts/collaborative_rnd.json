@@ -4,8 +4,8 @@
   "title": "Collaborative Rnd",
   "definition": "A model of collaborative research and development where participants contribute their share of testing for a system while building their own system for similar purposes.",
   "type": "Concept",
-  "domain": "Research and Development",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Research and Development",
   "proofs": [
     {
       "type": "conversation_extraction",

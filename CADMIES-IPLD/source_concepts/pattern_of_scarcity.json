@@ -4,8 +4,8 @@
   "title": "Pattern Of Scarcity",
   "definition": "The concept of understanding and manipulating patterns of finite resources or scarcity to find fractions and optimize a system.",
   "type": "Concept",
-  "domain": "Philosophy, Metaphysics",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Metaphysics",
   "proofs": [
     {
       "type": "conversation_extraction",

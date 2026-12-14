@@ -4,8 +4,8 @@
   "title": "Synesthetic Consciousness",
   "definition": "The intentional blending and connection of senses in a non-neurological individual.",
   "type": "Concept",
-  "domain": "Perception & Cognition",
-  "subdomain": "",
+  "domain": "Neuroscience",
+  "subdomain": "Perception & Cognition",
   "proofs": [
     {
       "type": "conversation_extraction",

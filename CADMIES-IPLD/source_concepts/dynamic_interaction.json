@@ -4,8 +4,8 @@
   "title": "Dynamic Interaction",
   "definition": "A concept that focuses on the continuous and reciprocal influences that various aspects of reality have on each other, particularly within complex systems.",
   "type": "Concept",
-  "domain": "Complexity Science",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Complexity Science",
   "proofs": [
     {
       "type": "conversation_extraction",

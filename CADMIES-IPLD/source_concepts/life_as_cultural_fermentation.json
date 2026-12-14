@@ -4,8 +4,8 @@
   "title": "Life As Cultural Fermentation",
   "definition": "The idea that life, like fermentation, is a slow, underground process that transforms conditions to enable visible changes and new possibilities.",
   "type": "Concept",
-  "domain": "Philosophy of Biology",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy of Biology",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Orcid Verification System",
   "definition": "A system that ensures the authenticity and ownership of digital concepts by integrating with the ORCID API for verification and stamping.",
   "type": "Concept",
-  "domain": "Technology",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

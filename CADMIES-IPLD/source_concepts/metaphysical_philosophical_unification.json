@@ -4,8 +4,8 @@
   "title": "Metaphysical Philosophical Unification",
   "definition": "The concept of unifying metaphysical and philosophical insights to explore the nature of reality and consciousness.",
   "type": "Concept",
-  "domain": "Metaphysics and Philosophy",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Metaphysics and Philosophy",
   "proofs": [
     {
       "type": "conversation_extraction",

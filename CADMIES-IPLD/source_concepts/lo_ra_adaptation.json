@@ -4,8 +4,8 @@
   "title": "Lo Ra Adaptation",
   "definition": "The process of training a LoRA (Layer-wise Relevance Adaptation) adapter to improve the performance of a language model on specific tasks or datasets.",
   "type": "Concept",
-  "domain": "Machine Learning",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Machine Learning",
   "proofs": [
     {
       "type": "conversation_extraction",

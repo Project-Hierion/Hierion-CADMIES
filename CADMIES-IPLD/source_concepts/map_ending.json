@@ -4,8 +4,8 @@
   "title": "Map Ending",
   "definition": "The realization that a map, a representation of known territory, reaches its end when it encounters an unknown or uncharted entity.",
   "type": "Concept",
-  "domain": "Exploration and Cartography",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Exploration and Cartography",
   "proofs": [
     {
       "type": "conversation_extraction",

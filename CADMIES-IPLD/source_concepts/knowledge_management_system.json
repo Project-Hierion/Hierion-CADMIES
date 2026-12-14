@@ -4,8 +4,8 @@
   "title": "Knowledge Management System",
   "definition": "A system that stores, retrieves, and organizes knowledge concepts, such as scientific principles and laws.",
   "type": "Concept",
-  "domain": "Education",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Education",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Indian Miniature Vision",
   "definition": "A unique visual style in classical Indian painting, characterized by a flat, ornate surface and figures depicted from the side, rather than with Renaissance perspective.",
   "type": "Concept",
-  "domain": "Art History",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Art History",
   "proofs": [
     {
       "type": "conversation_extraction",

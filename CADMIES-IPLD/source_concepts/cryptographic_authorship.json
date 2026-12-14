@@ -4,8 +4,8 @@
   "title": "Cryptographic Authorship",
   "definition": "The process of using cryptographic hashes, like CIDs, to verify the authenticity and integrity of digital content, specifically concepts, by ensuring that the exact same content always produces the same hash.",
   "type": "Concept",
-  "domain": "Cryptography, Computer Science",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Cryptography, Computer Science",
   "proofs": [
     {
       "type": "conversation_extraction",

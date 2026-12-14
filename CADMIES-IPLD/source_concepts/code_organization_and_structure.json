@@ -4,8 +4,8 @@
   "title": "Code Organization And Structure",
   "definition": "The arrangement of code elements, such as files and directories, in a logical and consistent manner to facilitate understanding, maintenance, and reusability.",
   "type": "Concept",
-  "domain": "Software Engineering",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Engineering",
   "proofs": [
     {
       "type": "conversation_extraction",

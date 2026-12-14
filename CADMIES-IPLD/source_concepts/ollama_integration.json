@@ -4,8 +4,8 @@
   "title": "Ollama Integration",
   "definition": "The process of integrating an AI model into a software system, allowing for real-time interaction and response generation.",
   "type": "Concept",
-  "domain": "Artificial_Intelligence",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Artificial_Intelligence",
   "proofs": [
     {
       "type": "conversation_extraction",

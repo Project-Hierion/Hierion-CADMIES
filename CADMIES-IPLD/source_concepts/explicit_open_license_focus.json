@@ -4,8 +4,8 @@
   "title": "Explicit Open License Focus",
   "definition": "Prioritizing datasets with clear, unambiguous open licenses.",
   "type": "Concept",
-  "domain": "Data Governance",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Data Governance",
   "proofs": [
     {
       "type": "conversation_extraction",

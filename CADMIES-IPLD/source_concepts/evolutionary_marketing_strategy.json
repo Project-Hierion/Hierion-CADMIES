@@ -4,8 +4,8 @@
   "title": "Evolutionary Marketing Strategy",
   "definition": "The application of evolutionary principles in the design of marketing and product strategies to optimize survival and reproduction.",
   "type": "Concept",
-  "domain": "Marketing",
-  "subdomain": "",
+  "domain": "Economics",
+  "subdomain": "Marketing",
   "proofs": [
     {
       "type": "conversation_extraction",

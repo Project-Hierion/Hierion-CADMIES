@@ -4,8 +4,8 @@
   "title": "Consciousness Field Theory",
   "definition": "A novel theory that posits consciousness as a field of energy with the ability to transmit and re-energize dormant patterns, explaining the phenomenon of inherited temperament, cultural aptitudes, and soul recognition.",
   "type": "Concept",
-  "domain": "Philosophy, Psychology, Physics",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Psychology, Physics",
   "proofs": [
     {
       "type": "conversation_extraction",

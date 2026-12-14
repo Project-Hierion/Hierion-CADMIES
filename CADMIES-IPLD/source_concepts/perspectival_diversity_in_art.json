@@ -4,8 +4,8 @@
   "title": "Perspectival Diversity In Art",
   "definition": "The coexistence of different artistic perspectives, each with its own unique approach to representing space and form.",
   "type": "Concept",
-  "domain": "Art and Aesthetics",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Art and Aesthetics",
   "proofs": [
     {
       "type": "conversation_extraction",

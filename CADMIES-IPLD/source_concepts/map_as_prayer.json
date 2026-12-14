@@ -4,8 +4,8 @@
   "title": "Map As Prayer",
   "definition": "The metaphorical association of a map with prayers, representing the hope, faith, and journey towards the unknown.",
   "type": "Concept",
-  "domain": "Exploration and Symbolism",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Exploration and Symbolism",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Technological Convergence Bottlenecks",
   "definition": "The multi-faceted barriers preventing the creation of an ideal, multi-purpose technological component.",
   "type": "Concept",
-  "domain": "Engineering",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Engineering",
   "proofs": [
     {
       "type": "conversation_extraction",

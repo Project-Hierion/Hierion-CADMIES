@@ -4,8 +4,8 @@
   "title": "Cadmies Mycelium Philosophy",
   "definition": "A metaphorical representation of the interconnected nature of CADMIES, emphasizing collaboration, mutual growth, and shared knowledge.",
   "type": "Concept",
-  "domain": "Metaphor",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Metaphor",
   "proofs": [
     {
       "type": "conversation_extraction",

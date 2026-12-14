@@ -4,8 +4,8 @@
   "title": "Value Proposition",
   "definition": "A unique selling proposition that compels a customer to choose a product or service over alternatives.",
   "type": "Concept",
-  "domain": "Marketing",
-  "subdomain": "",
+  "domain": "Economics",
+  "subdomain": "Marketing",
   "proofs": [
     {
       "type": "conversation_extraction",

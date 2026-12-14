@@ -4,8 +4,8 @@
   "title": "Dynamic Attractor Perspective",
   "definition": "A metaphysical perspective that posits reality as a single, dynamic, interconnected process, where all phenomena are the active expression of a unified field of existence, conjugating according to the principle of dynamic attractor preference.",
   "type": "Concept",
-  "domain": "Philosophy and Physics",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy and Physics",
   "proofs": [
     {
       "type": "conversation_extraction",

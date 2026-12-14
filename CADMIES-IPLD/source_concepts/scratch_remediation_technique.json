@@ -4,8 +4,8 @@
   "title": "Scratch Remediation Technique",
   "definition": "A methodology to remove scratches from a surface, specifically focusing on screens, using different techniques based on the polish type.",
   "type": "Concept",
-  "domain": "Physics and Material Science",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Physics and Material Science",
   "proofs": [
     {
       "type": "conversation_extraction",

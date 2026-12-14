@@ -4,8 +4,8 @@
   "title": "Silent Sound",
   "definition": "The paradoxical quality of silence being a heightened form of listening and often perceived as an audible presence.",
   "type": "Concept",
-  "domain": "Literature, Philosophy, Sensory Perception",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Literature, Philosophy, Sensory Perception",
   "proofs": [
     {
       "type": "conversation_extraction",

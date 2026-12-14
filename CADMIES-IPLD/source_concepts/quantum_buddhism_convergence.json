@@ -4,8 +4,8 @@
   "title": "Quantum Buddhism Convergence",
   "definition": "The concept of the convergence between Buddhism's philosophical insights and quantum mechanics' scientific understanding of reality.",
   "type": "Concept",
-  "domain": "Philosophy, Physics",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Physics",
   "proofs": [
     {
       "type": "conversation_extraction",

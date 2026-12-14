@@ -4,8 +4,8 @@
   "title": "Meteorological Feedback Loop",
   "definition": "A self-reinforcing cycle of atmospheric conditions that amplify and maintain each other.",
   "type": "Concept",
-  "domain": "Meteorology",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Meteorology",
   "proofs": [
     {
       "type": "conversation_extraction",

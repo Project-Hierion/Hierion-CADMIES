@@ -4,8 +4,8 @@
   "title": "Biodiversity",
   "definition": "The variety of life at genetic, species, and ecosystem levels.",
   "type": "Concept",
-  "domain": "Biology, Ecology",
-  "subdomain": "",
+  "domain": "Biology",
+  "subdomain": "Biology, Ecology",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Continual Merging",
   "definition": "A technique that involves merging updates from different tasks into a single model over time to minimize forgetting and maintain performance.",
   "type": "Concept",
-  "domain": "Machine Learning",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Machine Learning",
   "proofs": [
     {
       "type": "conversation_extraction",

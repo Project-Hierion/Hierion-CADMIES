@@ -4,8 +4,8 @@
   "title": "Philosophical Insight Integration",
   "definition": "The ability of an intelligent system to connect and integrate philosophical concepts across various domains, leading to novel insights.",
   "type": "Concept",
-  "domain": "Philosophy and AI",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy and AI",
   "proofs": [
     {
       "type": "conversation_extraction",

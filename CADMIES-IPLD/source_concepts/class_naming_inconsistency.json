@@ -4,8 +4,8 @@
   "title": "Class Naming Inconsistency",
   "definition": "The discrepancy between a file's name and the names of its classes, leading to import errors in the pipeline.",
   "type": "Concept",
-  "domain": "Software Development",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Development",
   "proofs": [
     {
       "type": "conversation_extraction",

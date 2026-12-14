@@ -4,8 +4,8 @@
   "title": "Tool Environment Management",
   "definition": "The systematic approach to managing tools and their environments, ensuring that they are installed in the right place, available when needed, and not causing conflicts.",
   "type": "Concept",
-  "domain": "Software Development",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Development",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Free Multilingual Integration",
   "definition": "The concept of seamless and cost-effective integration of multilingual support into a system without any backend modifications or API key configurations.",
   "type": "Concept",
-  "domain": "Software Engineering",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Engineering",
   "proofs": [
     {
       "type": "conversation_extraction",

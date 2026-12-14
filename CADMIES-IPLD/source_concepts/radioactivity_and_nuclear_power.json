@@ -4,8 +4,8 @@
   "title": "Radioactivity And Nuclear Power",
   "definition": "The emission of energy from unstable atomic nuclei and its application in various fields, including carbon dating, medical imaging, cancer therapy, nuclear medicine, archaeological dating, energy production, and nuclear power generation.",
   "type": "Concept",
-  "domain": "Physics, Biology",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Physics, Biology",
   "proofs": [
     {
       "type": "conversation_extraction",

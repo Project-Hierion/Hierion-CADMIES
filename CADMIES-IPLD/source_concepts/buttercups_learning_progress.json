@@ -4,8 +4,8 @@
   "title": "Buttercups Learning Progress",
   "definition": "The development of Buttercup's skills in playing the game Breakout, as demonstrated in her rollout videos.",
   "type": "Concept",
-  "domain": "Artificial Intelligence & Child Development",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Artificial Intelligence & Child Development",
   "proofs": [
     {
       "type": "conversation_extraction",

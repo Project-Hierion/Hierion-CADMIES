@@ -4,8 +4,8 @@
   "title": "Drift Monitoring",
   "definition": "The process of identifying and addressing deviations in a model's output or behavior due to changes in input data or the environment, to ensure the model remains effective and aligned with its intended purpose.",
   "type": "Concept",
-  "domain": "Machine Learning",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Machine Learning",
   "proofs": [
     {
       "type": "conversation_extraction",

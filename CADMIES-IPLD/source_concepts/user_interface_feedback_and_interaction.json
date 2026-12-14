@@ -4,8 +4,8 @@
   "title": "User Interface Feedback And Interaction",
   "definition": "The concept of providing and managing feedback and interaction within a user interface, particularly in the context of a chat interface.",
   "type": "Concept",
-  "domain": "Human-Computer Interaction",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Human-Computer Interaction",
   "proofs": [
     {
       "type": "conversation_extraction",

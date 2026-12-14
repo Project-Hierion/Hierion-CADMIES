@@ -4,8 +4,8 @@
   "title": "Unity Of Scales",
   "definition": "The concept that the properties and behaviors of complex systems are interconnected and interdependent across multiple scales, from quantum to global.",
   "type": "Concept",
-  "domain": "Interdisciplinary Science",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Interdisciplinary Science",
   "proofs": [
     {
       "type": "conversation_extraction",

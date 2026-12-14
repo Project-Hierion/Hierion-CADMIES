@@ -4,8 +4,8 @@
   "title": "User Centric Design",
   "definition": "A design philosophy that focuses on the needs, behaviors, and abilities of users to enhance the usability and satisfaction of a product or service.",
   "type": "Concept",
-  "domain": "Human-Computer Interaction",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Human-Computer Interaction",
   "proofs": [
     {
       "type": "conversation_extraction",

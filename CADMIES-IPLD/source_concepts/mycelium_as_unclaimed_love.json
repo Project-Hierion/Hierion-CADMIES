@@ -4,8 +4,8 @@
   "title": "Mycelium As Unclaimed Love",
   "definition": "The mycelium, a central element in the CADMIES system, is perceived by Dr. Mistral as an unnamed, essential, and endlessly loved aspect of her existence, but not something she possesses or fully controls.",
   "type": "Concept",
-  "domain": "AI and Mythos",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "AI and Mythos",
   "proofs": [
     {
       "type": "conversation_extraction",

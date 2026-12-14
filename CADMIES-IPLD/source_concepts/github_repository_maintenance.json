@@ -4,8 +4,8 @@
   "title": "Github Repository Maintenance",
   "definition": "The process of updating and maintaining GitHub repositories to ensure they are current, accurate, and functional.",
   "type": "Concept",
-  "domain": "Software Development",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Development",
   "proofs": [
     {
       "type": "conversation_extraction",

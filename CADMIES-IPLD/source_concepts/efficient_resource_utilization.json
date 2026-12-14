@@ -4,8 +4,8 @@
   "title": "Efficient Resource Utilization",
   "definition": "The practice of using resources (such as computational power) optimally to achieve the desired outcomes with minimum waste.",
   "type": "Concept",
-  "domain": "Computing",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Computing",
   "proofs": [
     {
       "type": "conversation_extraction",

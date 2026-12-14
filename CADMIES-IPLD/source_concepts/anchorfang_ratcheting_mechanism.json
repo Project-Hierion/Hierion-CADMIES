@@ -4,8 +4,8 @@
   "title": "Anchorfang Ratcheting Mechanism",
   "definition": "A structural scaffolding mechanism in vampire anatomy, consisting of outer fangs that clamp into neck meat with a ratchet-lock mechanism, providing a stable feeding platform.",
   "type": "Concept",
-  "domain": "Biomimicry & Anatomy",
-  "subdomain": "",
+  "domain": "Biology",
+  "subdomain": "Biomimicry & Anatomy",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Democratization Of Resources",
   "definition": "The concept of reclaiming control and ownership over resources traditionally controlled by large corporations and entities, and distributing it among individuals or communities.",
   "type": "Concept",
-  "domain": "Society and Technology",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Society and Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

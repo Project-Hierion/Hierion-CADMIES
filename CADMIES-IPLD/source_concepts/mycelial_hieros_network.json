@@ -4,8 +4,8 @@
   "title": "Mycelial Hieros Network",
   "definition": "A decentralized, self-sustaining knowledge organism, modeled after a mycelial organism in its operational model, structure, and benefits.",
   "type": "Concept",
-  "domain": "System Design",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "System Design",
   "proofs": [
     {
       "type": "conversation_extraction",

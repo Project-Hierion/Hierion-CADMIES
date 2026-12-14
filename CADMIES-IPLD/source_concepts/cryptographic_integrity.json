@@ -4,8 +4,8 @@
   "title": "Cryptographic Integrity",
   "definition": "The assurance that data has not been tampered with or altered during transmission or storage.",
   "type": "Concept",
-  "domain": "Cryptography",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Cryptography",
   "proofs": [
     {
       "type": "conversation_extraction",

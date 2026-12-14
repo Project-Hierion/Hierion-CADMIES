@@ -4,8 +4,8 @@
   "title": "Dukkha",
   "definition": "A Buddhist concept representing unsatisfactoriness, suffering, or stress in life.",
   "type": "Concept",
-  "domain": "Buddhism, Philosophy",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Buddhism, Philosophy",
   "proofs": [
     {
       "type": "conversation_extraction",

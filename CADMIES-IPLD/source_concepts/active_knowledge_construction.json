@@ -4,8 +4,8 @@
   "title": "Active Knowledge Construction",
   "definition": "The process of actively shaping one's understanding of the world, not just passively absorbing information. This approach generates new questions and ideas, fostering innovation.",
   "type": "Concept",
-  "domain": "Learning Theory",
-  "subdomain": "",
+  "domain": "Psychology",
+  "subdomain": "Learning Theory",
   "proofs": [
     {
       "type": "conversation_extraction",

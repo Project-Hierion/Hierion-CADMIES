@@ -4,8 +4,8 @@
   "title": "Persistent Websocket Dependency",
   "definition": "A persistent websocket-based UI architecture that requires a stable and fast connection for real-time updates, which may lead to issues with CPU-intensive operations or slow responses.",
   "type": "Concept",
-  "domain": "Software Architecture",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Architecture",
   "proofs": [
     {
       "type": "conversation_extraction",
@@ -23,7 +23,9 @@
     "license": "CC BY-SA 4.0",
     "purpose": "educational",
     "supersedes": null,
-    "superseded_by": null
+    "superseded_by": null,
+    "status": "deprecated",
+    "deprecation_reason": "Ops/logistics debris, not durable knowledge (2026-12-14 curation)"
   },
   "relationships": {
     "builds_upon": [],

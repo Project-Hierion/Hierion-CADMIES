@@ -4,8 +4,8 @@
   "title": "Trade Off Analysis",
   "definition": "The process of evaluating and comparing the benefits and costs of different options in order to make a decision.",
   "type": "Concept",
-  "domain": "Decision Making",
-  "subdomain": "",
+  "domain": "Psychology",
+  "subdomain": "Decision Making",
   "proofs": [
     {
       "type": "conversation_extraction",

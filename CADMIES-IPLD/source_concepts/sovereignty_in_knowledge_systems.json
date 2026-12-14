@@ -4,8 +4,8 @@
   "title": "Sovereignty In Knowledge Systems",
   "definition": "The degree to which users in a knowledge system control their data and access to it.",
   "type": "Concept",
-  "domain": "Information Technology",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Information Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Quantum Neuroscience",
   "definition": "The interdisciplinary field that explores the principles and applications of quantum mechanics to understand and explain biological processes at the level of neurons and neural networks.",
   "type": "Concept",
-  "domain": "Neuroscience and Quantum Physics",
-  "subdomain": "",
+  "domain": "Neuroscience",
+  "subdomain": "Neuroscience and Quantum Physics",
   "proofs": [
     {
       "type": "conversation_extraction",

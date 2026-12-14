@@ -4,8 +4,8 @@
   "title": "Community Contribution Roles",
   "definition": "A system of fluid, non-hierarchical roles that enable anyone to contribute to a project, fostering a thriving, open community.",
   "type": "Concept",
-  "domain": "Social Science",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Social Science",
   "proofs": [
     {
       "type": "conversation_extraction",

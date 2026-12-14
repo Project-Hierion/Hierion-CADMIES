@@ -4,8 +4,8 @@
   "title": "Moon Artifact",
   "definition": "An ancient and sophisticated organic structure discovered on the moon.",
   "type": "Concept",
-  "domain": "Astronomy",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Astronomy",
   "proofs": [
     {
       "type": "conversation_extraction",

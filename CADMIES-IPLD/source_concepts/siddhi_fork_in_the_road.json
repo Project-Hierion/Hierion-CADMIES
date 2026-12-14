@@ -4,8 +4,8 @@
   "title": "Siddhi Fork In The Road",
   "definition": "The divergence in spiritual practice between seeking psychic or magical abilities and achieving freedom from the self.",
   "type": "Concept",
-  "domain": "Spirituality, Philosophy",
-  "subdomain": "",
+  "domain": "Spirituality",
+  "subdomain": "Spirituality, Philosophy",
   "proofs": [
     {
       "type": "conversation_extraction",

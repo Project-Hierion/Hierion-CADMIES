@@ -4,8 +4,8 @@
   "title": "Knowledge Preservation System",
   "definition": "A system that facilitates the creation, storage, and retrieval of permanent, verifiable, and interconnected concepts, resembling a knowledge garden.",
   "type": "Concept",
-  "domain": "Education",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Education",
   "proofs": [
     {
       "type": "conversation_extraction",

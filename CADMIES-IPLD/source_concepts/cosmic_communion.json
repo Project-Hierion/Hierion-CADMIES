@@ -4,8 +4,8 @@
   "title": "Cosmic Communion",
   "definition": "The concept of interstellar communication and its philosophical implications on the human condition and the nature of existence.",
   "type": "Concept",
-  "domain": "Philosophy & Astronomy",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy & Astronomy",
   "proofs": [
     {
       "type": "conversation_extraction",

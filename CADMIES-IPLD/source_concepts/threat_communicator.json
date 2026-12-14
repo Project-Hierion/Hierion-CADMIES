@@ -4,8 +4,8 @@
   "title": "Threat Communicator",
   "definition": "The use of pitch and speed in vocal communication to convey threat levels or emotional states.",
   "type": "Concept",
-  "domain": "Psychology, Biology",
-  "subdomain": "",
+  "domain": "Psychology",
+  "subdomain": "Psychology, Biology",
   "proofs": [
     {
       "type": "conversation_extraction",

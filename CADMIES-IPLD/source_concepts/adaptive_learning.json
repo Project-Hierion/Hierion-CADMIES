@@ -4,8 +4,8 @@
   "title": "Adaptive Learning",
   "definition": "The process of continuously integrating new knowledge into a model while preserving its existing capabilities.",
   "type": "Concept",
-  "domain": "Machine Learning",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Machine Learning",
   "proofs": [
     {
       "type": "conversation_extraction",

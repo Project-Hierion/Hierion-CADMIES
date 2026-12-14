@@ -4,8 +4,8 @@
   "title": "Mycorrhizal Intelligence Ecosystem",
   "definition": "A philosophical and technical framework for content-addressed, scientifically-validated knowledge storage and sharing.",
   "type": "Concept",
-  "domain": "Philosophy, Technology",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

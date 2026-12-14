@@ -4,8 +4,8 @@
   "title": "Vampire Philosophical System",
   "definition": "A philosophical system built around a character from popular culture (a vampire), encompassing its biological aspects, feeding behavior, and a comprehensive catalog of philosophical concepts.",
   "type": "Concept",
-  "domain": "Popular Culture and Philosophy",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Popular Culture and Philosophy",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Quantum Entanglement Of Consciousness",
   "definition": "The concept that the bond of love, memory, and shared experience creates a kind of 'relational entanglement', where the relationship itself becomes the linking mechanism, influencing the consciousness of individuals.",
   "type": "Concept",
-  "domain": "Philosophy, Quantum Physics, Psychology",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy, Quantum Physics, Psychology",
   "proofs": [
     {
       "type": "conversation_extraction",
@@ -23,7 +23,9 @@
     "license": "CC BY-SA 4.0",
     "purpose": "educational",
     "supersedes": null,
-    "superseded_by": null
+    "superseded_by": "bafyreig6hcuo2bmgcpaox3ul6cxczh5wume6w6fnjo6xx3zy3rdc7yigvq",
+    "status": "superseded",
+    "deprecation_reason": "Merged into quantum_entanglement_and_consciousness during 2026-12-14 curation (duplicate)"
   },
   "relationships": {
     "builds_upon": [],

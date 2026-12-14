@@ -4,8 +4,8 @@
   "title": "User Experience Gap",
   "definition": "A disparity between the user-facing documentation and the actual process of using a software product.",
   "type": "Concept",
-  "domain": "Human-Computer Interaction",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Human-Computer Interaction",
   "proofs": [
     {
       "type": "conversation_extraction",

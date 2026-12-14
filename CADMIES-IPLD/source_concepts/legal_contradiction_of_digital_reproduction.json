@@ -4,8 +4,8 @@
   "title": "Legal Contradiction Of Digital Reproduction",
   "definition": "The concept that the legal framework for digital reproduction and copyright is self-contradictory and based on flawed assumptions.",
   "type": "Concept",
-  "domain": "Law",
-  "subdomain": "",
+  "domain": "Sociology",
+  "subdomain": "Law",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Energy Transformation Processes",
   "definition": "Broad concept encapsulating the various ways energy is transformed and transferred within biological and physical systems.",
   "type": "Concept",
-  "domain": "Biology, Physics",
-  "subdomain": "",
+  "domain": "Biology",
+  "subdomain": "Biology, Physics",
   "proofs": [
     {
       "type": "conversation_extraction",

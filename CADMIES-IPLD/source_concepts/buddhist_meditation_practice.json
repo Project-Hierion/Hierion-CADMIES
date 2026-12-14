@@ -4,8 +4,8 @@
   "title": "Buddhist Meditation Practice",
   "definition": "The practice of mindfulness and awareness, as taught by the Buddha, to understand the true nature of reality and escape the cycle of suffering.",
   "type": "Concept",
-  "domain": "Philosophy & Religion",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Philosophy & Religion",
   "proofs": [
     {
       "type": "conversation_extraction",

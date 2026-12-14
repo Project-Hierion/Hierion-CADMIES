@@ -4,8 +4,8 @@
   "title": "Orchestrated Harmony",
   "definition": "The concept of a system operating smoothly and harmoniously, with all components working together seamlessly.",
   "type": "Concept",
-  "domain": "Systems Theory",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Systems Theory",
   "proofs": [
     {
       "type": "conversation_extraction",

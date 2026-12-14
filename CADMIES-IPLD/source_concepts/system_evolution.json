@@ -4,8 +4,8 @@
   "title": "System Evolution",
   "definition": "The process of changing or developing a system over time, often to improve functionality, efficiency, or add new features.",
   "type": "Concept",
-  "domain": "Software Development",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Development",
   "proofs": [
     {
       "type": "conversation_extraction",

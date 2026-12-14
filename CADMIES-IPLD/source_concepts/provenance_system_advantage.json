@@ -4,8 +4,8 @@
   "title": "Provenance System Advantage",
   "definition": "The strategic advantage derived from a strong provenance system in a technical proposal.",
   "type": "Concept",
-  "domain": "Business Strategy",
-  "subdomain": "",
+  "domain": "Economics",
+  "subdomain": "Business Strategy",
   "proofs": [
     {
       "type": "conversation_extraction",

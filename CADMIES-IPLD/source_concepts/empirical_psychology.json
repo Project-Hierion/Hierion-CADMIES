@@ -4,8 +4,8 @@
   "title": "Empirical Psychology",
   "definition": "The methodical study of the mind using direct observation and experimentation, as employed by the Buddha to discover the path leading to enlightenment.",
   "type": "Concept",
-  "domain": "Psychology, Philosophy",
-  "subdomain": "",
+  "domain": "Psychology",
+  "subdomain": "Psychology, Philosophy",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Harm Based Law",
   "definition": "The principle that the law should regulate potential harm to creators or their rights, rather than physical existence or technical processes of data transfer.",
   "type": "Concept",
-  "domain": "Legal Philosophy",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Legal Philosophy",
   "proofs": [
     {
       "type": "conversation_extraction",

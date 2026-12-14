@@ -4,8 +4,8 @@
   "title": "Secure Redundancy",
   "definition": "The practice of maintaining multiple, independent copies of critical data to ensure continuity and protection against data loss.",
   "type": "Concept",
-  "domain": "Information Technology",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Information Technology",
   "proofs": [
     {
       "type": "conversation_extraction",

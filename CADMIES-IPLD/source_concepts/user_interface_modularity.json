@@ -4,8 +4,8 @@
   "title": "User Interface Modularity",
   "definition": "The design principle that separates the user interface into distinct, interchangeable modules or components, allowing for flexibility and ease of development and maintenance.",
   "type": "Concept",
-  "domain": "Software Engineering",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Engineering",
   "proofs": [
     {
       "type": "conversation_extraction",

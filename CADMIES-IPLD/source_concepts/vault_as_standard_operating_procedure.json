@@ -4,8 +4,8 @@
   "title": "Vault As Standard Operating Procedure",
   "definition": "The application of a vault structure to systematically organize and present standard operating procedures, live system state, and historical context.",
   "type": "Concept",
-  "domain": "Information Management",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Information Management",
   "proofs": [
     {
       "type": "conversation_extraction",

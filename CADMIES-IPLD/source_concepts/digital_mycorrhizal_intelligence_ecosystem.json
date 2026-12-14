@@ -4,8 +4,8 @@
   "title": "Digital Mycorrhizal Intelligence Ecosystem",
   "definition": "A digital system that represents a tangible manifestation of a philosophical framework, connecting different knowledge systems and functioning as a digital mycorrhiza growing within the stone walls of cryptographic certainty.",
   "type": "Concept",
-  "domain": "Computer Science & Philosophy",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Computer Science & Philosophy",
   "proofs": [
     {
       "type": "conversation_extraction",

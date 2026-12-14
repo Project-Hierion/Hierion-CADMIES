@@ -4,8 +4,8 @@
   "title": "Ui State Representation",
   "definition": "The concept of visually representing different states or outcomes in a user interface design.",
   "type": "Concept",
-  "domain": "User Experience Design",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "User Experience Design",
   "proofs": [
     {
       "type": "conversation_extraction",

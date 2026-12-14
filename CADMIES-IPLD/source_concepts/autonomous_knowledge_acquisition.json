@@ -4,8 +4,8 @@
   "title": "Autonomous Knowledge Acquisition",
   "definition": "The process by which a system can autonomously acquire, extract, and integrate new knowledge from various sources, including conversations, notes, and scientific literature.",
   "type": "Concept",
-  "domain": "Computer Science and Genomics/Molecular Biology",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Computer Science and Genomics/Molecular Biology",
   "proofs": [
     {
       "type": "conversation_extraction",

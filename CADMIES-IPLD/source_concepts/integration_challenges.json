@@ -4,8 +4,8 @@
   "title": "Integration Challenges",
   "definition": "A high-level concept exploring the various challenges that arise in the integration of different materials, components, and technologies.",
   "type": "Concept",
-  "domain": "Manufacturing and Engineering",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Manufacturing and Engineering",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Syncing Local Changes",
   "definition": "The process of synchronizing local changes with a remote repository, while handling and preserving any local modifications that aren't present in the remote version.",
   "type": "Concept",
-  "domain": "Software Development",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Development",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Neuroplastic Rewiring",
   "definition": "The brain's ability to physically change and adapt due to experience and training, leading to permanent changes in neural networks.",
   "type": "Concept",
-  "domain": "Neuroscience, Philosophy",
-  "subdomain": "",
+  "domain": "Neuroscience",
+  "subdomain": "Neuroscience, Philosophy",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Community Maintained Open Source Projects",
   "definition": "The concept of sustaining open-source projects through community engagement and maintenance, even after initial development.",
   "type": "Concept",
-  "domain": "Software Development",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Software Development",
   "proofs": [
     {
       "type": "conversation_extraction",

@@ -4,8 +4,8 @@
   "title": "Network Communication Failure",
   "definition": "A problem that occurs when there's a failure in establishing or maintaining a connection between two devices on a network.",
   "type": "Concept",
-  "domain": "Unknown",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Unknown",
   "proofs": [
     {
       "type": "conversation_extraction",

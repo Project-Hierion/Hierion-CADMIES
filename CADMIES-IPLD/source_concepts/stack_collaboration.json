@@ -4,8 +4,8 @@
   "title": "Stack Collaboration",
   "definition": "The collaboration between two complementary systems to enhance their overall functionality and impact.",
   "type": "Concept",
-  "domain": "Systems Engineering",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Systems Engineering",
   "proofs": [
     {
       "type": "conversation_extraction",

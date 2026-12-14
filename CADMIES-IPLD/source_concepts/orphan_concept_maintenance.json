@@ -4,8 +4,8 @@
   "title": "Orphan Concept Maintenance",
   "definition": "The process of identifying, resolving, and maintaining orphan concepts in a knowledge system like CADMIES.",
   "type": "Concept",
-  "domain": "Knowledge Systems",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "Knowledge Systems",
   "proofs": [
     {
       "type": "conversation_extraction",

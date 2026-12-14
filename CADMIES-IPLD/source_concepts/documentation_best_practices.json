@@ -4,8 +4,8 @@
   "title": "Documentation Best Practices",
   "definition": "The set of guidelines and standards for creating, maintaining, and organizing documentation within a system or component.",
   "type": "Concept",
-  "domain": "System Administration",
-  "subdomain": "",
+  "domain": "Computer Science",
+  "subdomain": "System Administration",
   "proofs": [
     {
       "type": "conversation_extraction",

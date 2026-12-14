@@ -4,8 +4,8 @@
   "title": "Creative Inspiration Through Observation",
   "definition": "The concept that the process of creative inspiration can originate from real-life experiences and observations.",
   "type": "Concept",
-  "domain": "Art and Philosophy",
-  "subdomain": "",
+  "domain": "Philosophy",
+  "subdomain": "Art and Philosophy",
   "proofs": [
     {
       "type": "conversation_extraction",

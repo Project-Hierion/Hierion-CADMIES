@@ -4,8 +4,8 @@
   "title": "Heliosphere Asymmetry",
   "definition": "The concept that the heliosphere, a protective bubble surrounding our solar system, experiences a more significant impact from the interstellar medium from a particular direction due to our solar system's motion through it.",
   "type": "Concept",
-  "domain": "Astronomy",
-  "subdomain": "",
+  "domain": "Physics",
+  "subdomain": "Astronomy",
   "proofs": [
     {
       "type": "conversation_extraction",
