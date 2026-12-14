@@ -2,7 +2,7 @@
 phase: 48
 date: 2026-08-08
 status: Complete
-related: [[Phase-47-Orphan-Edge-Resolution]], [[generate_relationships.py]], [[Session-021-2026-05-25-The-Harvester-Hardening]]
+related: "[[Phase-47-Orphan-Edge-Resolution]], [[generate_relationships.py]], [[Session-021-2026-05-25-The-Harvester-Hardening]]"
 ---
 
 # Phase 48: Relationship Generator Hardening

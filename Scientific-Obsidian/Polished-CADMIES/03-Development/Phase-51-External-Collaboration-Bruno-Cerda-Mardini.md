@@ -2,7 +2,7 @@
 phase: 51
 date: 2026-05-23
 status: Active
-related: , [[Phase-50-CAR-Distribution-Pipeline]], [[Session-041-2026-07-28-LLMDataHub-Fork-Reorganization]]
+related: "[[Phase-50-CAR-Distribution-Pipeline]], [[Session-041-2026-07-28-LLMDataHub-Fork-Reorganization]]"
 ---
 
 # Phase 51: External Collaboration — Bruno Cerda Mardini

@@ -2,7 +2,7 @@
 system: CADMIES
 date: 2026-06-23
 status: Active
-related: [[Three-Model Arsenal]], [[Two-System Setup]], [[Workflows-Pipeline]]
+related: "[[Three-Model Arsenal]], [[Two-System Setup]], [[Workflows-Pipeline]]"
 ---
 
 # Architecture Overview

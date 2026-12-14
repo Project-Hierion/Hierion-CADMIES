@@ -2,7 +2,7 @@
 type: index
 date: 2026-09-06
 status: ACTIVE
-related: "[[SOP Creation SOP]]", "[[Dr-Mistral-Training-SOP]]"
+related: "[[SOP Creation SOP]], [[Dr-Mistral-Training-SOP]]"
 ---
 
 # Scientific SOPs

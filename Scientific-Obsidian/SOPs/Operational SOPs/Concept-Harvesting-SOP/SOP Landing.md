@@ -3,7 +3,7 @@ type: sop
 version: 0.1.0
 date: 2026-12-14
 status: In Progress
-related: [[Note-Taking Protocol]], [[CADMIES-Canon]]
+related: "[[Note-Taking Protocol]], [[CADMIES-Canon]]"
 ---
 
 # Concept Harvesting SOP — Landing

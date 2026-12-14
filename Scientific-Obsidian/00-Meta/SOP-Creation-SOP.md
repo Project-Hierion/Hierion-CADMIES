@@ -3,7 +3,7 @@ type: protocol
 version: 0.2.0
 date: 2026-09-06
 status: DRAFT
-related: [[Note-Taking Protocol]], [[CADMIES-Canon]], [[NASA-level standards reference]]
+related: "[[Note-Taking Protocol]], [[CADMIES-Canon]], [[NASA-level standards reference]]"
 ---
 
 # SOP Creation SOP

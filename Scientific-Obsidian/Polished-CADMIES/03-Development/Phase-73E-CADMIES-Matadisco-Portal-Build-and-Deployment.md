@@ -2,7 +2,7 @@
 phase: 73E
 date: 2026-09-01
 status: Complete
-related: [[Phase-73D-Matadisco-Viewer-Clarification-and-Architecture-Strategy]], [[Session-052-2026-09-01-CADMIES-Matadisco-Portal-The-First-Build]], [[Phase-73C-Matadisco-Reverse-Domain-Implementation-and-Bulk-Readiness]]
+related: "[[Phase-73D-Matadisco-Viewer-Clarification-and-Architecture-Strategy]], [[Session-052-2026-09-01-CADMIES-Matadisco-Portal-The-First-Build]], [[Phase-73C-Matadisco-Reverse-Domain-Implementation-and-Bulk-Readiness]]"
 ---
 
 # Phase 73E — CADMIES-Matadisco Portal: Build and Deployment

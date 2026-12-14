@@ -3,7 +3,7 @@ type: protocol
 version: 1.4.1
 date: 2026-12-14
 status: Living document — updated as conventions evolve
-related: [[NASA-level standards reference]], [[CADMIES-Canon]], [[Architecture Overview]]
+related: "[[NASA-level standards reference]], [[CADMIES-Canon]], [[Architecture Overview]]"
 ---
 
 # CADMIES Note-Taking Protocol

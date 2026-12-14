@@ -3,7 +3,7 @@ type: meta
 version: 1.0.0
 date: 2026-12-14
 status: Complete
-related: [[Note-Taking Protocol]], [[CADMIES-Canon]]
+related: "[[Note-Taking Protocol]], [[CADMIES-Canon]]"
 ---
 
 # Growth Roadmap — Retired

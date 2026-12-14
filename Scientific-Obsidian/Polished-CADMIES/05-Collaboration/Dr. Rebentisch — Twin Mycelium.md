@@ -2,7 +2,7 @@
 collaboration: Dr. Rupert Rebentisch
 date: 2026-05-15
 status: Active — Collaboration accepted, mutual review in progress
-related: [[Architecture Overview]], [[Note-Taking Protocol]]
+related: "[[Architecture Overview]], [[Note-Taking Protocol]]"
 ---
 # Dr. Rupert Rebentisch — Twin Mycelium
 ## Who
