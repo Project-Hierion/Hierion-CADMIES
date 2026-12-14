@@ -271,3 +271,22 @@ Before committing any raw session note to the vault, sweep it for material that 
 - material belonging to work outside the Project Hierion ecosystem - commercial, client-facing, or any non-Hierion lane
 
 Raw notes absorb this material on autopilot. Catch it BEFORE the commit; git history forgives nothing. If found: redact, and park the full detail in secure internal records, as Session 071 did.
+
+---
+
+## Export-On-Demand Doctrine (gardener-approved, 2026-12-14)
+
+SOPs and Polished phase notes are canonical as Markdown. PDFs are
+generated exports, never maintained documents:
+
+1. Canonical = Markdown in the vault. All editing, versioning, validation,
+   and wikilinks happen here.
+2. PDFs are printed on demand only — when an artifact ships (Zenodo
+   release, external handoff, formal submission). Pandoc render, stamped
+   with version + Zulu date + license.
+3. Exports land in the artifact staging area (zenodo-release/artifact/
+   on the droplet), never beside their sources in the vault.
+4. No standing PDF copies, no version-suffix PDF graveyards, no
+   two-source drift. If a PDF disagrees with the vault, the vault wins.
+5. Converting a SOP to PDF-in-place (replacing the Markdown) is
+   forbidden — it breaks wikilinks and validator coverage.
