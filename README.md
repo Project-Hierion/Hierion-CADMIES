@@ -8,6 +8,11 @@
 <img alt="GitHub last commit" src="https://img.shields.io/github/last-commit/Project-Hierion/Hierion-CADMIES"> 
 <img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/Project-Hierion/Hierion-CADMIES"> 
 <img alt="Vault Health" src="https://github.com/Project-Hierion/Hierion-CADMIES/actions/workflows/vault-check.yml/badge.svg">
+<img alt="Tool Test Suite" src="https://github.com/Project-Hierion/Hierion-CADMIES/actions/workflows/tool-tests.yml/badge.svg">
+<img alt="License" src="https://img.shields.io/badge/License-AGPLv3%20%2B%20Commons%20Clause-blue">
+<img alt="Concepts" src="https://img.shields.io/badge/Concepts-2360%20%7C%201131%20relationships-6d4aff">
+<img alt="Python" src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white">
+<img alt="Commits" src="https://img.shields.io/github/commit-activity/m/Project-Hierion/Hierion-CADMIES">
 <img alt="Zenodo DOI" src="https://img.shields.io/badge/Zenodo-DOI%20pending-orange"> 
   <a href="https://orcid.org/0009-0000-8877-2731">
   <img alt="ORCID" src="https://img.shields.io/badge/ORCID-0009--0000--8877--2731-A6CE39?style=flat&logo=orcid&logoColor=white">
