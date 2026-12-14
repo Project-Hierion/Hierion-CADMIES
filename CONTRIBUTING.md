@@ -88,7 +88,7 @@ possible deserves acknowledgment.
 ## Roadmap
 
 The living roadmap is maintained in the Scientific Obsidian vault at
-`CADMIES-IPLD/Scientific Obsidian/growth_roadmap.md`. It reflects the
+`Scientific-Obsidian/growth_roadmap.md`. It reflects the
 current state of the project, completed phases, and next actions.
 
 ## License

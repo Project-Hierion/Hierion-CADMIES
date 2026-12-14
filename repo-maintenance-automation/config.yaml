@@ -5,7 +5,7 @@
 # and validation behavior. Update this when standards evolve.
 # ============================================================================
 
-vault_root: "../CADMIES-IPLD/Scientific Obsidian"
+vault_root: "../Scientific-Obsidian"
 
 # Directories to skip entirely (files inside are not validated)
 skip_folders:
