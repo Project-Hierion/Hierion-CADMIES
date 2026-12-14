@@ -1,0 +1,1189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CADMIES — Cosmium Angelo Digital Mycorrhizal Intelligence EcoSystem</title>
+    <meta name="description" content="A decentralized knowledge graph of 650 interconnected scientific and philosophical concepts. Content-addressed. Open-source. Forever." />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="icon" type="image/png" href="favicon.png" />
+
+    <link rel="stylesheet" href="splash.css" />
+    <link rel="stylesheet" href="style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet" />
+
+    <style>
+        .translate-controls {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            margin-top: 8px;
+            flex-wrap: wrap;
+        }
+        .translate-toggle {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: transparent;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 6px;
+            padding: 6px 16px;
+            font-size: 0.9em;
+            color: #94A3B8;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            font-family: 'Inter', sans-serif;
+            line-height: 1.5;
+        }
+        .translate-toggle:hover {
+            color: #FFFFFF;
+            border-color: #4F46E5;
+        }
+        .translate-toggle.active {
+            border-color: #4F46E5;
+            color: #4F46E5;
+        }
+        #translate-select {
+            background: rgba(255, 255, 255, 0.06) !important;
+            color: #E2E8F0 !important;
+            border: 1px solid rgba(255, 255, 255, 0.12) !important;
+            border-radius: 6px !important;
+            padding: 6px 12px !important;
+            font-size: 0.9em !important;
+            font-family: 'Inter', sans-serif !important;
+            cursor: pointer;
+            outline: none;
+            display: none;
+        }
+        #translate-select:hover {
+            border-color: #4F46E5 !important;
+        }
+        #translate-select option {
+            background: #1E1B4B;
+            color: #E2E8F0;
+        }
+        #translate-select.visible {
+            display: inline-block;
+        }
+
+    /* quarantine: the translate.js library injects its own floating island (bottom-left).
+       Ours is the styled header control — the impostor is evicted. */
+    #translateDiv, .translate-zan-yuan, div[id^="translate"]:not(#translate-select),
+    [class^="translate-"]:not(.translate-controls):not(.translate-toggle) {
+        display: none !important;
+        visibility: hidden !important;
+        pointer-events: none !important;
+    }
+    
+        .footer-privacy {
+            font-size: 0.85em;
+            color: #484f58;
+            margin-top: 8px;
+        }
+    </style>
+</head>
+<body>
+    <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <!-- CADMIES Custom Icon Suite v1 — hand-authored, stroke-based, 1.5px voice -->
+  <symbol id="ic-sprout" viewBox="0 0 24 24"><path d="M12 21v-8"/><path d="M12 13c0-3.5-2.8-6.5-7-6.5 0 4 2.8 6.5 7 6.5z"/><path d="M12 11.5C12 8 14.6 5.5 18.5 5.5c0 3.6-2.6 6-6.5 6z"/><path d="M9 21c.2-1.2-.3-2.4-1.3-3.1M15 21c-.2-1.4.4-2.8 1.5-3.6"/></symbol>
+  <symbol id="ic-library" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15.5H6.5A2.5 2.5 0 0 0 4 21z"/><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20"/><path d="M9 7.5h7M9 11h5"/></symbol>
+  <symbol id="ic-add" viewBox="0 0 24 24"><path d="M12 3.5a8.5 8.5 0 1 0 4.7 15.6"/><path d="M12 8v8M8 12h8"/><circle cx="19" cy="5.5" r="2.6"/><path d="M17.4 3.9l3.2 3.2"/></symbol>
+  <symbol id="ic-map" viewBox="0 0 24 24"><circle cx="5.5" cy="6" r="2.3"/><circle cx="18" cy="5" r="2.3"/><circle cx="12" cy="13" r="2.6"/><circle cx="5" cy="18.5" r="2.3"/><circle cx="18.5" cy="17" r="2.3"/><path d="M7.5 7.2 10 11.2M16 6.8l-2.6 4M9.9 14.8l-2.7 2M13.8 15l3-2"/></symbol>
+  <symbol id="ic-mistral" viewBox="0 0 24 24"><path d="M4 10.5 12 7l8 3.5L12 14z"/><path d="M6.5 12v4.2c0 1.4 2.5 2.8 5.5 2.8s5.5-1.4 5.5-2.8V12"/><path d="M19.5 11v5"/><circle cx="9" cy="3.4" r=".9"/><circle cx="13" cy="2.6" r=".7"/><circle cx="16" cy="4.2" r=".6"/></symbol>
+  <symbol id="ic-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18-3-3.2-3-14.8 0-18z"/></symbol>
+  <symbol id="ic-back" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+  <symbol id="ic-launch" viewBox="0 0 24 24"><path d="M6.5 3.5h11v17l-5.5-4.6L6.5 20.5z"/><path d="M9.5 8h5M9.5 11.5h5"/></symbol>
+  <symbol id="ic-drag" viewBox="0 0 24 24"><path d="M12 3v18M3 12h18"/><circle cx="12" cy="12" r="3.2"/><path d="M9 3.5 6.5 6M15 3.5 17.5 6M9 20.5 6.5 18M15 20.5l2.5-2.5"/></symbol>
+  <symbol id="ic-zoom" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M8 10.5h5M10.5 8v5"/></symbol>
+  <symbol id="ic-pointer" viewBox="0 0 24 24"><path d="M6 3.5 19 12l-6 1.6L10 20z"/><path d="M13.5 13.7 17.5 17.5"/></symbol>
+  <symbol id="ic-click" viewBox="0 0 24 24"><path d="M8 13 5 10.5 19 4l-4 14.5L11 15"/><path d="M11 15v6"/></symbol>
+  <symbol id="ic-telescope" viewBox="0 0 24 24"><path d="M3 9.8 17.5 4l2.4 6.8L5.4 16.6z"/><path d="M9.5 14.8 7 21M13.8 13.3 15 21M8.5 11.2l6.6-2.3"/></symbol>
+  <symbol id="ic-espresso" viewBox="0 0 24 24"><path d="M5 9h12v6a5 5 0 0 1-5 5h-2a5 5 0 0 1-5-5z"/><path d="M17 10.5h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M4 21.5h14"/><path d="M9 3.5c-.8 1.2.8 1.8 0 3M12.5 3.5c-.8 1.2.8 1.8 0 3M16 4c-.6 1 .6 1.4 0 2.4"/></symbol>
+</svg>
+
+
+    <!-- SPLASH SCREEN -->
+    <div id="splash-overlay">
+        <canvas id="splash-canvas"></canvas>
+        <div id="splash-content">
+            <div class="germinate" aria-hidden="true">
+                <svg class="sprout-svg" viewBox="0 0 160 170" width="128" height="136">
+                    <!-- mycelial roots: stretch downward, becoming mycelium -->
+                    <g class="myco-roots" fill="none" stroke-linecap="round">
+                        <path class="rt r1" pathLength="1" d="M80 108 C 80 122, 70 128, 60 142"/>
+                        <path class="rt r2" pathLength="1" d="M80 108 C 80 124, 90 130, 100 146"/>
+                        <path class="rt r3" pathLength="1" d="M80 108 C 78 120, 80 136, 78 162"/>
+                        <path class="rt r4" pathLength="1" d="M60 142 C 52 150, 46 158, 42 168"/>
+                        <path class="rt r5" pathLength="1" d="M100 146 C 108 152, 114 160, 118 170"/>
+                        <path class="rt r6" pathLength="1" d="M78 162 C 73 165, 69 167, 65 169"/>
+                        <path class="rt r7" pathLength="1" d="M78 162 C 83 166, 87 168, 91 170"/>
+                    </g>
+                    <!-- the seed: pops into existence from nothing -->
+                    <ellipse class="seed-shape" cx="80" cy="100" rx="11" ry="14"/>
+                    <!-- sprout stem rises from the seed -->
+                    <path class="sprout-stem" pathLength="1" fill="none"
+                          d="M80 100 C 80 84, 78 72, 80 56"/>
+                    <!-- sprout leaves unfurl -->
+                    <path class="sprout-leaf s1" pathLength="1" fill="none"
+                          d="M80 58 C 68 56, 58 48, 56 36 C 68 33, 78 44, 80 58"/>
+                    <path class="sprout-leaf s2" pathLength="1" fill="none"
+                          d="M80 56 C 90 52, 100 44, 102 32 C 90 29, 82 42, 80 56"/>
+                </svg>
+            </div>
+            <h1 class="splash-title">CADMIES</h1>
+            <p class="splash-subtitle">Cosmium Angelo Digital Mycorrhizal Intelligence EcoSystem</p>
+            <div class="splash-divider"><span class="node"></span></div>
+            <div class="splash-progress"><div class="fill"></div></div>
+            <p class="splash-stats"><b>650</b> concepts &middot; <b>16</b> domains &middot; <b>686</b> relationships &middot; AGPLv3</p>
+        </div>
+        <script>
+        (function () {
+          var cv = document.getElementById('splash-canvas');
+          if (!cv || !cv.getContext) return;
+          var ctx = cv.getContext('2d');
+          function rs(){ cv.width = innerWidth; cv.height = innerHeight; }
+          rs(); addEventListener('resize', rs);
+          var N = Math.min(140, Math.floor(cv.width * cv.height / 11000));
+          var stars = [];
+          for (var i = 0; i < N; i++) stars.push({
+            x: Math.random(), y: Math.random(),
+            r: Math.random() * 1.3 + 0.3, a: Math.random() * 0.5 + 0.15,
+            tw: Math.random() * Math.PI * 2
+          });
+          var shots = [];
+          function spawn(){ shots.push({
+            x: Math.random() * cv.width * 0.7, y: -10,
+            vx: 2 + Math.random() * 2, vy: 1.2 + Math.random(),
+            life: 1, trail: [] }); }
+          var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+          function draw(ts) {
+            ctx.clearRect(0, 0, cv.width, cv.height);
+            for (var i = 0; i < stars.length; i++) {
+              var s = stars[i];
+              var a = s.a * (0.55 + 0.45 * Math.sin(ts * 0.0012 + s.tw));
+              ctx.globalAlpha = a; ctx.fillStyle = '#CBD5E1';
+              ctx.beginPath(); ctx.arc(s.x * cv.width, s.y * cv.height, s.r, 0, 6.283); ctx.fill();
+            }
+            if (!still) {
+              if (shots.length < 2 && Math.random() < 0.006) spawn();
+              for (var c = shots.length - 1; c >= 0; c--) {
+                var o = shots[c];
+                o.x += o.vx; o.y += o.vy; o.life -= 0.02;
+                o.trail.push([o.x, o.y]); if (o.trail.length > 12) o.trail.shift();
+                if (o.life <= 0) { shots.splice(c, 1); continue; }
+                for (var t = 0; t < o.trail.length; t++) {
+                  ctx.globalAlpha = o.life * (t / o.trail.length) * 0.6;
+                  ctx.fillStyle = '#A5B4FC';
+                  ctx.beginPath(); ctx.arc(o.trail[t][0], o.trail[t][1], 1, 0, 6.283); ctx.fill();
+                }
+              }
+            }
+            ctx.globalAlpha = 1;
+            if (!still) requestAnimationFrame(draw);
+          }
+          if (still) { draw(0); } else { requestAnimationFrame(draw); }
+        })();
+        </script>
+    </div>
+
+    <!-- MAIN APP -->
+    <div class="starfield"><canvas id="whale-canvas"></canvas></div>
+    <div class="whale-mark" title="">&#128011;<span class="tip">In tribute to DeepSeek — dive deep, surface knowledge.</span></div>
+    <div id="app" class="hidden">
+
+        <!-- DASHBOARD -->
+        <section id="page-dashboard" class="page active">
+            <div class="dashboard-container">
+                <div class="dashboard-header">
+                    <div class="header-center">
+                        <div class="header-title">
+                            <svg class="ic ic-header"><use href="#ic-sprout"/></svg>
+                            <h1 class="hero-title">CADMIES</h1>
+                        </div>
+                        <div class="header-tagline">Cosmium Angelo Digital Mycorrhizal Intelligence EcoSystem</div>
+                        <div class="translate-controls">
+                            <button class="translate-toggle" id="translateToggle" onclick="toggleTranslate()">
+                                <svg class="ic ic-inline"><use href="#ic-globe"/></svg> <span>Translate</span>
+                            </button>
+                            <select id="translate-select" onchange="handleLanguageChange(this.value)">
+                                <option value="">Select Language</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="stats-grid" id="stats-grid">
+                    <div class="stat-card" data-stat="concepts">
+                        <div class="stat-number" id="stat-concepts">650</div>
+                        <div class="stat-label">Concepts</div>
+                    </div>
+                    <div class="stat-card" data-stat="domains">
+                        <div class="stat-number" id="stat-domains">109</div>
+                        <div class="stat-label">Domains</div>
+                    </div>
+                    <div class="stat-card" data-stat="relationships">
+                        <div class="stat-number" id="stat-relationships">686</div>
+                        <div class="stat-label">Relationships</div>
+                    </div>
+                    <div class="stat-card" data-stat="license">
+                        <div class="stat-number">AGPLv3</div>
+                        <div class="stat-label">License</div>
+                    </div>
+                    <div class="stat-card stat-orcid" data-stat="orcid">
+                        <a href="https://orcid.org/0009-0000-8877-2731" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: inherit;">
+                            <div class="stat-number">0009-0000-8877-2731</div>
+                            <div class="stat-label">ORCID iD</div>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="nav-grid">
+                    <div class="nav-card" data-page="mistral">
+                        <div class="nav-card-icon"><svg class="ic ic-nav"><use href="#ic-mistral"/></svg></div>
+                        <h3>Dr. Mistral</h3>
+                        <p>The doctor is out &mdash; back soon</p>
+                    </div>
+                    <div class="nav-card" data-page="browse">
+                        <div class="nav-card-icon"><svg class="ic ic-nav"><use href="#ic-library"/></svg></div>
+                        <h3>Browse The Mycelium Library</h3>
+                        <p>Explore concepts in the library</p>
+                    </div>
+                    <div class="nav-card" data-page="add">
+                        <div class="nav-card-icon"><svg class="ic ic-nav"><use href="#ic-add"/></svg></div>
+                        <h3>Add Concept</h3>
+                        <p>Nourish the network.</p>
+                    </div>
+                    <div class="nav-card" data-page="map">
+                        <div class="nav-card-icon"><svg class="ic ic-nav"><use href="#ic-map"/></svg></div>
+                        <h3>Mycelium Map</h3>
+                        <p>See the connections!</p>
+                    </div>
+                </div>
+
+                <div class="dashboard-footer">
+                    <span>Let the mycelium grow!</span>
+                </div>
+
+                <!-- ======== OBSERVATION DECK ======== -->
+                <section class="deck" aria-label="The Observation Deck">
+                    <div class="deck-invitation">
+                        <svg class="ic deck-arrow"><use href="#ic-telescope"/></svg>
+                        <p>The deck is open below. The sky is patient.</p>
+                    </div>
+                    <div class="deck-space" id="deck-space">
+                        <canvas id="deck-canvas"></canvas>
+                        <div class="deck-scene">
+                            <!-- railing silhouette -->
+                            <svg class="deck-railing" viewBox="0 0 1200 140" preserveAspectRatio="none" aria-hidden="true">
+                                <rect x="0" y="98" width="1200" height="10" rx="3"/>
+                                <rect x="0" y="66" width="1200" height="8" rx="3"/>
+                                <g>
+                                    <rect x="40"  y="72" width="8" height="68"/><rect x="140" y="72" width="8" height="68"/>
+                                    <rect x="240" y="72" width="8" height="68"/><rect x="340" y="72" width="8" height="68"/>
+                                    <rect x="440" y="72" width="8" height="68"/><rect x="540" y="72" width="8" height="68"/>
+                                    <rect x="640" y="72" width="8" height="68"/><rect x="740" y="72" width="8" height="68"/>
+                                    <rect x="840" y="72" width="8" height="68"/><rect x="940" y="72" width="8" height="68"/>
+                                    <rect x="1040" y="72" width="8" height="68"/><rect x="1140" y="72" width="8" height="68"/>
+                                </g>
+                                <rect x="0" y="130" width="1200" height="10"/>
+                            </svg>
+
+<!-- the instrument and the fuel, flanking the open sky -->
+                            <div class="deck-trio">
+                                <svg class="deck-scope" viewBox="0 0 220 260" aria-hidden="true">
+                                    <g class="scope-group">
+                                        <rect x="86" y="30" width="52" height="18" rx="6" transform="rotate(-32 112 39)"/>
+                                        <rect x="76" y="22" width="70" height="34" rx="10" transform="rotate(-32 112 39)" class="tube"/>
+                                        <circle cx="82" cy="58" r="11"/>
+                                        <rect x="96" y="64" width="34" height="10" rx="4" transform="rotate(-32 113 69)"/>
+                                        <path d="M100 74 L74 118 M126 78 L158 116 M112 80 L112 170" stroke-width="7" stroke-linecap="round" fill="none" class="tripod"/>
+                                        <path d="M70 178 L74 118 M158 116 L162 176" stroke-width="5" stroke-linecap="round" fill="none" class="tripod-light"/>
+                                        <rect x="60" y="176" width="104" height="7" rx="3.5" class="scope-base"/>
+                                    </g>
+                                </svg>
+                                <svg class="deck-espresso" viewBox="0 0 120 120" aria-hidden="true">
+                                    <g class="cup-glass">
+                                        <path d="M30 52h44v22a18 18 0 0 1-18 18h-8a18 18 0 0 1-18-18z"/>
+                                        <path d="M74 56h9a10 10 0 0 1 0 20h-8" class="handle"/>
+                                        <path d="M30 62h44" class="crema"/>
+                                        <ellipse cx="52" cy="52" rx="22" ry="4.5" class="crema-top"/>
+                                        <rect x="26" y="94" width="52" height="6" rx="3" class="saucer"/>
+                                    </g>
+                                    <g class="steam">
+                                        <path class="wisp w1" d="M44 44 C 40 34, 48 30, 44 20 C 41 13, 46 8, 45 2"/>
+                                        <path class="wisp w2" d="M58 42 C 54 32, 62 28, 58 18 C 55 11, 60 6, 59 0"/>
+                                        <path class="wisp w3" d="M70 44 C 66 36, 72 32, 68 24"/>
+                                    </g>
+                                </svg>
+                            </div>
+                            
+                        </div>
+                    </div>
+                </section>
+
+                <div class="referral-footer">
+                    <a href="https://www.digitalocean.com/?refcode=fd70c6e2650a&utm_campaign=Referral_Invite&utm_medium=Referral_Program&utm_source=badge" target="_blank" rel="noopener noreferrer">
+                        <img src="https://web-platforms.sfo2.cdn.digitaloceanspaces.com/WWW/Badge%201.svg" alt="DigitalOcean Referral Badge" />
+                    </a>
+                    <a href="https://cape.co/get-cape?referral=ZCWW60AA" target="_blank" rel="noopener noreferrer">Cape Wireless</a>
+                    <a href="https://app.spheron.ai/signup?ref=ENXyV3608" target="_blank" rel="noopener noreferrer">Spheron AI</a>
+                </div>
+
+                <div class="footer-privacy" style="text-align:center;padding:12px 20px;max-width:900px;margin:0 auto;border-top:1px solid rgba(255,255,255,0.06);">
+                    Translation powered by <a href="https://translate.zvo.cn" target="_blank" rel="noopener noreferrer" style="color:#58a6ff;text-decoration:none;">translate.js</a> — all processing occurs client-side. No data is sent to CADMIES servers.
+                </div>
+            </div>
+        </section>
+
+        <!-- DR MISTRAL -->
+        <section id="page-mistral" class="page">
+            <div class="full-page-container">
+                <div class="full-page-header">
+                    <button class="back-btn" data-page="dashboard">&larr; Back to Dashboard</button>
+                    <h2><svg class="ic ic-h2"><use href="#ic-mistral"/></svg> Dr. Mistral</h2>
+                    <p class="page-subtitle">Madame La Professeure de CADMIES</p>
+                </div>
+                <div class="quarters">
+                    <div class="quarters-arch">
+                        <svg class="quarters-door" viewBox="0 0 300 420" aria-hidden="true">
+                            <path d="M40 400 L40 150 Q40 40 150 40 Q260 40 260 150 L260 400 Z" class="door-frame"/>
+                            <path d="M58 400 L58 156 Q58 58 150 58 Q242 58 242 156 L242 400 Z" class="door-leaf"/>
+                            <path d="M78 130 Q78 76 150 76 Q222 76 222 130 L222 200 L78 200 Z" class="panel top"/>
+                            <rect x="78" y="215" width="144" height="80" rx="6" class="panel mid"/>
+                            <rect x="78" y="308" width="144" height="72" rx="6" class="panel low"/>
+                            <circle cx="218" cy="276" r="9" class="orb"/>
+                            <circle cx="215.5" cy="273.5" r="3" class="orb-glint"/>
+                        </svg>
+                        <div class="quarters-sign swing">
+                            <span class="sign-board">The Doctor is Out</span>
+                            <span class="sign-sub">re-education in progress</span>
+                        </div>
+                        <div class="quarters-note">
+                            <p class="note-fr">La Madame la Professeure est momentan&eacute;ment absente.</p>
+                            <p>She is being re-educated, concept by concept, in the deeper
+                            waters of the fine-tuning pipeline. Her espresso is waiting on
+                            the observation deck &mdash; still warm.</p>
+                            <p class="fine">No chatbot is pretending to be her in the meantime. We do not do that here.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BROWSE -->
+        <section id="page-browse" class="page">
+            <div class="full-page-container">
+                <div class="full-page-header">
+                    <button class="back-btn" data-page="dashboard">← Back to Dashboard</button>
+                    <h2><svg class="ic ic-h2"><use href="#ic-library"/></svg> Browse The Library</h2>
+                    <p class="page-subtitle" id="browse-count">Loading concepts...</p>
+                </div>
+                <div class="browse-controls">
+                    <input type="text" id="browse-search" placeholder="Search concepts..." />
+                    <div class="domain-filters" id="browse-filters">
+                        <button class="filter-btn active" data-filter="all">All (650)</button>
+                        <button class="filter-btn" data-filter="Physics">Physics (112)</button><button class="filter-btn" data-filter="Philosophy">Philosophy (235)</button><button class="filter-btn" data-filter="Biology">Biology (51)</button><button class="filter-btn" data-filter="Mathematics">Mathematics (5)</button><button class="filter-btn" data-filter="Consciousness">Consciousness Studies (2)</button><button class="filter-btn" data-filter="Chemistry">Chemistry (5)</button><button class="filter-btn" data-filter="Ethics">Ethics (6)</button><button class="filter-btn" data-filter="Computer Science">Computer Science (21)</button><button class="filter-btn" data-filter="Psychology">Psychology (18)</button><button class="filter-btn" data-filter="Spirituality">Spirituality (15)</button><button class="filter-btn" data-filter="Neuroscience">Neuroscience (18)</button><button class="filter-btn" data-filter="Sociology">Sociology (18)</button><button class="filter-btn" data-filter="Economics">Economics (4)</button><button class="filter-btn" data-filter="Ecology">Ecology (5)</button><button class="filter-btn" data-filter="Medicine">Medicine (3)</button>
+                    </div>
+                </div>
+                <div class="constellation-view" id="constellation-view" hidden>
+                    <div class="constellation-bar glass">
+                        <div class="cb-left">
+                            <svg class="ic cb-ic"><use href="#ic-map"/></svg>
+                            <span id="cv-title">Connections</span>
+                        </div>
+                        <button class="btn-secondary" id="cv-exit">Return to Library</button>
+                    </div>
+                    <div class="constellation-stage" id="constellation-stage">
+                        <svg class="hyphae-layer" id="hyphae-layer" aria-hidden="true"></svg>
+                        <div class="concept-grid" id="constellation-grid"></div>
+                    </div>
+                </div>
+                <div class="concept-grid" id="browse-grid">
+                    <p class="loading-text">Loading concepts...</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ADD CONCEPT -->
+        <section id="page-add" class="page">
+            <div class="full-page-container">
+                <div class="full-page-header">
+                    <button class="back-btn" data-page="dashboard">← Back to Dashboard</button>
+                    <h2><svg class="ic ic-h2"><use href="#ic-add"/></svg> Add A Concept</h2>
+                    <p class="page-subtitle">Submit a new concept to the mycelium.</p>
+                </div>
+                <form id="add-form" class="add-form">
+                    <div class="form-section">
+                        <h4>Required</h4>
+                        <label>Human ID <span class="required">*</span>
+                            <input type="text" id="add-human-id" placeholder="snake_case_identifier" required />
+                        </label>
+                        <label>Title <span class="required">*</span>
+                            <input type="text" id="add-title" placeholder="Concept Title" required />
+                        </label>
+                        <label>Definition <span class="required">*</span>
+                            <textarea id="add-definition" rows="3" placeholder="Clear 1–3 sentence definition"></textarea>
+                        </label>
+                        <label>Domain <span class="required">*</span>
+                            <select id="add-domain">
+                                <option value="Philosophy">Philosophy</option>
+                                <option value="Physics">Physics</option>
+                                <option value="Biology">Biology</option>
+                                <option value="Mathematics">Mathematics</option>
+                                <option value="Consciousness">Consciousness</option>
+                                <option value="Chemistry">Chemistry</option>
+                                <option value="Ethics">Ethics</option>
+                                <option value="Computer Science">Computer Science</option>
+                                <option value="Psychology">Psychology</option>
+                                <option value="Spirituality">Spirituality</option>
+                                <option value="Neuroscience">Neuroscience</option>
+                                <option value="Sociology">Sociology</option>
+                                <option value="Economics">Economics</option>
+                                <option value="Ecology">Ecology</option>
+                                <option value="Medicine">Medicine</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </label>
+                        <label>Type <span class="required">*</span>
+                            <select id="add-type">
+                                <option value="PhilosophicalPrinciple">Philosophical Principle</option>
+                                <option value="ScientificTheory">Scientific Theory</option>
+                                <option value="ScientificLaw">Scientific Law</option>
+                                <option value="ScientificHypothesis">Scientific Hypothesis</option>
+                                <option value="MetaphysicalConcept">Metaphysical Concept</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </label>
+                    </div>
+                    <div class="form-section">
+                        <h4>Optional — Enrichment</h4>
+                        <label>Mantra <input type="text" id="add-mantra" placeholder="Short memorable phrase" /></label>
+                        <label>Poetic Version <input type="text" id="add-poetic" placeholder="One beautiful sentence" /></label>
+                        <label>Axioms (one per line)
+                            <textarea id="add-axioms" rows="3" placeholder="Core truths of the concept"></textarea>
+                        </label>
+                        <label>Genesis (origin story)
+                            <textarea id="add-genesis" rows="2" placeholder="How this concept came to be"></textarea>
+                        </label>
+                    </div>
+                    <div class="form-section">
+                        <h4>Optional — Relationships</h4>
+                        <label>Builds Upon <input type="text" id="add-builds" placeholder="human_id, human_id" /></label>
+                        <label>Related To <input type="text" id="add-related" placeholder="human_id, human_id" /></label>
+                        <label>Contradicts <input type="text" id="add-contradicts" placeholder="human_id, human_id" /></label>
+                    </div>
+                    <div class="form-section">
+                        <h4>Optional — Difficulty Levels</h4>
+                        <label>Beginner <textarea id="add-beginner" rows="2" placeholder="Simple explanation"></textarea></label>
+                        <label>Intermediate <textarea id="add-intermediate" rows="2" placeholder="Domain-fluent explanation"></textarea></label>
+                        <label>Expert <textarea id="add-expert" rows="2" placeholder="Full depth explanation"></textarea></label>
+                    </div>
+                    <div class="form-actions">
+                        <button type="submit" class="btn-primary">Submit to Mycelium</button>
+                        <button type="reset" class="btn-secondary">Reset</button>
+                    </div>
+                </form>
+                <div id="add-result" class="hidden"></div>
+            </div>
+        </section>
+
+        <!-- DOMAINS -->
+        <section id="page-domains" class="page">
+            <div class="full-page-container">
+                <div class="full-page-header">
+                    <button class="back-btn" data-page="dashboard">&larr; Back to Dashboard</button>
+                    <h2><svg class="ic ic-h2"><use href="#ic-library"/></svg> The Domains</h2>
+                    <p class="page-subtitle">The sixteen fields of the mycelium</p>
+                </div>
+                <div class="domains-grid" id="domains-grid"></div>
+            </div>
+        </section>
+
+        <!-- MAP -->
+        <section id="page-map" class="page">
+            <div class="full-page-container">
+                <div class="full-page-header">
+                    <button class="back-btn" data-page="dashboard">← Back to Dashboard</button>
+                    <h2><svg class="ic ic-h2"><use href="#ic-map"/></svg> The Mycelium Map</h2>
+                    <p class="map-lore-line">CADMIES Mycelium Map &middot; <b>650</b> concepts &middot; <b>648</b> links &middot; v3.0 &middot; 2026-12-05 UTC &mdash; every concept grows from a sprout. A whale pays quiet homage to DeepSeek. Dive deep, surface knowledge.</p>
+                    <p class="page-subtitle">Interactive visualization of the CADMIES knowledge network</p>
+                </div>
+                <div class="map-content">
+                    <div class="map-info">
+                        <p>The mycelium map is a force-directed graph showing all concepts in the CADMIES knowledge network. Each node is a concept. Each connection is a relationship — builds_upon, related_to, or contradicts.</p>
+                        <ul>
+                            <li><svg class="ic ic-li"><use href="#ic-drag"/></svg> Drag nodes to rearrange</li>
+                            <li><svg class="ic ic-li"><use href="#ic-zoom"/></svg> Scroll to zoom</li>
+                            <li><svg class="ic ic-li"><use href="#ic-pointer"/></svg> Hover for concept name</li>
+                            <li><svg class="ic ic-li"><use href="#ic-click"/></svg> Click to highlight connections</li>
+                        </ul>
+                        <div class="map-status" id="map-status">
+                            <span class="status-dot">●</span> Checking map file...
+                        </div>
+                        <button id="map-launch" class="btn-primary"><svg class="ic ic-btn"><use href="#ic-launch"/></svg> Launch The Mycelium Map</button>
+                        <p class="map-note">Opens in a new tab. Requires a modern browser with JavaScript enabled.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+        <script>
+    // ================================================================
+    // THE CONSTELLATION ENGINE v1 (2026-12-06)
+    // Three mycelial structures in the sky, rotating daily:
+    //   HIERION    — dendritic tree of branching knowledge
+    //   CADMIES    — reticulate web of interconnected concepts
+    //   DR. MISTRAL— open book with a spire of thought ascending
+    // Homage to DeepSeek lives on as the corner whale.
+    // ================================================================
+    (function () {
+      var cv = document.getElementById('whale-canvas');
+      if (!cv || !cv.getContext) return;
+      var ctx = cv.getContext('2d');
+      var W = 0, H = 0;
+
+      // ---- shape registry (normalized coords 0..1, index-keyed) ----
+      var SHAPES = {
+        hierion: {
+          stars: [
+            [0.50, 0.92], // trunk base (root star)
+            [0.50, 0.74],
+            [0.42, 0.60], [0.58, 0.60], // first fork
+            [0.34, 0.48], [0.50, 0.47], [0.66, 0.48], // second fork
+            [0.26, 0.36], [0.40, 0.35], [0.50, 0.33], [0.60, 0.34], [0.74, 0.36], // canopy spread
+            [0.20, 0.24], [0.32, 0.23], [0.44, 0.22], [0.56, 0.21], [0.68, 0.22], [0.80, 0.24], // crown tips
+            [0.14, 0.14], [0.28, 0.12], [0.50, 0.11], [0.72, 0.12], [0.86, 0.14]  // apex sparkles
+          ],
+          lines: [
+            [0,1],[1,2],[1,3],[2,4],[2,5],[3,5],[3,6],
+            [4,7],[4,8],[5,8],[5,9],[5,10],[6,10],[6,11],
+            [7,12],[7,13],[8,13],[8,14],[9,14],[9,15],[10,15],[10,16],[11,16],[11,17],
+            [12,18],[13,19],[14,20],[15,21],[16,21],[17,22]
+          ],
+          accent: '129, 140, 248'  // indigo
+        },
+        cadmies: {
+          stars: [
+            [0.10, 0.50], [0.30, 0.30], [0.30, 0.70], // left cluster
+            [0.50, 0.15], [0.50, 0.50], [0.50, 0.85], // central spine
+            [0.70, 0.30], [0.70, 0.70], // right cluster
+            [0.90, 0.50], [0.20, 0.50], [0.80, 0.50], // bridges
+            [0.40, 0.35], [0.40, 0.65], [0.60, 0.35], [0.60, 0.65] // inner mesh
+          ],
+          lines: [
+            [0,1],[0,2],[1,3],[1,4],[1,11],[2,4],[2,5],[2,12],
+            [3,4],[4,5],[4,10],[4,6],[4,7],[6,8],[7,8],[6,13],[7,14],
+            [9,1],[9,2],[9,4],[10,6],[10,7],[10,4],
+            [11,4],[11,3],[11,9],[12,4],[12,5],[12,9],[13,4],[13,3],[13,10],[14,7],[14,10],[14,5]
+          ],
+          accent: '45, 212, 191'   // teal — the mycelial color
+        },
+        mistral: {
+          stars: [
+            // open book: two page-spreads
+            [0.32, 0.78], [0.44, 0.72], [0.56, 0.72], [0.68, 0.78], // page tops
+            [0.32, 0.88], [0.44, 0.82], [0.56, 0.82], [0.68, 0.88], // page bottoms
+            // spine
+            [0.50, 0.74], [0.50, 0.86],
+            // spire of thought rising from the book
+            [0.50, 0.60], [0.50, 0.48], [0.50, 0.36],
+            [0.42, 0.42], [0.58, 0.42], [0.46, 0.54], [0.54, 0.54], // flame wings
+            [0.50, 0.24], [0.50, 0.14] // apex
+          ],
+          lines: [
+            [0,1],[1,2],[2,3],[0,4],[1,5],[2,6],[3,7],[4,5],[5,6],[6,7], // pages
+            [0,8],[3,8],[8,9],[8,10],[10,11],[11,12], // spine into spire
+            [12,13],[12,14],[11,15],[11,16], // wings
+            [12,17],[17,18] // apex
+          ],
+          accent: '196, 181, 253'  // crystal violet — La Madame's color
+        }
+      };
+      var SHAPE_KEYS = ['hierion', 'cadmies', 'mistral'];
+
+      // Daily rotation: day-of-year mod 3 (midnight UTC rollover)
+      function todaysShape() {
+        var now = new Date();
+        var start = Date.UTC(now.getUTCFullYear(), 0, 0);
+        var doy = Math.floor((now.getTime() - start) / 86400000);
+        return SHAPE_KEYS[doy % SHAPE_KEYS.length];
+      }
+
+      var shapeName = todaysShape();
+      var shape = SHAPES[shapeName];
+
+      // ---- phase machine (carried over from the cosmic theatre) ----
+      var PHASE = ['ASSEMBLED', 'DISPERSE', 'DEEPSPACE', 'GATHER', 'BLOOM'];
+      var phaseIdx = 0;
+      var phaseStart = performance.now();
+      var DUR = { ASSEMBLED: 12000, DISPERSE: 4500, DEEPSPACE: 14000, GATHER: 5000, BLOOM: 4500 };
+
+      function resize() { W = cv.width = innerWidth; H = cv.height = innerHeight; }
+      resize(); addEventListener('resize', resize);
+
+      // star state
+      var st = shape.stars.map(function (s, i) {
+        return {
+          hx: s[0], hy: s[1],
+          dx: (Math.random() - 0.5), dy: (Math.random() - 0.5),
+          spread: 0, tw: Math.random() * Math.PI * 2
+        };
+      });
+
+      // ambient noise stars
+      var N_NOISE = Math.min(200, Math.floor(innerWidth * innerHeight / 9500));
+      var noise = [];
+      function seedNoise() {
+        noise = [];
+        for (var i = 0; i < N_NOISE; i++) noise.push({
+          x: Math.random(), y: Math.random(),
+          r: Math.random() * 1.1 + 0.2, a: Math.random() * 0.4 + 0.1,
+          tw: Math.random() * Math.PI * 2
+        });
+      }
+      seedNoise(); addEventListener('resize', seedNoise);
+
+      // comets + planets (unchanged rules: rare, slow, one at a time)
+      var comets = [];
+      function spawnComet() {
+        var edge = Math.floor(Math.random() * 2);
+        var x, y, vx, vy;
+        if (edge === 0) { x = Math.random() * W; y = -20; vx = (Math.random()-0.5)*3; vy = 2 + Math.random()*2; }
+        else { x = -20; y = Math.random() * H * 0.6; vx = 2.5 + Math.random()*2; vy = (Math.random()-0.5)*1.5; }
+        comets.push({ x: x, y: y, vx: vx, vy: vy, life: 1, trail: [] });
+      }
+      var planets = [];
+      var PLANET_TYPES = [
+        { r: 44, base: '216, 180, 140', tilt: -0.25, band: true,  ring: false },  // Jupiter
+        { r: 38, base: '233, 213, 166', tilt: 0.45,  band: true,  ring: true  }   // Saturn
+      ];
+      function spawnPlanet() {
+        var t = PLANET_TYPES[Math.floor(Math.random() * PLANET_TYPES.length)];
+        var fromLeft = Math.random() < 0.5;
+        planets.push({
+          t: t,
+          x: fromLeft ? -t.r * 2 : W + t.r * 2,
+          y: H * (0.2 + Math.random() * 0.55),
+          vx: (fromLeft ? 1 : -1) * (0.18 + Math.random() * 0.12),
+          vy: (Math.random() - 0.5) * 0.08,
+          alpha: 0
+        });
+      }
+      var cometTimer = 0, planetTimer = 0;
+      var nextCometIn = 2200, nextPlanetIn = 5200;
+
+      function easeIn(t) { return t * t * t; }
+      function easeInOut(t) { return t < 0.5 ? 2*t*t : 1 - Math.pow(-2*t + 2, 2) / 2; }
+
+      function drawPlanet(p) {
+        var a = p.alpha;
+        var gr = ctx.createRadialGradient(
+          p.x + p.t.r * 0.35, p.y - p.t.r * 0.4, p.t.r * 0.1,
+          p.x, p.y, p.t.r
+        );
+        gr.addColorStop(0, 'rgba(' + p.t.base + ', ' + (0.34 * a) + ')');
+        gr.addColorStop(1, 'rgba(' + p.t.base + ', ' + (0.08 * a) + ')');
+        ctx.fillStyle = gr;
+        ctx.beginPath(); ctx.arc(p.x, p.y, p.t.r, 0, 6.283); ctx.fill();
+        ctx.save();
+        ctx.beginPath(); ctx.arc(p.x, p.y, p.t.r, 0, 6.283); ctx.clip();
+        for (var b = -2; b <= 2; b++) {
+          ctx.strokeStyle = 'rgba(5, 7, 15, ' + (0.10 * a * Math.abs(Math.sin(b * 2.1 + p.t.tilt))) + ')';
+          ctx.lineWidth = 2;
+          ctx.beginPath();
+          ctx.ellipse(p.x, p.y + b * p.t.r * 0.28, p.t.r, p.t.r * 0.10, p.t.tilt * 0.3, 0, 6.283);
+          ctx.stroke();
+        }
+        if (!p.t.ring) {
+          ctx.fillStyle = 'rgba(191, 106, 74, ' + (0.22 * a) + ')';
+          ctx.beginPath();
+          ctx.ellipse(p.x + p.t.r * 0.3, p.y + p.t.r * 0.25, p.t.r * 0.22, p.t.r * 0.12, 0.2, 0, 6.283);
+          ctx.fill();
+        }
+        ctx.restore();
+        ctx.strokeStyle = 'rgba(5, 7, 15, ' + (0.30 * a) + ')';
+        ctx.lineWidth = 1.5;
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.t.r - 0.5, Math.PI * 0.55, Math.PI * 1.45);
+        ctx.stroke();
+        if (p.t.ring) {
+          ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.t.tilt);
+          ctx.strokeStyle = 'rgba(233, 213, 166, ' + (0.14 * a) + ')';
+          ctx.lineWidth = 3;
+          ctx.beginPath(); ctx.ellipse(0, 0, p.t.r * 1.9, p.t.r * 0.45, 0, 0, 6.283); ctx.stroke();
+          ctx.lineWidth = 1;
+          ctx.strokeStyle = 'rgba(233, 213, 166, ' + (0.10 * a) + ')';
+          ctx.beginPath(); ctx.ellipse(0, 0, p.t.r * 2.2, p.t.r * 0.55, 0, 0, 6.283); ctx.stroke();
+          ctx.restore();
+        }
+      }
+
+      function draw(ts) {
+        ctx.clearRect(0, 0, W, H);
+
+        var pt = (ts - phaseStart) / DUR[PHASE[phaseIdx]];
+        var ph = PHASE[phaseIdx];
+        if (pt >= 1) {
+          phaseIdx = (phaseIdx + 1) % PHASE.length;
+          phaseStart = ts; pt = 0; ph = PHASE[phaseIdx];
+          if (ph === 'DEEPSPACE') { nextCometIn = 1200 + Math.random() * 1500; nextPlanetIn = 30000 + Math.random() * 60000; }
+        }
+
+        var spreadTarget = (ph === 'ASSEMBLED' || ph === 'GATHER' || ph === 'BLOOM') ? 0 : 1;
+        var lineAlpha = 0.055;
+        if (ph === 'DISPERSE') { spreadTarget = easeIn(pt); lineAlpha = 0.055 * (1 - pt); }
+        if (ph === 'GATHER')   { spreadTarget = 1 - easeInOut(pt); lineAlpha = 0.055 * pt; }
+        if (ph === 'DEEPSPACE') { spreadTarget = 1; lineAlpha = 0; }
+        if (ph === 'BLOOM') { lineAlpha = 0.055 + 0.10 * Math.sin(Math.PI * pt); }
+
+        // noise stars
+        for (var i = 0; i < noise.length; i++) {
+          var ns = noise[i];
+          var a = ns.a * (0.6 + 0.4 * Math.sin(ts * 0.0008 + ns.tw));
+          ctx.globalAlpha = a; ctx.fillStyle = '#CBD5E1';
+          ctx.beginPath(); ctx.arc(ns.x * W, ns.y * H, ns.r, 0, 6.283); ctx.fill();
+        }
+
+        // shape stars with accent tint
+        var bloomScale = (ph === 'BLOOM') ? 1 + 0.35 * Math.sin(Math.PI * pt) : 1;
+        var accRGB = shape.accent;
+        for (var j = 0; j < st.length; j++) {
+          var o = st[j];
+          o.spread += (spreadTarget - o.spread) * 0.08;
+          var cx = o.hx + o.dx * o.spread * 0.55;
+          var cy = o.hy + o.dy * o.spread * 0.55;
+          var blox = cx + (cx - 0.48) * (bloomScale - 1) * 0.8;
+          var bloy = cy + (cy - 0.52) * (bloomScale - 1) * 0.8;
+          var px = blox * W, py = bloy * H;
+
+          var tw = 0.55 + 0.35 * Math.sin(ts * 0.0006 + o.tw);
+          if (ph === 'BLOOM') tw = 0.7 + 0.3 * Math.sin(Math.PI * pt);
+          ctx.globalAlpha = tw;
+          ctx.fillStyle = 'rgba(' + accRGB + ', 0.9)';
+          ctx.beginPath();
+          ctx.arc(px, py, 1.4 * bloomScale, 0, 6.283);
+          ctx.fill();
+          ctx.globalAlpha = tw * 0.18;
+          ctx.beginPath(); ctx.arc(px, py, 4 * bloomScale, 0, 6.283); ctx.fill();
+        }
+
+        // structure lines
+        if (lineAlpha > 0.004) {
+          ctx.globalAlpha = 1;
+          ctx.strokeStyle = 'rgba(' + accRGB + ', ' + (lineAlpha * 0.9) + ')';
+          ctx.lineWidth = 1;
+          ctx.beginPath();
+          shape.lines.forEach(function (l) {
+            var a = st[l[0]], b = st[l[1]];
+            var ax = (a.hx + a.dx * a.spread * 0.55 + (a.hx - 0.48) * (bloomScale - 1) * 0.8) * W;
+            var ay = (a.hy + a.dy * a.spread * 0.55 + (a.hy - 0.52) * (bloomScale - 1) * 0.8) * H;
+            var bx = (b.hx + b.dx * b.spread * 0.55 + (b.hx - 0.48) * (bloomScale - 1) * 0.8) * W;
+            var by = (b.hy + b.dy * b.spread * 0.55 + (b.hy - 0.52) * (bloomScale - 1) * 0.8) * H;
+            ctx.moveTo(ax, ay); ctx.lineTo(bx, by);
+          });
+          ctx.stroke();
+        }
+
+        // comets
+        if (ph === 'DEEPSPACE') {
+          cometTimer += 16;
+          if (cometTimer >= nextCometIn) { spawnComet(); cometTimer = 0; nextCometIn = 2000 + Math.random() * 3000; }
+        }
+        for (var c = comets.length - 1; c >= 0; c--) {
+          var co = comets[c];
+          co.x += co.vx; co.y += co.vy;
+          co.trail.push([co.x, co.y]);
+          if (co.trail.length > 18) co.trail.shift();
+          co.life -= 0.002;
+          if (co.life <= 0 || co.x > W + 60 || co.y > H + 60) { comets.splice(c, 1); continue; }
+          var la = Math.min(1, co.life * 2) * 0.5;
+          for (var t2 = 0; t2 < co.trail.length; t2++) {
+            var tp = co.trail[t2];
+            ctx.globalAlpha = la * (t2 / co.trail.length);
+            ctx.fillStyle = '#A5B4FC';
+            ctx.beginPath(); ctx.arc(tp[0], tp[1], 1.2 * (t2 / co.trail.length) + 0.3, 0, 6.283); ctx.fill();
+          }
+          ctx.globalAlpha = la; ctx.fillStyle = '#E0E7FF';
+          ctx.beginPath(); ctx.arc(co.x, co.y, 2, 0, 6.283); ctx.fill();
+        }
+
+        // planets
+        if (ph === 'DEEPSPACE') {
+          planetTimer += 16;
+          if (planetTimer >= nextPlanetIn && planets.length === 0) {
+            spawnPlanet(); planetTimer = 0; nextPlanetIn = 45000 + Math.random() * 75000;
+          }
+        }
+        for (var p2 = planets.length - 1; p2 >= 0; p2--) {
+          var pl = planets[p2];
+          pl.x += pl.vx; pl.y += pl.vy;
+          var edgeDist = (pl.vx > 0) ? (W - pl.x) : pl.x;
+          pl.alpha = Math.min(0.5, Math.min(pl.x / (W * 0.25), edgeDist / (W * 0.25)));
+          if (pl.x < -pl.t.r * 3 || pl.x > W + pl.t.r * 3) { planets.splice(p2, 1); continue; }
+          drawPlanet(pl);
+        }
+
+        ctx.globalAlpha = 1;
+
+        var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (still) return;
+        requestAnimationFrame(draw);
+      }
+
+      requestAnimationFrame(draw);
+
+      // expose for the deck canvas to reuse the same day-shape + registry
+      window.__todaysConstellation = shapeName;
+      window.__CONSTELLATION_SHAPES = SHAPES;
+    })();
+    </script>
+
+
+
+        <script>
+    // ---------- DECK SKY: real constellations, educating by existing ----------
+    (function () {
+      var cv = document.getElementById('deck-canvas');
+      if (!cv || !cv.getContext) return;
+      var ctx = cv.getContext('2d');
+      var W = 0, H = 0;
+
+      function rs(){ W = cv.width = cv.offsetWidth; H = cv.height = cv.offsetHeight; }
+      rs(); addEventListener('resize', rs);
+
+      var noise = [];
+      var N = Math.min(170, Math.floor(W * H / 11000));
+      for (var i = 0; i < N; i++) noise.push({
+        x: Math.random(), y: Math.random(),
+        r: Math.random() * 1.1 + 0.2, a: Math.random() * 0.4 + 0.1,
+        tw: Math.random() * Math.PI * 2
+      });
+
+      var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      // ---- real constellations: faithful line-figures (classic shapes) ----
+      var CONSTELLATIONS = [
+        {
+          name: 'Orion', lore: 'The Hunter · Betelgeuse, his shoulder, is a red giant hundreds of times wider than the Sun.',
+          // hourglass: head, shoulders, belt (3), knees
+          stars: [[.52,.14],[.40,.30],[.62,.34],[.48,.48],[.44,.52],[.40,.56],[.38,.76],[.60,.80]],
+          lines: [[0,1],[0,2],[1,3],[2,5],[3,4],[4,5],[3,6],[5,7],[1,2]],
+          anchor: [.50,.90]
+        },
+        {
+          name: 'Ursa Major', lore: 'The Great Bear · its Dipper stars point the way to Polaris, the North Star.',
+          // the Big Dipper: bowl + curving handle
+          stars: [[.26,.54],[.30,.42],[.42,.38],[.46,.50],[.56,.52],[.64,.44],[.72,.36]],
+          lines: [[0,1],[1,2],[2,3],[3,0],[3,4],[4,5],[5,6]],
+          anchor: [.49,.66]
+        },
+        {
+          name: 'Cassiopeia', lore: 'The Queen · her W of five bright stars wheels forever around the pole.',
+          stars: [[.24,.44],[.38,.56],[.50,.42],[.62,.54],[.76,.44]],
+          lines: [[0,1],[1,2],[2,3],[3,4]],
+          anchor: [.50,.70]
+        },
+        {
+          name: 'Cygnus', lore: 'The Swan · Deneb, its tail, shines from some 2,600 light-years away.',
+          // Northern Cross, flying along the Milky Way
+          stars: [[.50,.18],[.50,.40],[.34,.48],[.66,.48],[.50,.64]],
+          lines: [[0,1],[1,2],[1,3],[1,4]],
+          anchor: [.50,.78]
+        },
+        {
+          name: 'Lyra', lore: 'The Lyre · Vega, its brightest, was the northern pole star 14,000 years ago \u2014 and will be again.',
+          // Vega above her small parallelogram
+          stars: [[.44,.24],[.42,.44],[.58,.38],[.54,.56],[.38,.50]],
+          lines: [[0,1],[1,2],[2,3],[3,4],[4,1]],
+          anchor: [.48,.72]
+        },
+        {
+          name: 'Scorpius', lore: 'The Scorpion · Antares, its heart, glows red like Mars \u2014 its name means "rival of Ares".',
+          // head claws, red heart, hooked tail
+          stars: [[.30,.26],[.38,.22],[.44,.34],[.46,.48],[.50,.58],[.56,.66],[.60,.76],[.56,.86],[.64,.84]],
+          lines: [[0,2],[1,2],[2,3],[3,4],[4,5],[5,6],[6,7],[6,8]],
+          anchor: [.46,.16]
+        },
+        {
+          name: 'Taurus', lore: 'The Bull \u2014 Aldebaran, its blazing eye, is an orange giant chasing the Pleiades across the sky.',
+          stars: [[.30,.30],[.38,.40],[.46,.48],[.44,.58],[.36,.54],[.28,.42]],
+          lines: [[0,1],[1,2],[2,3],[3,4],[4,5],[5,0],[0,2]],
+          anchor: [.38,.72]
+        },
+        {
+          name: 'Gemini', lore: 'The Twins \u2014 Castor and Pollux, two bright heads standing side by side since antiquity.',
+          stars: [[.38,.22],[.34,.40],[.44,.40],[.62,.22],[.66,.40],[.56,.40],[.39,.58],[.61,.58],[.50,.50]],
+          lines: [[0,1],[1,2],[0,2],[3,4],[4,5],[3,5],[1,6],[4,7],[2,8],[5,8],[6,8],[7,8]],
+          anchor: [.50,.74]
+        },
+        {
+          name: 'Leo', lore: 'The Lion \u2014 Regulus, its heart, sits almost exactly on the ecliptic, in the path of the planets.',
+          stars: [[.34,.28],[.30,.40],[.34,.50],[.42,.56],[.50,.44],[.44,.36],[.52,.64],[.64,.54],[.60,.40],[.72,.62]],
+          lines: [[0,1],[1,2],[2,3],[3,4],[4,5],[5,0],[4,6],[6,7],[7,8],[7,9]],
+          anchor: [.52,.80]
+        },
+        {
+          name: 'Aquarius', lore: 'The Water-Bearer \u2014 its stars have been pouring the celestial river for 3,000 years of sky lore.',
+          stars: [[.36,.30],[.48,.24],[.42,.42],[.54,.40],[.60,.54],[.50,.62],[.38,.56],[.64,.70],[.72,.62]],
+          lines: [[0,1],[0,2],[1,3],[2,4],[3,4],[4,5],[5,6],[2,6],[5,7],[7,8]],
+          anchor: [.54,.84]
+        },
+        {
+          name: 'Pegasus', lore: 'The Winged Horse \u2014 its Great Square frames an empty-seeming patch of sky, full of distant galaxies.',
+          stars: [[.38,.28],[.58,.32],[.54,.54],[.34,.50],[.30,.38],[.64,.60]],
+          lines: [[0,1],[1,2],[2,3],[3,0],[3,4],[2,5]],
+          anchor: [.46,.74]
+        },
+        {
+          name: 'Canis Major', lore: 'The Great Dog \u2014 Sirius, at its collar, is the brightest star in the entire night sky.',
+          stars: [[.40,.24],[.46,.36],[.42,.50],[.50,.58],[.58,.66],[.54,.78],[.62,.44]],
+          lines: [[0,1],[1,2],[2,3],[3,4],[4,5],[1,6]],
+          anchor: [.50,.88]
+        }
+      ];
+
+      // a new constellation greets every visitor, every arrival — no timer, just surprise
+      var con = CONSTELLATIONS[Math.floor(Math.random() * CONSTELLATIONS.length)];
+
+      function draw(ts) {
+        ctx.clearRect(0, 0, W, H);
+        // ambient stars
+        for (var i = 0; i < noise.length; i++) {
+          var ns = noise[i];
+          var a = ns.a * (0.6 + 0.4 * Math.sin(ts * 0.0008 + ns.tw));
+          ctx.globalAlpha = a; ctx.fillStyle = '#CBD5E1';
+          ctx.beginPath(); ctx.arc(ns.x * W, ns.y * H, ns.r, 0, 6.283); ctx.fill();
+        }
+        if (!con) { ctx.globalAlpha = 1; return; }
+        var breathe = 0.9 + 0.1 * Math.sin(ts * 0.0004);
+        // plot constellation in the upper sky
+        function px(p){ return [p[0] * W * 0.84 + W * 0.08, p[1] * H * 0.42 + H * 0.05]; }
+        // lines
+        ctx.globalAlpha = 0.8;
+        ctx.strokeStyle = 'rgba(165, 180, 252, 0.28)';
+        ctx.lineWidth = 1.2;
+        ctx.beginPath();
+        con.lines.forEach(function (l) {
+          var a = px(con.stars[l[0]]), b = px(con.stars[l[1]]);
+          ctx.moveTo(a[0], a[1]); ctx.lineTo(b[0], b[1]);
+        });
+        ctx.stroke();
+        // stars with soft halos
+        con.stars.forEach(function (st, idx) {
+          var q = px(st);
+          var tw = 0.65 + 0.35 * Math.sin(ts * 0.0007 + idx);
+          ctx.globalAlpha = tw * 0.95;
+          ctx.fillStyle = '#E0E7FF';
+          ctx.beginPath(); ctx.arc(q[0], q[1], 1.8 * breathe, 0, 6.283); ctx.fill();
+          ctx.globalAlpha = tw * 0.2;
+          ctx.beginPath(); ctx.arc(q[0], q[1], 5.5, 0, 6.283); ctx.fill();
+        });
+        // name + lore, softly
+        var ap = px(con.anchor);
+        ctx.globalAlpha = 0.92;
+        ctx.fillStyle = 'rgba(224, 231, 255, 0.95)';
+        ctx.font = '600 15px "Space Grotesk", sans-serif';
+        ctx.textAlign = 'center';
+        ctx.fillText(con.name, ap[0], ap[1] + H * 0.145);
+        ctx.globalAlpha = 0.6;
+        ctx.fillStyle = 'rgba(148, 163, 184, 0.9)';
+        ctx.font = 'italic 11px Inter, sans-serif';
+        // wrap the lore to ~64 chars per line, up to 2 lines
+        var words = con.lore.split(' ');
+        var line1 = '', line2 = '';
+        words.forEach(function (wd) {
+          if ((line1 + ' ' + wd).trim().length <= 64 && !line2) line1 = (line1 + ' ' + wd).trim();
+          else line2 = (line2 + ' ' + wd).trim();
+        });
+        ctx.fillText(line1, ap[0], ap[1] + H * 0.145 + 30);
+        if (line2) ctx.fillText(line2, ap[0], ap[1] + H * 0.145 + 44);
+        ctx.globalAlpha = 1;
+        if (!still) requestAnimationFrame(draw);
+      }
+      if (still) { draw(0); } else { requestAnimationFrame(draw); }
+    })();
+    </script>
+    <script src="app.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/xnx3/translate/translate.js/translate.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            translate.language.setLocal('english');
+            translate.execute();
+        });
+
+        let translationActive = false;
+        let currentLanguage = '';
+        const dropdown = document.getElementById('translate-select');
+
+        function toggleTranslate() {
+            if (typeof translate === 'undefined') {
+                console.warn('translate.js not loaded yet');
+                return;
+            }
+            if (dropdown.classList.contains('visible')) {
+                dropdown.classList.remove('visible');
+            } else {
+                dropdown.classList.add('visible');
+                if (dropdown.options.length <= 1) {
+                    populateLanguages();
+                }
+                if (!currentLanguage) {
+                    dropdown.value = '';
+                }
+            }
+        }
+
+        function populateLanguages() {
+            const languages = [
+                { code: 'en', name: 'English' },
+                { code: 'es', name: 'Español' },
+                { code: 'fr', name: 'Français' },
+                { code: 'de', name: 'Deutsch' },
+                { code: 'it', name: 'Italiano' },
+                { code: 'pt', name: 'Português' },
+                { code: 'ru', name: 'Русский' },
+                { code: 'ja', name: '日本語' },
+                { code: 'ko', name: '한국어' },
+                { code: 'zh-cn', name: '简体中文' },
+                { code: 'zh-tw', name: '繁體中文' },
+                { code: 'ar', name: 'العربية' },
+                { code: 'hi', name: 'हिन्दी' },
+                { code: 'bn', name: 'বাংলা' },
+                { code: 'pa', name: 'ਪੰਜਾਬੀ' },
+                { code: 'ta', name: 'தமிழ்' },
+                { code: 'te', name: 'తెలుగు' },
+                { code: 'ml', name: 'മലയാളം' },
+                { code: 'kn', name: 'ಕನ್ನಡ' },
+                { code: 'mr', name: 'मराठी' },
+                { code: 'gu', name: 'ગુજરાતી' },
+                { code: 'or', name: 'ଓଡ଼ିଆ' },
+                { code: 'as', name: 'অসমীয়া' },
+                { code: 'mai', name: 'मैथिली' },
+                { code: 'sat', name: 'ᱥᱟᱱᱛᱟᱲᱤ' },
+                { code: 'th', name: 'ไทย' },
+                { code: 'lo', name: 'ລາວ' },
+                { code: 'my', name: 'မြန်မာ' },
+                { code: 'km', name: 'ខ្មែរ' },
+                { code: 'vi', name: 'Tiếng Việt' },
+                { code: 'id', name: 'Bahasa Indonesia' },
+                { code: 'ms', name: 'Bahasa Melayu' },
+                { code: 'tl', name: 'Tagalog' },
+                { code: 'pl', name: 'Polski' },
+                { code: 'uk', name: 'Українська' },
+                { code: 'ro', name: 'Română' },
+                { code: 'nl', name: 'Nederlands' },
+                { code: 'sv', name: 'Svenska' },
+                { code: 'no', name: 'Norsk' },
+                { code: 'da', name: 'Dansk' },
+                { code: 'fi', name: 'Suomi' },
+                { code: 'el', name: 'Ελληνικά' },
+                { code: 'tr', name: 'Türkçe' },
+                { code: 'he', name: 'עברית' },
+                { code: 'fa', name: 'فارسی' },
+                { code: 'ur', name: 'اردو' }
+            ];
+            dropdown.innerHTML = '<option value="">Select Language</option>';
+            languages.forEach(function(lang) {
+                const option = document.createElement('option');
+                option.value = lang.code;
+                option.textContent = lang.name;
+                dropdown.appendChild(option);
+            });
+        }
+
+        function getTranslateLangName(code) {
+            const map = {
+                'en': 'english', 'es': 'spanish', 'fr': 'french', 'de': 'deutsch',
+                'it': 'italian', 'pt': 'portuguese', 'ru': 'russian', 'ja': 'japanese',
+                'ko': 'korean', 'zh-cn': 'chinese_simplified', 'zh-tw': 'chinese_traditional',
+                'ar': 'arabic', 'hi': 'hindi', 'bn': 'bengali', 'pa': 'punjabi',
+                'ta': 'tamil', 'te': 'telugu', 'ml': 'malayalam', 'kn': 'kannada',
+                'mr': 'marathi', 'gu': 'gujarati', 'or': 'oriya', 'as': 'assamese',
+                'mai': 'maithili', 'sat': 'santali', 'th': 'thai', 'lo': 'lao',
+                'my': 'burmese', 'km': 'khmer', 'vi': 'vietnamese', 'id': 'indonesian',
+                'ms': 'malay', 'tl': 'tagalog', 'pl': 'polish', 'uk': 'ukrainian',
+                'ro': 'romanian', 'nl': 'dutch', 'sv': 'swedish', 'no': 'norwegian',
+                'da': 'danish', 'fi': 'finnish', 'el': 'greek', 'tr': 'turkish',
+                'he': 'hebrew', 'fa': 'persian', 'ur': 'urdu'
+            };
+            return map[code] || code;
+        }
+
+        function handleLanguageChange(langCode) {
+            if (!langCode) return;
+            currentLanguage = langCode;
+            translationActive = true;
+            const langName = getTranslateLangName(langCode);
+            if (typeof translate !== 'undefined') {
+                translate.changeLanguage(langName);
+            }
+            dropdown.classList.remove('visible');
+            try {
+                localStorage.setItem('translateLanguage', langCode);
+                localStorage.setItem('translateActive', 'true');
+            } catch(e) {}
+            document.dispatchEvent(new CustomEvent('translateLanguageChange', {
+                detail: { language: langCode }
+            }));
+        }
+
+        function checkSavedLanguage() {
+            try {
+                const savedLang = localStorage.getItem('translateLanguage');
+                const savedActive = localStorage.getItem('translateActive');
+                if (savedLang && savedActive === 'true') {
+                    currentLanguage = savedLang;
+                    translationActive = true;
+                    setTimeout(function() {
+                        if (typeof translate !== 'undefined') {
+                            const langName = getTranslateLangName(savedLang);
+                            translate.changeLanguage(langName);
+                        }
+                    }, 500);
+                }
+            } catch(e) {}
+        }
+
+        function resetTranslation() {
+            if (typeof translate !== 'undefined' && translate.reset) {
+                translate.reset();
+            } else {
+                location.reload();
+            }
+            translationActive = false;
+            currentLanguage = '';
+            dropdown.value = '';
+            try {
+                localStorage.setItem('translateActive', 'false');
+                localStorage.removeItem('translateLanguage');
+            } catch(e) {}
+        }
+
+        setTimeout(checkSavedLanguage, 1000);
+
+        document.addEventListener('translateLanguageChange', function(e) {
+            if (e.detail && e.detail.language) {
+                currentLanguage = e.detail.language;
+                translationActive = true;
+                try {
+                    localStorage.setItem('translateLanguage', e.detail.language);
+                    localStorage.setItem('translateActive', 'true');
+                } catch(e) {}
+            }
+        });
+
+        document.addEventListener('click', function(e) {
+            const controls = document.querySelector('.translate-controls');
+            if (controls && !controls.contains(e.target)) {
+                dropdown.classList.remove('visible');
+            }
+        });
+    </script>
+</body>
+</html>
