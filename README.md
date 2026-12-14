@@ -25,6 +25,18 @@
 
 A philosophical and technical framework for content-addressed, scientifically-validated knowledge storage and sharing.
 
+**Visibility and traceability.** Everything in CADMIES is open and inspectable: the
+concepts, schemas, CIDs, tools, pipeline design, validators, development history, and
+documentation can all be seen, audited, cloned, and replicated by anyone. CIDs are
+content-addressed (DAG-CBOR, SHA-256): re-run the generator on any concept and you get
+the identical CID — change one character and the CID changes. This makes every concept's
+integrity independently verifiable. Concept provenance is carried in each concept's
+metadata (creation date, creator, harvester version, version lineage via
+supersedes/superseded_by). The single exception to openness is the raw source
+conversations harvested into concepts — they are consumed by the pipeline and
+intentionally not retained, because they can contain personal and operational details
+that must not be published.
+
 **To-date:** 636 interconnected concepts, 1,131 cross-domain relationships, 15 canonical domains.
 
 One digital mycelium. One Digital Intelligence librarian. Infinite connections.
