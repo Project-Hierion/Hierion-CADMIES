@@ -1,7 +1,7 @@
 ---
 type: protocol
-version: 1.3.0
-date: 2026-10-17
+version: 1.4.0
+date: 2026-12-14
 status: Living document — updated as conventions evolve
 related: [[NASA-level standards reference]], [[CADMIES-Canon]], [[Architecture Overview]]
 ---
@@ -10,7 +10,7 @@ related: [[NASA-level standards reference]], [[CADMIES-Canon]], [[Architecture O
 
 ## Purpose
 
-This protocol governs how notes are created, formatted, linked, and promoted within the Scientific Obsidian vault. It ensures consistency across Raw CADMIES and Polished CADMIES, making the vault navigable for gardeners, collaborators, and PhDs alike. Standards are informed by NASA-level scientific documentation practices where applicable.
+This protocol governs how notes are created, formatted, linked, and promoted within the Scientific Obsidian vault. It ensures consistency across Raw CADMIES and Polished CADMIES, making the vault navigable for gardeners, collaborators, and PhDs alike. Standards are informed by NASA-level scientific documentation practices, with explicit alignment to international standards where adopted: ISO 8601 (timestamps), ISO 14721/OAIS (archival vocabulary), ISO 690 (citations), FAIR principles (self-assessment lens). See [[standards_alignment_v1.0.0]] — no formal certification is claimed, only honest practice.
 
 **Core Philosophy:** The vault is a living memory. If it isn't written down, it didn't happen. If it's written down vaguely, it's useless later.
 
@@ -290,3 +290,101 @@ generated exports, never maintained documents:
    two-source drift. If a PDF disagrees with the vault, the vault wins.
 5. Converting a SOP to PDF-in-place (replacing the Markdown) is
    forbidden — it breaks wikilinks and validator coverage.
+
+
+***
+
+## World-Class Standards Layer (gardener-approved, 2026-12-14 — v1.4.0)
+
+The protocol now operates to recognized international standards, gardener-style:
+vocabulary and honest self-assessment, no certification costumes. The NASA-level
+foundation remains; this layer makes the vault legible to archivists, data curators,
+and the scholarly record.
+
+### ISO 8601 Timestamp Law (upgrade)
+
+All dates in frontmatter and prose are ISO 8601. Full precision applies:
+
+- Dates: `YYYY-MM-DD` (unchanged, already compliant)
+- Timestamps: `YYYY-MM-DDTHH:MMZ` (Zulu, always — matches Droplet SOP 0.2)
+- A bare date in frontmatter is fine; a *timestamp-bearing claim* in the body
+  ("deployed at...", "logged at...") uses full Zulu format, never local time.
+
+### OAIS Vocabulary (ISO 14721)
+
+When describing vault work in polished notes and SOPs, use the archival
+dialect alongside our own:
+
+| We say | OAIS says |
+|---|---|
+| Harvest a conversation | Ingest (SIP intake) |
+| Minted concept + block | Archival Information Package (AIP) |
+| Proofs + metadata | Provenance Information |
+| CID hashing | Fixity |
+| CAR export / Zenodo bundle | Dissemination Information Package (DIP) |
+| Gateway + repo access | Access services |
+
+Polished notes documenting releases or exports should name their package type:
+"This release is a DIP per OAIS."
+
+### Citation Standard (ISO 690)
+
+External works in polished notes and collaboration records are cited ISO 690-style:
+author, title, year, identifier (DOI preferred, then URL). In-text: (Author, Year).
+The COLLABORATIONS document remains the canonical credit ledger; polished notes
+cite, the ledger attributes.
+
+### FAIR Self-Assessment (per release)
+
+Every polished note that documents a release, export, or dataset ships with a
+short FAIR check — one line each: Findable / Accessible / Interoperable /
+Reusable, scored strong/fair/weak with one honest sentence why. Misses are
+recorded, never smoothed. Full rubric: [[standards_alignment_v1.0.0]].
+
+### Release Artifacts & Zenodo Lane
+
+- Concept corpus releases are packaged in the zenodo-release cell
+  (droplet: projects/cadmies/zenodo-release/artifact/) — never committed
+  to git (Generated-Artifact Law).
+- Release metadata names the creator as Hierion-Gardener with ORCID
+  0009-0000-8877-2731; license CC BY-SA 4.0 for datasets, AGPLv3 with
+  Commons Clause for code.
+- Issued DOIs are recorded in the release note AND the repo README badge,
+  same session, no exceptions.
+- Every shipped artifact carries a recorded checksum; verification steps
+  ride along in the release README. Same bytes, same fingerprint — the CID
+  discipline extended to the outer world.
+
+### ORCID Discipline
+
+- ORCID 0009-0000-8877-2731 appears on published works, release metadata,
+  and the README badge. One identifier, one scientist, no alias soup.
+- Zenodo deposits link the ORCID so the DOI and the researcher connect in
+  the scholarly record.
+- The vault's credit model (Gardener, collaborators, co-gardener) stays
+  as-is; ORCID is the external face, the garden is the internal truth.
+
+### What this layer does NOT change
+
+- Raw notes stay raw. No FAIR check, no OAIS jargon required in session
+  scrawl. Standards touch the polished layer and release artifacts.
+- The voice stays. Honest, specific, human. Standards are the skeleton
+  under the skin — the skin keeps its tattoos.
+- No certification claims, anywhere, ever. We practice world-class;
+  we do not wear its merit badges.
+
+***
+
+## What Changed (v1.3.0 → v1.4.0)
+
+Added: World-Class Standards Layer — ISO 8601 timestamp law extended to prose
+claims; OAIS vocabulary table for polished notes; ISO 690 citation rule;
+per-release FAIR self-assessment; Zenodo/ORCID release-and-credit discipline.
+Related doctrines this session: Pre-Commit Leakage Sweep, Export-On-Demand,
+[[standards_alignment_v1.0.0]].
+
+Why: The gardener decreed world-class standards (2026-12-14). The vault already
+practiced most of this informally; the layer makes it explicit, machine-checkable
+where possible, and legible to the scientific record we are joining via Zenodo
+and ORCID. NASA gave the rigor; ISO/FAIR give the shared dialect.
+
