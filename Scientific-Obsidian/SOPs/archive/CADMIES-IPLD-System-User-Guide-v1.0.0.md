@@ -1,3 +1,8 @@
+> **RETIRED (2026-12-14).** This guide predates the SOP system and the
+> Concept-Harvesting-SOP now documents the live workflow (see especially
+> its 04-Procedures chapters). Kept per archive-is-append-only doctrine;
+> historically accurate, operationally superseded.
+
 # CADMIES IPLD KNOWLEDGE SYSTEM
 ## User Guide v1.0.0
 ### How to Grow Your Mycelial Garden

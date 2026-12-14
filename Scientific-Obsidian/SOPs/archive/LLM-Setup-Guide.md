@@ -1,3 +1,9 @@
+> **RETIRED (2026-12-14).** Written for the Willie-the-Librarian /
+> NiceGUI-on-CPU era. The Ollama installation steps remain valid, but the
+> GUI pipeline described here is retired; current infrastructure lives in
+> the operational SOPs and the Note-Taking Protocol. Kept per
+> archive-is-append-only doctrine.
+
 # LLM Setup Guide for CADMIES
 
 **How to install and configure a local LLM for Willie the Librarian on CPU-only systems (no GPU required).**
