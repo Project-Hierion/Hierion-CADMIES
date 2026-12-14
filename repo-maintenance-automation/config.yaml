@@ -7,6 +7,9 @@
 
 vault_root: "../Scientific-Obsidian"
 
+# Optional frontmatter (v1.4.1 protocol): 'reviewed: YYYY-MM-DD' on polished
+# notes when a formal promotion review occurred. Absent = never reviewed (honest).
+
 # Directories to skip entirely (files inside are not validated)
 skip_folders:
   - "SOPs/"

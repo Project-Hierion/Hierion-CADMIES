@@ -8,7 +8,8 @@
 <img alt="GitHub last commit" src="https://img.shields.io/github/last-commit/Project-Hierion/Hierion-CADMIES"> 
 <img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/Project-Hierion/Hierion-CADMIES"> 
 <img alt="Vault Health" src="https://github.com/Project-Hierion/Hierion-CADMIES/actions/workflows/vault-check.yml/badge.svg">
-<a href="https://orcid.org/0009-0000-8877-2731">
+<img alt="Zenodo DOI" src="https://img.shields.io/badge/Zenodo-DOI%20pending-orange"> 
+  <a href="https://orcid.org/0009-0000-8877-2731">
   <img alt="ORCID" src="https://img.shields.io/badge/ORCID-0009--0000--8877--2731-A6CE39?style=flat&logo=orcid&logoColor=white">
 </a>
 </p>

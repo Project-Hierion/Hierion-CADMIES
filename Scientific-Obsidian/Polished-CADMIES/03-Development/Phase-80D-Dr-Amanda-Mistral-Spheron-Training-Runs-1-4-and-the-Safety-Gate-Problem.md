@@ -2,7 +2,7 @@
 phase: 80D
 date: 2026-12-11 to 2026-12-14
 status: Complete
-related: "[[Phase-80C-Dr-Amanda-Mistral-LLM-Engineers-Handbook-Evaluation-Step-10]], [[Session-072-2026-12-11-to-2026-12-14-Dr-Mistral-Spheron-Fine-Tuning]]"
+related: "[[Phase-80C-Dr-Amanda-Mistral-LLM-Engineer's-Handbook-Evaluation-Step 10]], [[Session-072-2026-12-11-to-2026-12-4-Dr-Mistral-Spheron-Fine-Tuning]]"
 ---
 
 # Phase 80D — Dr. Amanda Mistral: Spheron Training Runs 1–4 and the Safety Gate Problem

@@ -1,6 +1,6 @@
 ---
 type: protocol
-version: 1.4.0
+version: 1.4.1
 date: 2026-12-14
 status: Living document — updated as conventions evolve
 related: [[NASA-level standards reference]], [[CADMIES-Canon]], [[Architecture Overview]]
@@ -10,7 +10,7 @@ related: [[NASA-level standards reference]], [[CADMIES-Canon]], [[Architecture O
 
 ## Purpose
 
-This protocol governs how notes are created, formatted, linked, and promoted within the Scientific Obsidian vault. It ensures consistency across Raw CADMIES and Polished CADMIES, making the vault navigable for gardeners, collaborators, and PhDs alike. Standards are informed by NASA-level scientific documentation practices, with explicit alignment to international standards where adopted: ISO 8601 (timestamps), ISO 14721/OAIS (archival vocabulary), ISO 690 (citations), FAIR principles (self-assessment lens). See [[standards_alignment_v1.0.0]] — no formal certification is claimed, only honest practice.
+This protocol governs how notes are created, formatted, linked, and promoted within the Scientific Obsidian vault. It ensures consistency across Raw CADMIES and Polished CADMIES, making the vault navigable for gardeners, collaborators, and PhDs alike. Standards are informed by NASA-level scientific documentation practices, with explicit alignment to international standards where adopted: ISO 8601 (timestamps), ISO 14721/OAIS (archival vocabulary), ISO 690 (citations), FAIR principles (self-assessment lens). See `CADMIES-IPLD/specs/standards_alignment_v1.0.0.md` — no formal certification is claimed, only honest practice.
 
 **Core Philosophy:** The vault is a living memory. If it isn't written down, it didn't happen. If it's written down vaguely, it's useless later.
 
@@ -339,7 +339,7 @@ cite, the ledger attributes.
 Every polished note that documents a release, export, or dataset ships with a
 short FAIR check — one line each: Findable / Accessible / Interoperable /
 Reusable, scored strong/fair/weak with one honest sentence why. Misses are
-recorded, never smoothed. Full rubric: [[standards_alignment_v1.0.0]].
+recorded, never smoothed. Full rubric: `CADMIES-IPLD/specs/standards_alignment_v1.0.0.md`.
 
 ### Release Artifacts & Zenodo Lane
 
@@ -364,6 +364,32 @@ recorded, never smoothed. Full rubric: [[standards_alignment_v1.0.0]].
 - The vault's credit model (Gardener, collaborators, co-gardener) stays
   as-is; ORCID is the external face, the garden is the internal truth.
 
+
+### Evidence Hierarchy (claim-linking rule)
+
+"Every claim links to evidence" now has a preference order, strongest first:
+
+1. **Commit hash** — `a3ac493` — immutable, machine-verifiable (best)
+2. **Test result** — CI run, pytest output, reproducible command
+3. **Session note** — narrative record, dated and sworn
+4. **External citation** — DOI/URL per ISO 690
+
+A polished claim citing weaker evidence when stronger exists should say why.
+
+
+### Reviewed-By Field (promotion upgrade)
+
+Polished notes gain an optional frontmatter field:
+
+```text
+reviewed: YYYY-MM-DD
+```
+
+Set when a note passes promotion review (gardener or co-gardener sign-off).
+Absent = never formally reviewed; that fact is honest by omission. New
+promotions should set it; backfilling old notes happens only when a real
+review occurred - no ceremonial stamps.
+
 ### What this layer does NOT change
 
 - Raw notes stay raw. No FAIR check, no OAIS jargon required in session
@@ -381,7 +407,7 @@ Added: World-Class Standards Layer — ISO 8601 timestamp law extended to prose
 claims; OAIS vocabulary table for polished notes; ISO 690 citation rule;
 per-release FAIR self-assessment; Zenodo/ORCID release-and-credit discipline.
 Related doctrines this session: Pre-Commit Leakage Sweep, Export-On-Demand,
-[[standards_alignment_v1.0.0]].
+`CADMIES-IPLD/specs/standards_alignment_v1.0.0.md`.
 
 Why: The gardener decreed world-class standards (2026-12-14). The vault already
 practiced most of this informally; the layer makes it explicit, machine-checkable

@@ -4,7 +4,7 @@
 
 # Session 041 — 2026-07-28 — LLMDataHub Fork Reorganization
 
-Related: [[growth_roadmap]], [[Session-041-2026-07-28-LLMDataHub-Fork-Reorganization]], [[Phase-45F-Dr-Amanda-Mistral-Conversational-Fine-Tuning]]
+Related: [[Growth-Roadmap-Retired]], [[Session-041-2026-07-28-LLMDataHub-Fork-Reorganization]], [[Phase-45F-Dr-Amanda-Mistral-Conversational-Fine-Tuning]]
 
 ## Soundtrack
 NA

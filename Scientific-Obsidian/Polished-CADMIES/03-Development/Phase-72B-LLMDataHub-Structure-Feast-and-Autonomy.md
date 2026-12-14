@@ -2,7 +2,7 @@
 phase: 72B
 date: 2026-09-06
 status: Complete
-related: [[Phase-72A-LLMDataHub-Fork-Reorganization]], [[Session-054-2026-09-05-LLMDataHub-Fork-Repo-Automation-and-Harvesting]], [[Session-055-2026-09-06-LLMDataHub-Structure-and-Feast]], [[growth_roadmap]]
+related: [[Phase-72A-LLMDataHub-Fork-Reorganization]], [[Session-054-2026-09-05-LLMDataHub-Fork-Repo-Automation-and-Harvesting]], [[Session-055-2026-09-06-LLMDataHub-Structure-and-Feast]], [[Growth-Roadmap-Retired]]
 ---
 
 # Phase 72B: LLMDataHub Structure, Feast, and Autonomy

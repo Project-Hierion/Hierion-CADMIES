@@ -2,6 +2,9 @@
 # Core content addressing
 dag-cbor>=0.3
 multiformats>=0.3
+# Testing (unit test suite, CI)
+pytest>=8.0
+
 # Local model harvest (harvester pipeline)
 ollama>=0.4
 # CLI JSON pretty-printing used by tools (usually stdlib-adjacent, kept for safety)

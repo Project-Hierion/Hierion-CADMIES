@@ -209,3 +209,24 @@ User-to-user CAR imports are technically possible but strongly discouraged. CID 
 **Next Steps (Updated):**
 - **50F (Complete):** Automatic index update in `import_from_car.py` v1.2.0 
 - **50G:** Harmonize `car_utils.calculate_cid()` with `cid_generator.py`
+
+
+***
+
+## FAIR Self-Assessment (retrospective, applied 2026-12-14 per Protocol v1.4.1)
+
+This phase predates the FAIR assessment requirement. Assessed retrospectively
+from the historical record; gaps are stated, not smoothed.
+
+- **Findable:** fair — CAR files were distributed with content addresses (CIDs),
+  but no persistent external identifier (DOI) existed at the time. Zenodo DOI
+  lane is now on the docket for future releases.
+- **Accessible:** fair — distribution depended on direct file transfer rather
+  than a stable public endpoint; the public gateway post-dates this phase.
+- **Interoperable:** strong — CAR is a standardized IPLD format, tooling documented.
+- **Reusable:** strong — per-concept licensing (CC BY-SA 4.0) and provenance
+  carried in metadata. Reuse rights unclear only where CAR recipients operated
+  outside the repo's documentation.
+
+Assessor note: retrospective scoring limits are acknowledged; the original
+release did not carry this assessment because the standard post-dates it.

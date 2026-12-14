@@ -4,9 +4,9 @@
 
 # Session 072 — 2026-12-11 to 2026-12-14 — Dr Mistral Spheron Fine-Tuning
 
-Related: [[Phase-80D-Dr-Amanda-Mistral-Spheron-Training-and-Safety-Gate-Research]],
+Related: [[Phase-80D-Dr-Amanda-Mistral-Spheron-Training-Runs-1-4-and-the-Safety-Gate-Problem]],
 [[Session-059-2026-09-19-LLM-Engineering-Handbook-Eval-Step-10-and-the-System-Prompt-Finding]],
-[[Session-066-2026-10-30-to-2026-11-03-The-October-Harvest]]
+[[Phase-84-The-October-Harvest]]
 
 ## Soundtrack
 (The gardener will fill this in.)
