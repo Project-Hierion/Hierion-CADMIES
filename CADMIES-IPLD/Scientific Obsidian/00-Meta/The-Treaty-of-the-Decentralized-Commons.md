@@ -251,3 +251,7 @@ The only thing missing is you.
 
 Sign it. Fork it. Build it.
 
+
+---
+
+> **Lineage note (2026-12-14):** This copy is the origin document - the Treaty as born in the CADMIES ecosystem. The canonical living text is maintained in its own dedicated repo (commons-treaty). If the two diverge, the canonical repo wins.

@@ -259,3 +259,15 @@ Why: During Session 061 (Building The Gardener's Wall), we realized that rigid t
 3.  **"Cover Everything" Rule:** Makes it a golden rule to ensure no technical detail is lost.
 4.  **Updated Examples:** Added "Good" vs. "Bad" snippets to illustrate the difference between a rigid form and a useful field note.
 5.  **Session Template Update:** Modified the template header to guide writers toward the narrative style.
+
+---
+
+## Pre-Commit Leakage Sweep (gardener-approved, 2026-12-14)
+
+Before committing any raw session note to the vault, sweep it for material that must never enter git history:
+- credentials, keys, tokens, passwords (always)
+- infrastructure details: IPs, droplet/hostnames, server paths, firewall or service configuration
+- operational security details or procedures
+- material belonging to work outside the Project Hierion ecosystem - commercial, client-facing, or any non-Hierion lane
+
+Raw notes absorb this material on autopilot. Catch it BEFORE the commit; git history forgives nothing. If found: redact, and park the full detail in secure internal records, as Session 071 did.
