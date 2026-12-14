@@ -5,7 +5,7 @@ Created: 2026-01-21
 Version: 1.1.0
 System: CADMIES Documentation Framework
 Document_ID: CA-2026-021-GUIDE
-Classification: INTERNAL - DOCUMENTATION TEAM USE ONLY
+Classification: PUBLIC (declassified by gardener, 2026-12-14)
 Status: ACTIVE GUIDE
 Reviewers: [Technical Lead, Quality Assurance]
 Modified: 2026-05-12
