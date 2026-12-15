@@ -6,7 +6,7 @@
 
 Related: [[Phase-80D-Dr-Amanda-Mistral-Spheron-Training-Runs-1-4-and-the-Safety-Gate-Problem]],
 [[Session-059-2026-09-19-LLM-Engineering-Handbook-Eval-Step-10-and-the-System-Prompt-Finding]],
-[[Phase-84-The-October-Harvest]]
+[[Phase-84A-The-October-Harvest-Extraction]]
 
 ## Soundtrack
 (The gardener will fill this in.)
