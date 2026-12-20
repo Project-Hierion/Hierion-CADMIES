@@ -223,7 +223,7 @@ open source projects, and personal knowledge management.
 
 Commercial use requires permission. See LICENSE for details.
 
-Contact: project-hierion@proton.me
+Contact: hierion@project-hierion.org
 
 The Mycelium Philosophy
 "A fortress is not measured by the height of its walls, but by the integrity of its

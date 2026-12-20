@@ -38,7 +38,7 @@ inappropriate, threatening, offensive, or harmful.
 ## Enforcement
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may
-be reported to the community leader at project-hierion@proton.me.
+be reported to the community leader at hierion@project-hierion.org.
 All complaints will be reviewed and investigated promptly and fairly.
 
 ## Attribution

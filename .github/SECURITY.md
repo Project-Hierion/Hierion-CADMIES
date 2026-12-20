@@ -12,7 +12,7 @@
 If you discover a security vulnerability in CADMIES, the public gateway,
 or any Project Hierion tooling, please report it privately:
 
-**project-hierion@proton.me**
+**hierion@project-hierion.org**
 
 Include what you found, how to reproduce it, and the potential impact.
 Please do not open a public GitHub issue for security matters.

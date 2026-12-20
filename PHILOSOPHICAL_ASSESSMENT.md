@@ -323,7 +323,7 @@ Digital Intelligence Research Division - Project Hieros) is licensed under
 
 - **Main Repository:** [Project-Hierion/Hierion-CADMIES](https://github.com/Project-Hierion/Hierion-CADMIES)
 - **License File:** [LICENSE](https://github.com/Project-Hierion/Hierion-CADMIES/blob/main/LICENSE)
-- **Contact:** project-hierion@proton.me
+- **Contact:** hierion@project-hierion.org
 
 *For commercial licensing or exceptions, please contact Project Hierion.*
 
