@@ -1,3 +1,10 @@
+> **MOVED 2026-12-20 — this copy is historical source only.**
+> The live vault, the live validator, and its GitHub Actions workflow moved with
+> the vault to **https://github.com/Project-Hierion/Hierion-Scientific-Obsidian**
+> (see its repo-maintenance-automation/ directory). The CADMIES copy below is retained
+> as provenance; nothing here runs anymore: the vault-check workflow and the
+> local pre-commit hook were retired from this repository in the split cleanup.
+
 # Repo Maintenance Automation
 
 Tools that keep the Scientific Obsidian vault clean, consistent, and cross-referenced.

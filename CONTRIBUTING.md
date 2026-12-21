@@ -88,8 +88,8 @@ possible deserves acknowledgment.
 ## Roadmap
 
 The living roadmap is maintained in the Scientific Obsidian vault at
-`Scientific-Obsidian/growth_roadmap.md`. It reflects the
-current state of the project, completed phases, and next actions.
+[Project-Hierion/Hierion-Scientific-Obsidian](https://github.com/Project-Hierion/Hierion-Scientific-Obsidian).
+It reflects the current state of the project, completed phases, and next actions.
 
 ## License
 

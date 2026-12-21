@@ -7,7 +7,7 @@
 <p align="center">
 <img alt="GitHub last commit" src="https://img.shields.io/github/last-commit/Project-Hierion/Hierion-CADMIES"> 
 <img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/Project-Hierion/Hierion-CADMIES"> 
-<img alt="Vault Health" src="https://github.com/Project-Hierion/Hierion-CADMIES/actions/workflows/vault-check.yml/badge.svg">
+<img alt="Vault Health" src="https://github.com/Project-Hierion/Hierion-Scientific-Obsidian/actions/workflows/vault-check.yml/badge.svg">
 <img alt="Tool Test Suite" src="https://github.com/Project-Hierion/Hierion-CADMIES/actions/workflows/tool-tests.yml/badge.svg">
 <img alt="License" src="https://img.shields.io/badge/License-AGPLv3%20%2B%20Commons%20Clause-blue">
 <img alt="Concepts" src="https://img.shields.io/badge/Concepts-2360%20%7C%201131%20relationships-6d4aff">
@@ -127,7 +127,7 @@ Cross-domain synthesis — The Mycelial Rosetta Effect connects knowledge across
 
 Digital Intelligence — Dr. Amanda Mistral is the DI in CADMIES, a fine-tuned conversational librarian
 
-Scientific Obsidian — Open notebook science vault with automated validation
+Scientific Obsidian — Open notebook science vault with automated validation ([dedicated repo](https://github.com/Project-Hierion/Hierion-Scientific-Obsidian))
 
 ## The Librarian and Her Colleagues
 
@@ -171,8 +171,7 @@ Hierion-CADMIES/
 │   ├── docs/                         # Public gateway (GitHub Pages)
 │   ├── source_concepts/              # 636 concept definitions
 │   └── documentation/                # Guides, SOPs, canon
-├── repo-maintenance-automation/      # Vault validator + GitHub Actions
-├── Scientific-Obsidian/              # Open notebook science vault
+├── Scientific-Obsidian/              # FROZEN provenance copy — live vault: github.com/Project-Hierion/Hierion-Scientific-Obsidian
 │   ├── Raw CADMIES/                  # Session notes, half-formed thoughts
 │   ├── Polished CADMIES/             # Phase documentation, SOPs, canon
 │   └── 00-Meta/                      # Templates, conventions
@@ -210,10 +209,11 @@ Two-pass pipeline that fills missing scholarly fields in existing concepts.
 Schema normalization followed by LLM enrichment. 100% validation rate.
 
 Repository Automation
-The vault is self-maintaining. A validation script checks all 92+ markdown files
-for structural consistency — frontmatter, sections, cross-references, duplicates,
-and roadmap drift. Runs automatically on every push via GitHub Actions.
-Green badge in the README means the vault is clean. The mycelium cleans itself.
+The vault is self-maintaining. Its validation script lives with the vault in the
+[Hierion-Scientific-Obsidian](https://github.com/Project-Hierion/Hierion-Scientific-Obsidian)
+repository — a validation script checks all markdown files for structural consistency
+(frontmatter, sections, cross-references, duplicates, roadmap drift) on a twice-daily
+schedule. Green badge in the README means the vault is clean. The mycelium cleans itself.
 
 License
 AGPLv3 with Commons Clause
