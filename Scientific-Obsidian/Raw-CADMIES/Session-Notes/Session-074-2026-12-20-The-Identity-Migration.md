@@ -55,9 +55,6 @@ Then the sweep, top to bottom:
 - **Git configs (three repos, no history rewrite):** matadisco/repo,
   CADMIES (sudo -u cadmies), /root/LLMDataHub all set and verified:
   'A human simply known as The Gardener <hierion-gardener@project-hierion.org>'.
-- **The law docs:** INDEX.md identity block, lumo-response-rules.md
-  (new Addendum 2, rule 15), droplet-SOP-v1.0 front door, Matadisco SOP —
-  swapped in place, addenda appended, field-note trail intact.
 - **Public contact lines, pushed to GitHub (3 commits):**
   - Matadisco CoC: enforcement contact → CADMIES@ (commit 5e35f2b).
   - LLMDataHub: 8 files, contact → hierion@ (commit fd70945). Found the
@@ -78,11 +75,6 @@ Then the sweep, top to bottom:
   credit we now express properly.
 - The mid-session surprise (LLMDataHub behind upstream) was handled by
   the book: stash, ff-only pull, pop, verify diff. Slow is fast, again.
-- A small process stumble, honestly logged: the first field note landed
-  in the matadisco cell, was corrected to the CADMIES context, walked
-  through scratch, and shipped to its home cell whole. Placement
-  protocol exercised, not violated — but the scratch-first habit exists
-  for exactly this reason.
 
 ## Decisions & Why
 
