@@ -10,7 +10,8 @@
 <img alt="Vault Health" src="https://github.com/Project-Hierion/Hierion-Scientific-Obsidian/actions/workflows/vault-check.yml/badge.svg">
 <img alt="Tool Test Suite" src="https://github.com/Project-Hierion/Hierion-CADMIES/actions/workflows/tool-tests.yml/badge.svg">
 <img alt="License" src="https://img.shields.io/badge/License-AGPLv3%20%2B%20Commons%20Clause-blue">
-<img alt="Concepts" src="https://img.shields.io/badge/Concepts-2362%20%7C%20860%20relationships-6d4aff">
+<img alt="Concepts" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fproject-hierion.org%2Fstats.json&query=%24.concepts&label=Concepts&color=6d4aff">
+<img alt="Relationships" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fproject-hierion.org%2Fstats.json&query=%24.relationships&label=Relationships&color=6d4aff">
 <img alt="Python" src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white">
 <img alt="Commits" src="https://img.shields.io/github/commit-activity/m/Project-Hierion/Hierion-CADMIES">
 <img alt="Zenodo DOI" src="https://img.shields.io/badge/Zenodo-DOI%20pending-orange"> 
