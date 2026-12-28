@@ -10,7 +10,7 @@
 <img alt="Vault Health" src="https://github.com/Project-Hierion/Hierion-Scientific-Obsidian/actions/workflows/vault-check.yml/badge.svg">
 <img alt="Tool Test Suite" src="https://github.com/Project-Hierion/Hierion-CADMIES/actions/workflows/tool-tests.yml/badge.svg">
 <img alt="License" src="https://img.shields.io/badge/License-AGPLv3%20%2B%20Commons%20Clause-blue">
-<img alt="Concepts" src="https://img.shields.io/badge/Concepts-2360%20%7C%201131%20relationships-6d4aff">
+<img alt="Concepts" src="https://img.shields.io/badge/Concepts-2362%20%7C%20860%20relationships-6d4aff">
 <img alt="Python" src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white">
 <img alt="Commits" src="https://img.shields.io/github/commit-activity/m/Project-Hierion/Hierion-CADMIES">
 <img alt="Zenodo DOI" src="https://img.shields.io/badge/Zenodo-DOI%20pending-orange"> 
@@ -43,7 +43,11 @@ conversations harvested into concepts — they are consumed by the pipeline and
 intentionally not retained, because they can contain personal and operational details
 that must not be published.
 
-**To-date:** 636 interconnected concepts, 1,131 cross-domain relationships, 15 canonical domains.
+**To-date:** 2,362 concept definitions in `source_concepts/`, 2,318 concepts indexed
+and published (2,318 concepts in `store/index/human_id_to_cid.json` and in the
+gateway's `docs/concepts.json`), 860 relationship edges across all concept files
+(812 among the indexed concepts), 15 canonical domains. All counts are a snapshot as
+of 2026-12-28; they grow with every harvest and with every concept added by users.
 
 One digital mycelium. One Digital Intelligence librarian. Infinite connections.
 
@@ -101,33 +105,29 @@ Generate a concept from a JSON file:
 ```bash
 python tools/core/cid_generator.py --concept-file source_concepts/example.json
 ```
-Import the Full Mycelium
-The clone includes only seed blocks. All other concepts (600+) are distributed via CAR releases.
-Import the full collection:
+
+**Import the Full Mycelium.** The clone includes only seed blocks. All other concepts
+are distributed via CAR releases. Import the full collection:
+
 ```bash
 python tools/import_from_github.py --url https://github.com/Project-Hierion/Hierion-CADMIES/releases/download/v0.4.0/full_mycelium_v0.4.0.car
 ```
 
 ## What is CADMIES?
+
 Cosmium Angelo Digital Mycorrhizal EcoSystem is a system for storing scientific and
 philosophical concepts as immutable, content-addressed blocks (IPLD). Each concept has
 a permanent CID (Content Identifier) that changes if and only if the content changes.
 
 Key principles:
 
-Content-addressing — Same content = same CID, always
-
-Provenance tracking — Every concept has a verifiable creation record
-
-Scientific validation — Four-tier validation system
-
-CAR sharing — Export/import concepts as single files
-
-Cross-domain synthesis — The Mycelial Rosetta Effect connects knowledge across disciplines
-
-Digital Intelligence — Dr. Amanda Mistral is the DI in CADMIES, a fine-tuned conversational librarian
-
-Scientific Obsidian — Open notebook science vault with automated validation ([dedicated repo](https://github.com/Project-Hierion/Hierion-Scientific-Obsidian))
+- **Content-addressing** — Same content = same CID, always
+- **Provenance tracking** — Every concept has a verifiable creation record
+- **Scientific validation** — Validator with four modes (BASIC, STANDARD, RIGOROUS, STRICT)
+- **CAR sharing** — Export/import concepts as single files
+- **Cross-domain synthesis** — The Mycelial Rosetta Effect connects knowledge across disciplines
+- **Digital Intelligence** — Dr. Amanda Mistral is the DI in CADMIES, a fine-tuned conversational librarian
+- **Scientific Obsidian** — Open notebook science vault with automated validation ([dedicated repo](https://github.com/Project-Hierion/Hierion-Scientific-Obsidian))
 
 ## The Librarian and Her Colleagues
 
@@ -148,74 +148,62 @@ Buttercup — Dr. Mistral's childhood name. She learned through play — Pong, B
 
 The Gremlin — The rented A100 GPU in Finland that gave Dr. Mistral her PhDs. $1.71/hr. Small, mean, hungry. Don't feed it after midnight. Battle cry: "Fuckle the pickle."
 
-Directory Structure
+## Directory Structure
+
 ```text
 Hierion-CADMIES/
 ├── CADMIES-IPLD/
-│   ├── README.md
-│   ├── growth_roadmap.md
 │   ├── store/
-│   │   ├── blocks/                   # CBOR blocks (concepts + provenance)
-│   │   └── index/                    # human_id → CID mappings
+│   │   └── index/                    # human_id → CID mappings (human_id_to_cid.json)
 │   ├── tools/
 │   │   ├── core/                     # CID generator, CBOR reader, paths, validators
 │   │   ├── generate_mycelium_map.py  # Map generator
 │   │   ├── generate_relationships.py # Relationship generator
 │   │   ├── generate_public_gateway.py # Public gateway generator
-│   │   ├── enrich_concepts.py        # Concept enrichment pipeline
-│   │   └── normalize_concept_schema.py # Schema normalizer
+│   │   ├── normalize_concept_schema.py # Schema normalizer
+│   │   └── harvest/                  # Conversation harvesting pipeline
 │   ├── agents/
 │   │   └── code/                     # Willie the Research Assistant
-│   ├── cadmies-gui/                  # Tkinter Desktop GUI (6 pages)
-│   ├── harvest/                      # Conversation harvesting pipeline
-│   ├── docs/                         # Public gateway (GitHub Pages)
-│   ├── source_concepts/              # 636 concept definitions
-│   └── documentation/                # Guides, SOPs, canon
+│   ├── source_concepts/              # concept definitions (JSON, one per concept)
+│   ├── cadmies_latest.car            # CAR snapshot of the collection
+│   ├── concepts_ranked.json          # ranked concept/edge dataset for the map
+│   ├── tests/                        # offline test suite (12 tests)
+│   └── specs/                        # CID structure + standards alignment specs
+├── docs/                             # Public gateway (GitHub Pages)
+├── .github/workflows/                # tool-tests CI
 ├── Scientific-Obsidian/              # FROZEN provenance copy — live vault: github.com/Project-Hierion/Hierion-Scientific-Obsidian
-│   ├── Raw CADMIES/                  # Session notes, half-formed thoughts
-│   ├── Polished CADMIES/             # Phase documentation, SOPs, canon
-│   └── 00-Meta/                      # Templates, conventions
-└── documentation/
-    ├── SOP-Dr-Mistral-v3.md          # Dr. Mistral complete operations
-    ├── SOP-Development-Infrastructure.md  # How we work
-    ├── CADMIES-Canon.md              # Characters, lore, naming conventions
-    └── CADMIES-Note-Taking-Protocol.md   # Vault conventions
+└── assets/                           # banner and images
 ```
 
-Public Gateway
-CADMIES concepts are publicly accessible at project-hierion.org.
-The gateway provides expandable concept cards, an interactive mycelium map,
-real-time search, domain filtering, and JSON-LD structured data for AI ingestion.
+The live vault (Scientific Obsidian) is its own repository:
+https://github.com/Project-Hierion/Hierion-Scientific-Obsidian
+
+## Public Gateway
+
+CADMIES concepts are publicly accessible at project-hierion.org. The gateway
+(`docs/`) is generated from `docs/concepts.json` and provides expandable concept
+cards, an interactive mycelium map, real-time search, domain filtering, and JSON-LD
+structured data for AI ingestion.
 
 All concepts licensed CC BY-SA 4.0. No personal information. No internal tooling
 references. Just the knowledge the mycelium wants to share with the world.
 
-GUI (Tkinter)
-CADMIES includes a Tkinter-based desktop GUI with six pages: Splash Screen, Dashboard,
-Willie Chat (Dr. Mistral interface), Browse Library (636 scrollable concept cards),
-Add Concept, and Mycelium Map launcher. DeepSeek-inspired color theme.
+## Scripts
 
-Relationship Generation Pipeline
-A three-phase pipeline automatically generates cross-references between concepts using
-LLMs (Mistral or Codestral). Phase 1 extracts raw relationships, Phase 2 parses and
-deduplicates, Phase 3 writes edges to the blockstore.
+- **`tools/harvest/`** — conversation harvesting pipeline (extracts new concepts from conversations and mints them into the mycelium).
+- **`tools/phase1_extract.py`, `phase2_parse.py`, `phase3_write.py`** — three-phase relationship generation pipeline (LLM-based cross-references).
+- **`tools/normalize_concept_schema.py`** — schema normalization for concept files.
 
-Harvest Pipeline
-Extracts new philosophical concepts from conversations and mints them into the mycelium.
-v4.1.0 includes three-tier difficulty levels and auto-relationship wiring.
+## Repository Automation
 
-Concept Enrichment Pipeline
-Two-pass pipeline that fills missing scholarly fields in existing concepts.
-Schema normalization followed by LLM enrichment. 100% validation rate.
-
-Repository Automation
 The vault is self-maintaining. Its validation script lives with the vault in the
 [Hierion-Scientific-Obsidian](https://github.com/Project-Hierion/Hierion-Scientific-Obsidian)
 repository — a validation script checks all markdown files for structural consistency
 (frontmatter, sections, cross-references, duplicates, roadmap drift) on a twice-daily
 schedule. Green badge in the README means the vault is clean. The mycelium cleans itself.
 
-License
+## License
+
 AGPLv3 with Commons Clause
 
 Free for individual learning, research, academic institutions, non-profit organizations,
@@ -225,7 +213,8 @@ Commercial use requires permission. See LICENSE for details.
 
 Contact: hierion@project-hierion.org
 
-The Mycelium Philosophy
+## The Mycelium Philosophy
+
 "A fortress is not measured by the height of its walls, but by the integrity of its
 foundations and the vigilance of its guardians."
 
