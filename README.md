@@ -45,10 +45,11 @@ intentionally not retained, because they can contain personal and operational de
 that must not be published.
 
 **To-date:** 2,362 concept definitions in `source_concepts/`, 2,318 concepts indexed
-and published (2,318 concepts in `store/index/human_id_to_cid.json` and in the
-gateway's `docs/concepts.json`), 860 relationship edges across all concept files
-(812 among the indexed concepts), 15 canonical domains. All counts are a snapshot as
-of 2026-12-28; they grow with every harvest and with every concept added by users.
+and published (2,318 entries in `store/index/human_id_to_cid.json` and in the
+gateway's `docs/concepts.json`), 1,089 relationship edges, 15 canonical domains.
+All counts are a snapshot as of 2026-12-28, generated into `docs/stats.json` (the
+same source the badges above read); they grow with every harvest and with every
+concept added by users.
 
 One digital mycelium. One Digital Intelligence librarian. Infinite connections.
 
